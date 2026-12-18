@@ -203,7 +203,7 @@ def test_notification_texts():
     assert m == [{"title": "Perełka: Bergamo", "body": "12.02–14.02, 544 zł za 2 osoby od drzwi do drzwi, 41% taniej niż zwykle",
                   "url": "https://bronek31.github.io/city-break/#t=KRK-BGY-1", "tag": "KRK-BGY-1"}]
     many = messages({"trips": [{**t, "id": str(i)} for i in range(5)], "new_pearls": [str(i) for i in range(5)]})
-    assert len(many) == 1 and many[0]["title"] == "5 nowych perełek"
+    assert len(many) == 1 and many[0]["title"] == "5 nowych okazji"
 
 
 def test_bus_to_krakow_airport_uses_timetable():
@@ -232,3 +232,13 @@ def test_month_pairs_cover_new_year():
     from citybreak.aviasales import months
     w = free_windows(date(2026, 12, 28), 1, "08:00", "16:00", back_home_by="23:59")[0]
     assert ("2026-12", "2027-01") in months([w])
+
+
+def test_alert_for_big_drops_and_sale_fares():
+    from citybreak.run import alert
+    cfg = load_config()
+    assert alert({"pearl": True, "vs_median": 0.55, "price_flights": 300, "not_pearl_because": []}, cfg)
+    assert not alert({"pearl": True, "vs_median": 0.7, "price_flights": 300, "not_pearl_because": []}, cfg)
+    sale = {"pearl": False, "vs_median": 0.9, "price_flights": 138, "not_pearl_because": ["brak porównania"]}
+    assert alert(sale, cfg)
+    assert not alert({**sale, "not_pearl_because": ["za krótko na miejscu"]}, cfg)

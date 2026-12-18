@@ -28,12 +28,12 @@ def messages(data: dict) -> list[dict]:
     n = data.get("scanned_for", 2)
     if len(new) > MAX_SINGLE:
         cities = ", ".join(dict.fromkeys(t["city"] for t in new))
-        return [{"title": f"{len(new)} nowych perełek", "body": f"{cities}. Od {round(new[0]['total'] * n)} zł za {n} osoby.",
+        return [{"title": f"{len(new)} nowych okazji", "body": f"{cities}. Od {round(new[0]['total'] * n)} zł za {n} osoby.",
                  "url": SITE, "tag": "pearls"}]
-    return [{"title": f"Perełka: {t['city']}",
+    return [{"title": f"{'Perełka' if t.get('pearl') else 'Tani lot'}: {t['city']}",
              "body": f"{t['out_dep'][8:10]}.{t['out_dep'][5:7]}–{t['in_dep'][8:10]}.{t['in_dep'][5:7]}, "
                      f"{round(t['total'] * n)} zł za {n} osoby od drzwi do drzwi"
-                     f"{', ' + str(round((1 - t['vs_median']) * 100)) + '% taniej niż zwykle' if t.get('vs_median') else ''}",
+                     f"{', ' + str(round((1 - t['vs_median']) * 100)) + '% taniej niż zwykle' if t.get('vs_median', 1) < 1 else ''}",
              "url": f"{SITE}#t={t['id']}", "tag": t["id"]} for t in new]
 
 
@@ -78,7 +78,7 @@ def main() -> int:
         for m in msgs:
             try:
                 webpush(subscription_info=sub, data=json.dumps(m, ensure_ascii=False),
-                        vapid_private_key=key, vapid_claims={"sub": SITE.rstrip("/")}, ttl=12 * 3600)
+                        vapid_private_key=key, vapid_claims={"sub": "https://bronek31.github.io"}  # host only: py_vapid rejects a path, ttl=12 * 3600)
             except WebPushException as e:
                 failed += 1
                 code = getattr(e.response, "status_code", "?")

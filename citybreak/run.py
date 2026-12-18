@@ -158,6 +158,16 @@ def mark_pearls(trips: list[dict], cfg: dict) -> None:
         t["not_pearl_because"] = reasons
 
 
+def alert(t: dict, cfg: dict) -> bool:
+    """Worth a phone notification: a pearl at a big drop, or flights so cheap (sale fares)
+    that the usual price does not matter, as long as there is time on site and the price is checked."""
+    n = cfg["notify"]
+    if t.get("pearl") and t.get("vs_median", 1) <= n["max_vs_median"]:
+        return True
+    blocking = {"za krótko na miejscu", "cena niepotwierdzona", "za drogo"}
+    return t.get("price_flights", 1e9) <= n["max_flights_pp"] and not blocking & set(t.get("not_pearl_because", []))
+
+
 def dedupe(trips: list[dict]) -> list[dict]:
     seen: dict[str, dict] = {}
     for t in trips:
@@ -246,9 +256,8 @@ def main() -> None:
         "airports": airports,
         "trips": trips,
         # big-drop pearls that were not pearls in the previous scan -> phone notifications
-        "new_pearls": [t["id"] for t in trips if t["pearl"]
-                       and t["vs_median"] <= cfg["notify"]["max_vs_median"]
-                       and t["id"] not in {p["id"] for p in previous if p.get("pearl")}],
+        "new_pearls": [t["id"] for t in trips if alert(t, cfg)
+                       and t["id"] not in {p["id"] for p in previous if alert(p, cfg)}],
         "not_listed": not_listed,   # cache fares Google Flights did not list, not rechecked for a few days
         "packages": pkgs,
         "deals": deals,

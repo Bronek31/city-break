@@ -75,6 +75,7 @@ max_vs_median = 0.75      # at most 75% of the typical price for that destinatio
 [notify]
 # Phone push only for big drops: a NEW pearl whose flights cost at most this share of the usual price
 max_vs_median = 0.60      # owner's wish 2026-12-18: notify only "mega" deals (40%+ cheaper than usual)
+max_flights_pp = 160      # ...or flights this cheap per person, there and back (the "69 zl" sales), whatever the usual price
 
 [live]
 # Live check of cache-priced (non-Ryanair) trips on Google Flights via SerpApi.
