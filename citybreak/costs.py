@@ -70,14 +70,15 @@ def access_options(airport_cfg: dict, cfg: dict, out_dep: datetime, in_arr: date
     if bc and bus is not None:
         walk = timedelta(minutes=bc["to_stop_minutes"])
         latest_arr = out_dep - before
+        wait = timedelta(hours=bc.get("max_wait_h", 3))
         there = [r for d in (out_dep.date() - timedelta(days=1), out_dep.date())
-                 for r in bus.rides("there", d) if r[1] <= latest_arr]
+                 for r in bus.rides("there", d) if latest_arr - wait <= r[1] <= latest_arr]
         ready = in_arr + after
         back = [r for d in (ready.date(), ready.date() + timedelta(days=1))
                 for r in bus.rides("back", d) if r[0] >= ready]
         if there and back:
             go, ret = max(there), min(back)
-            if ret[0] - ready <= timedelta(hours=bc.get("max_wait_h", 3)):
+            if ret[0] - ready <= wait:
                 pp = round(go[2] + ret[2], 2)
                 opts.append(Access("bus", pp, 0.0, pp, go[0] - walk, ret[1] + walk,
                                    f"{bc['name']} {go[0]:%H:%M} z Katowic, powrót {ret[0]:%H:%M} z lotniska"))

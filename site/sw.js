@@ -1,7 +1,7 @@
 /* Service worker: installable app, works offline with the last scan, shows push notifications.
    Network first for everything of our own (a new scan or fix shows up at once), cache as a fallback.
    Bump VERSION when the shell list changes. */
-const VERSION = "city-break-v1";
+const VERSION = "city-break-v2";
 const SHELL = ["./", "./index.html", "./style.css", "./app.js", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -39,9 +39,16 @@ self.addEventListener("push", e => {
 
 self.addEventListener("notificationclick", e => {
   e.notification.close();
-  const target = new URL(e.notification.data?.url || "./", self.registration.scope).href;
-  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(ws => {
-    for (const w of ws) if (w.url.startsWith(self.registration.scope)) return w.navigate(target).then(x => (x || w).focus());
+  // A new query string forces a full reload, so an app left open since yesterday loads today's
+  // trips.json before opening the trip from the hash.
+  const u = new URL(e.notification.data?.url || "./", self.registration.scope);
+  u.searchParams.set("n", Date.now());
+  const target = u.href;
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(async ws => {
+    const w = ws.find(c => c.url.startsWith(self.registration.scope));
+    if (w) {
+      try { await w.focus(); const n = await w.navigate(target); if (n) return; } catch { /* not controlled: open a new one */ }
+    }
     return self.clients.openWindow(target);
   }));
 });

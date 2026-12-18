@@ -161,7 +161,8 @@ def mark_pearls(trips: list[dict], cfg: dict) -> None:
 def dedupe(trips: list[dict]) -> list[dict]:
     seen: dict[str, dict] = {}
     for t in trips:
-        if t["id"] not in seen or t["total"] < seen[t["id"]]["total"]:
+        rank = lambda x: (x.get("price_source") == "cache", x["total"])  # a checked price wins a tie
+        if t["id"] not in seen or rank(t) < rank(seen[t["id"]]):
             seen[t["id"]] = t
     return list(seen.values())
 
@@ -219,8 +220,9 @@ def main() -> None:
                 break
     print(f"{len(other)} cached fares of other airlines, {len(trips) - n_ryanair} fit a free window")
     trips = dedupe(trips)
-    previous = json.loads(OUT.read_text(encoding="utf-8")).get("trips", []) if OUT.exists() else []
-    trips = live.confirm(trips, previous, cfg, s, errors)
+    prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    previous = prev.get("trips", [])
+    trips, not_listed = live.confirm(trips, prev, cfg, s, errors)
     mark_pearls(trips, cfg)
     pkgs = packages.itaka(windows, cfg, s, errors)
     if not pkgs and any(e.startswith("Itaka") for e in errors) and OUT.exists():
@@ -243,9 +245,11 @@ def main() -> None:
         "origins": extras.origin_coords(),
         "airports": airports,
         "trips": trips,
-        # pearls that were not pearls in the previous scan -> phone notifications
+        # big-drop pearls that were not pearls in the previous scan -> phone notifications
         "new_pearls": [t["id"] for t in trips if t["pearl"]
+                       and t["vs_median"] <= cfg["notify"]["max_vs_median"]
                        and t["id"] not in {p["id"] for p in previous if p.get("pearl")}],
+        "not_listed": not_listed,   # cache fares Google Flights did not list, not rechecked for a few days
         "packages": pkgs,
         "deals": deals,
     }, ensure_ascii=False, indent=1), encoding="utf-8")

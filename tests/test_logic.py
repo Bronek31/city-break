@@ -167,13 +167,16 @@ def test_cached_fare_local_times_and_total_price():
     assert to_fare({**x, "transfers": 1}, _ref(), 2) is None
 
 
-def test_live_check_matches_exact_flight(monkeypatch):
+def test_live_check_matches_exact_outbound_and_return(monkeypatch):
     from citybreak import live
     t = {"origin": "KTW", "dest": "DTM", "out_dep": "2027-02-05T18:05:00", "in_dep": "2027-02-07T20:25:00",
          "flights": ["W61095", ""]}
-    resp = {"other_flights": [
-        {"price": 676, "flights": [{"flight_number": "W6 1091", "departure_airport": {"time": "2027-02-05 06:15"}}]},
-        {"price": 716, "flights": [{"flight_number": "W6 1095", "departure_airport": {"time": "2027-02-05 18:05"}}]}]}
+    outbound = {"other_flights": [
+        {"price": 676, "departure_token": "a", "flights": [{"flight_number": "W6 1091", "departure_airport": {"time": "2027-02-05 06:15"}}]},
+        {"price": 716, "departure_token": "b", "flights": [{"flight_number": "W6 1095", "departure_airport": {"time": "2027-02-05 18:05"}}]}]}
+    returns = {"best_flights": [
+        {"price": 716, "flights": [{"flight_number": "W6 1092", "departure_airport": {"time": "2027-02-07 09:00"}}]},
+        {"price": 802, "flights": [{"flight_number": "W6 1096", "departure_airport": {"time": "2027-02-07 20:25"}}]}]}
 
     class R:
         def __init__(self, d): self.d = d
@@ -181,11 +184,26 @@ def test_live_check_matches_exact_flight(monkeypatch):
         def json(self): return self.d
 
     class S:
-        def __init__(self, d): self.d = d
-        def get(self, *a, **k): return R(self.d)
+        def get(self, url, params=None, **k):
+            return R(returns if params.get("departure_token") == "b" else outbound if "departure_token" not in params else {})
     monkeypatch.setenv("SERPAPI_KEY", "x")
-    assert live.check(t, 2, S(resp)) == 716
-    assert live.check({**t, "flights": ["W69999", ""]}, 2, S(resp)) is None
+    assert live.check(t, 2, S()) == (802.0, "W61096")     # the evening return, not the cheap morning one
+    assert live.check({**t, "flights": ["W69999", ""]}, 2, S()) is None
+
+    class NoResults:
+        def get(self, *a, **k): return R({"error": "Google Flights hasn't returned any results for this query."})
+    assert live.check(t, 2, NoResults()) is None
+
+
+def test_notification_texts():
+    from citybreak.notify import messages
+    t = {"id": "KRK-BGY-1", "city": "Bergamo", "out_dep": "2027-02-12T22:05:00", "in_dep": "2027-02-14T10:30:00",
+         "total": 272.0, "vs_median": 0.59, "pearl": True}
+    m = messages({"trips": [t], "new_pearls": ["KRK-BGY-1"], "scanned_for": 2})
+    assert m == [{"title": "Perełka: Bergamo", "body": "12.02–14.02, 544 zł za 2 osoby od drzwi do drzwi, 41% taniej niż zwykle",
+                  "url": "https://bronek31.github.io/city-break/#t=KRK-BGY-1", "tag": "KRK-BGY-1"}]
+    many = messages({"trips": [{**t, "id": str(i)} for i in range(5)], "new_pearls": [str(i) for i in range(5)]})
+    assert len(many) == 1 and many[0]["title"] == "5 nowych perełek"
 
 
 def test_bus_to_krakow_airport_uses_timetable():
@@ -205,14 +223,12 @@ def test_bus_to_krakow_airport_uses_timetable():
     assert bus.leave_home == datetime(2027, 1, 22, 18, 45)   # 19:15 coach (arrives 20:15 <= 21:55 - 75 min) - 30 min
     assert bus.back_home == datetime(2027, 1, 24, 11, 30)
     assert bus.cost_per_person == 69.98
+    # a 06:00 flight would need the last coach of the evening before: hours at the airport -> no bus option
+    early = access_options(krk, cfg, datetime(2027, 1, 23, 6, 0), datetime(2027, 1, 24, 9, 30), 2, FakeBus())
+    assert "bus" not in [o.mode for o in early]
 
 
-def test_notification_texts():
-    from citybreak.notify import messages
-    t = {"id": "KRK-BGY-1", "city": "Bergamo", "out_dep": "2027-02-12T22:05:00", "in_dep": "2027-02-14T10:30:00",
-         "total": 272.0, "vs_median": 0.59, "pearl": True}
-    m = messages({"trips": [t], "new_pearls": ["KRK-BGY-1"], "scanned_for": 2})
-    assert m == [{"title": "Perełka: Bergamo", "body": "12.02–14.02, 544 zł za 2 osoby od drzwi do drzwi, 41% taniej niż zwykle",
-                  "url": "https://bronek31.github.io/city-break/#t=KRK-BGY-1", "tag": "KRK-BGY-1"}]
-    many = messages({"trips": [{**t, "id": str(i)} for i in range(5)], "new_pearls": [str(i) for i in range(5)]})
-    assert len(many) == 1 and many[0]["title"] == "5 nowych perełek"
+def test_month_pairs_cover_new_year():
+    from citybreak.aviasales import months
+    w = free_windows(date(2026, 12, 28), 1, "08:00", "16:00", back_home_by="23:59")[0]
+    assert ("2026-12", "2027-01") in months([w])

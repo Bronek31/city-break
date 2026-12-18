@@ -20,7 +20,7 @@ from .ryanair import Fare
 URL = "https://api.travelpayouts.com/aviasales/v3/prices_for_dates"
 DATA = "https://api.travelpayouts.com/data/{lang}/{name}.json"
 HOME_TZ = ZoneInfo("Europe/Warsaw")
-SKIP_AIRLINES = {"FR", "RK"}  # Ryanair group is scanned live from its own API
+SKIP_AIRLINES = {"FR", "RK", "RR", "AL", "LW"}  # Ryanair group (incl. Buzz, Malta Air, Lauda) is scanned live
 
 
 def token() -> str | None:
@@ -41,18 +41,20 @@ def reference(s: requests.Session) -> dict:
     }
 
 
-def months(windows) -> list[str]:
+def months(windows) -> list[tuple[str, str]]:
+    """(departure month, return month) pairs covering every window, incl. windows that
+    cross a month end (New Year, May long weekend)."""
     out = []
     for w in windows:
-        for d in (w.first_free - timedelta(days=1), w.last_free):
-            m = d.strftime("%Y-%m")
-            if m not in out:
-                out.append(m)
-    return out
+        pair = ((w.first_free - timedelta(days=1)).strftime("%Y-%m"), w.last_free.strftime("%Y-%m"))
+        for p in {pair, (pair[0], pair[0]), (pair[1], pair[1])}:
+            if p not in out:
+                out.append(p)
+    return sorted(out)
 
 
-def fetch(origin: str, month: str, s: requests.Session, dest: str | None = None) -> list[dict]:
-    p = dict(origin=origin, departure_at=month, return_at=month, direct="true",
+def fetch(origin: str, month: tuple[str, str], s: requests.Session, dest: str | None = None) -> list[dict]:
+    p = dict(origin=origin, departure_at=month[0], return_at=month[1], direct="true",
              one_way="false", sorting="price", currency="pln", limit=1000)
     if dest:
         p["destination"] = dest

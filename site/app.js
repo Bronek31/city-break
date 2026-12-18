@@ -593,8 +593,12 @@ $("max").addEventListener("input", e => { state.max = +e.target.value; $("maxOut
     $("warn").hidden = false;
   }
   render();
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (h.startsWith("t=")) openDetail(h.slice(2));
+  const fromHash = () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (h.startsWith("t=")) openDetail(h.slice(2));
+  };
+  fromHash();
+  addEventListener("hashchange", fromHash);
 })();
 
 /* ---------- app install + push notifications ---------- */
