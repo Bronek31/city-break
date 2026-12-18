@@ -113,7 +113,7 @@
           "name": "Powrót i lotnisko",
           "what": "Planuj bufor.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

@@ -7,29 +7,133 @@
   "checked": "2026-12",
   "intro": "Katalońskie miasteczko na zachodnim wybrzeżu Sardynii: mury na skałach nad morzem, wąskie uliczki i Grota Neptuna kilka kilometrów dalej. Idealne na krótki wypad z morzem w tle.",
   "season_note": "Najlepiej kwiecień–październik. Zimą (listopad–marzec) rejsy do Groty Neptuna często nie pływają, a część knajp jest zamknięta; do groty dojedziesz wtedy autobusem lub taksówką.",
-  "transfer": {"how": "Autobus ARST z lotniska (ok. 10 km) do centrum Alghero; bilet z automatu w hali przylotów", "minutes": 25, "price": 1.5, "per": "osoba, w jedną stronę", "source": null},
+  "transfer": {
+    "how": "Autobus ARST z lotniska (ok. 10 km) do centrum Alghero; bilet z automatu w hali przylotów",
+    "minutes": 25,
+    "price": 1.5,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
   "costs": {
-    "transit_day": {"label": "brak biletu dobowego, miasto stare jest na piechotę", "price": 0.0, "source": null},
-    "coffee": {"label": "caffè przy barze", "price": 1.3, "source": null},
-    "beer": {"label": "piwo 0,5 l (Ichnusa) w barze", "price": 5.0, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 55.0, "source": null}
+    "transit_day": {
+      "label": "brak biletu dobowego, miasto stare jest na piechotę",
+      "price": 0.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "caffè przy barze",
+      "price": 1.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l (Ichnusa) w barze",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 55.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Stare miasto i mury", "stops": [
-      {"name": "Bastioni i Lungomare Dante", "what": "Spacer po murach obronnych nad morzem, najlepiej o zachodzie słońca.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Cattedrale di Santa Maria", "what": "Katedra z dzwonnicą w stylu katalońskim, w sercu starego miasta.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Torre di Porta a Terra", "what": "Wieża obronna z widokiem na dachy starego miasta.", "minutes": 30, "price": 3.0, "booking_tip": "Cena orientacyjna; w sezonie bywa sprzedawana w bilecie łączonym.", "source": null},
-      {"name": "Uliczki Barceloneta i Via Carlo Alberto", "what": "Sklepiki z koralem, gelaterie i kolacja w jednej z trattorii.", "minutes": 120, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Spiaggia di Maria Pia / Lido San Giovanni", "what": "Plaża miejska; latem kąpiel, poza sezonem spacer.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
-    ]},
-    {"title": "Dzień 2: Capo Caccia i Grota Neptuna", "stops": [
-      {"name": "Rejs z portu Alghero do Capo Caccia", "what": "Łódź pod klify półwyspu Capo Caccia, ok. 2,5 h razem z wejściem do groty.", "minutes": 90, "price": 16.0, "booking_tip": "Rejsy kursują od wiosny do jesieni; kup bilet w kasie na nabrzeżu, cena orientacyjna.", "source": null},
-      {"name": "Grotta di Nettuno", "what": "Duża jaskinia krasowa na poziomie morza, zwiedzanie z przewodnikiem.", "minutes": 45, "price": 18.0, "booking_tip": "W sezonie rezerwuj godzinę wejścia online; bilet do groty jest osobny od rejsu.", "source": "https://grottadinettuno.it/en/info-ticket/"},
-      {"name": "Spacer po porcie i obiad z owocami morza", "what": "Powrót do miasta i obiad przed lotniskiem.", "minutes": 75, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Stare miasto i mury",
+      "stops": [
+        {
+          "name": "Bastioni i Lungomare Dante",
+          "what": "Spacer po murach obronnych nad morzem, najlepiej o zachodzie słońca.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Cattedrale di Santa Maria",
+          "what": "Katedra z dzwonnicą w stylu katalońskim, w sercu starego miasta.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Torre di Porta a Terra",
+          "what": "Wieża obronna z widokiem na dachy starego miasta.",
+          "minutes": 30,
+          "price": 3.0,
+          "booking_tip": "Cena orientacyjna; w sezonie bywa sprzedawana w bilecie łączonym.",
+          "source": null
+        },
+        {
+          "name": "Uliczki Barceloneta i Via Carlo Alberto",
+          "what": "Sklepiki z koralem, gelaterie i kolacja w jednej z trattorii.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Spiaggia di Maria Pia / Lido San Giovanni",
+          "what": "Plaża miejska; latem kąpiel, poza sezonem spacer.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Capo Caccia i Grota Neptuna",
+      "stops": [
+        {
+          "name": "Rejs z portu Alghero do Capo Caccia",
+          "what": "Łódź pod klify półwyspu Capo Caccia, ok. 2,5 h razem z wejściem do groty.",
+          "minutes": 90,
+          "price": 16.0,
+          "booking_tip": "Rejsy kursują od wiosny do jesieni; kup bilet w kasie na nabrzeżu, cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Grotta di Nettuno",
+          "what": "Duża jaskinia krasowa na poziomie morza, zwiedzanie z przewodnikiem.",
+          "minutes": 45,
+          "price": 18.0,
+          "booking_tip": "W sezonie rezerwuj godzinę wejścia online; bilet do groty jest osobny od rejsu.",
+          "source": "https://grottadinettuno.it/en/info-ticket/"
+        },
+        {
+          "name": "Spacer po porcie i obiad z owocami morza",
+          "what": "Powrót do miasta i obiad przed lotniskiem.",
+          "minutes": 75,
+          "price": null,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
-  "food": ["Spaghetti alla bottarga lub malloreddus: ok. 12–14 EUR", "Aragosta alla catalana (homar po katalońsku): zwykle 35–50 EUR za porcję", "Seadas (ciasto z serem i miodem): ok. 5 EUR", "Pizza lub panino w barze: 6–9 EUR"],
-  "free": ["Spacer po murach i bastionach", "Katedra i stare miasto", "Plaże miejskie", "Zachód słońca z Bastione Magellano"],
-  "tips": ["Zamiast rejsu możesz wybrać autobus do Capo Caccia i zejść 654 stopniami Escala del Cabirol: taniej, ale ok. 1 h marszu w jedną stronę; cena groty bez zmian.", "Lotnisko jest blisko, ale kursy ARST w niedzielę i zimą są rzadsze: sprawdź rozkład przed powrotem.", "Wynajem auta nie jest konieczny przy 2 dniach, ale daje dostęp do plaż Le Bombarde i Porto Ferro.", "Italia: w kawiarniach przy stoliku płacisz drożej niż przy barze."],
-  "budget_per_person": {"entries": 37.0, "transit": 3.0, "food": 70.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 1,5 EUR w jedną stronę)"}
+  "food": [
+    "Spaghetti alla bottarga lub malloreddus: ok. 12–14 EUR",
+    "Aragosta alla catalana (homar po katalońsku): zwykle 35–50 EUR za porcję",
+    "Seadas (ciasto z serem i miodem): ok. 5 EUR",
+    "Pizza lub panino w barze: 6–9 EUR"
+  ],
+  "free": [
+    "Spacer po murach i bastionach",
+    "Katedra i stare miasto",
+    "Plaże miejskie",
+    "Zachód słońca z Bastione Magellano"
+  ],
+  "tips": [
+    "Zamiast rejsu możesz wybrać autobus do Capo Caccia i zejść 654 stopniami Escala del Cabirol: taniej, ale ok. 1 h marszu w jedną stronę; cena groty bez zmian.",
+    "Lotnisko jest blisko, ale kursy ARST w niedzielę i zimą są rzadsze: sprawdź rozkład przed powrotem.",
+    "Wynajem auta nie jest konieczny przy 2 dniach, ale daje dostęp do plaż Le Bombarde i Porto Ferro.",
+    "Italia: w kawiarniach przy stoliku płacisz drożej niż przy barze."
+  ],
+  "budget_per_person": {
+    "entries": 37.0,
+    "transit": 3.0,
+    "food": 70.0,
+    "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 1,5 EUR w jedną stronę)"
+  }
 }

@@ -20,14 +20,24 @@ const dayRange = (a, b) => {
   return `${A.getDate()} ${MONTHS[A.getMonth()]} – ${B.getDate()} ${MONTHS[B.getMonth()]}`;
 };
 const MODE = { car: "autem", public: "komunikacją" };
+const HOLIDAY_SHORT = { "Wigilia Bożego Narodzenia": "Wigilia", "Boże Narodzenie (pierwszy dzień)": "Święta",
+  "Boże Narodzenie (drugi dzień)": "Święta", "Nowy Rok": "Nowy Rok", "Święto Trzech Króli": "Trzech Króli" };
+const ORIGIN_NAME = { KTW: "Katowice-Pyrzowice", KRK: "Kraków-Balice" };
+const lower1 = x => x ? x.charAt(0).toLowerCase() + x.slice(1) : x;
 const ICON = {
   x: `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>`,
   ext: `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>`,
   next: `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`,
 };
+/* Pearl: flight-price and time rules come from the scan; the price cap is re-checked for the chosen number of people */
+function isPearl(t) {
+  const max = DATA?.pearl_rules?.max_total_pln ?? Infinity;
+  const other = (t.not_pearl_because || []).filter(r => r !== "za drogo");
+  return !other.length && cost(t).pp <= max;
+}
 /* Pearl proof: the flight price now against the usual (median) price of this route in the scan */
 function vsHtml(t) {
-  if (!t.pearl || !t.median_flights || (t.median_n ?? 3) < 3 || t.vs_median >= 0.97) return "";
+  if (!isPearl(t) || !t.median_flights || (t.median_n ?? 3) < 3 || t.vs_median >= 0.97) return "";
   const pct = Math.round((1 - t.vs_median) * 100);
   return `<div class="vs">
     <span>Loty zwykle <b>${zl(t.median_flights)} zł</b>, teraz <span class="now">${zl(t.price_flights)} zł</span> za osobę, ${pct}% taniej</span>
@@ -55,11 +65,13 @@ const destName = t => t.transfer?.target_city || t.city;
 
 /* ---------- filtering ---------- */
 function baseTrips() {
-  return DATA.trips.filter(t => state.airport === "ALL" || t.origin === state.airport);
+  const now = Date.now();
+  return DATA.trips.filter(t => (state.airport === "ALL" || t.origin === state.airport)
+    && new Date(cost(t).accessMode.leave_home) > now);
 }
 function visibleTrips() {
   return baseTrips()
-    .filter(t => (!state.pearlsOnly || t.pearl) && cost(t).pp <= state.max)
+    .filter(t => (!state.pearlsOnly || isPearl(t)) && cost(t).pp <= state.max)
     .filter(t => !state.week || t.window.from === state.week)
     .filter(t => !state.city || t.dest === state.city)
     .sort((a, b) => cost(a).pp - cost(b).pp);
@@ -70,14 +82,14 @@ function ticket(t, big = false) {
   const c = cost(t);
   const tag = big ? "h2" : "h3";
   return `
-  <button class="ticket${t.pearl ? " is-pearl" : ""}" data-id="${esc(t.id)}" aria-label="${esc(destName(t))}, szczegóły wyjazdu">
+  <button class="ticket${isPearl(t) ? " is-pearl" : ""}" data-id="${esc(t.id)}" aria-label="${esc(destName(t))}, szczegóły wyjazdu">
     <div class="main">
-      ${t.pearl ? `<span class="pearl-mark">Perełka</span>` : ""}
+      ${isPearl(t) ? `<span class="pearl-mark">Perełka</span>` : ""}
       <${tag} class="city">${esc(destName(t))}</${tag}>
       <div class="country">${esc(t.country)}${t.transfer?.target_city && t.transfer.target_city !== t.city ? `, lotnisko ${esc(t.city)}` : ""}, lot z ${t.origin === "KTW" ? "Katowic" : "Krakowa"}</div>
       <div class="legs">
         <div class="leg"><b>tam</b><span>${when(t.out_dep)}, lądowanie ${hm(t.out_arr)}</span></div>
-        <div class="leg"><b>powrót</b><span>${when(t.in_dep)}, w domu ${when(c.accessMode.back_home)}</span></div>
+        <div class="leg"><b>powrót</b><span>${when(t.in_dep)}, w domu ${t.in_dep.slice(0, 10) === c.accessMode.back_home.slice(0, 10) ? hm(c.accessMode.back_home) : when(c.accessMode.back_home)}</span></div>
       </div>
       <div class="facts">
         <span>${Math.round(t.hours_on_site)} h w mieście</span>
@@ -98,30 +110,37 @@ function ticket(t, big = false) {
 
 function renderHero(trips) {
   const best = trips[0];
-  const head = `<h1>Tanie weekendy z Katowic i Krakowa, liczone od drzwi do drzwi</h1>`;
+  const head = `<h1>Tanie weekendy z Katowic i Krakowa, liczone od drzwi do drzwi</h1>`;
   $("hero").innerHTML = best
     ? `${head}<p class="lead">Najtańszy teraz: <b>${esc(destName(best))}, ${dayRange(best.window.from, best.window.to)}</b>. Wylot po pracy w piątek albo w weekend, w domu najpóźniej w niedzielę w nocy.</p>${ticket(best, true)}`
-    : `${head}<p class="lead">Nic nie pasuje do filtrów. Podnieś limit ceny albo wyłącz „Tylko perełki”.</p>`;
+    : `${head}<p class="lead">${state.week || state.city
+        ? `Brak wyjazdów w wybranym terminie albo mieście. <button id="clearF" class="more">Pokaż wszystkie</button>`
+        : "Nic nie pasuje do filtrów. Podnieś limit ceny albo wyłącz „Tylko perełki”."}</p>`;
 }
 
 function renderWeeks() {
-  const trips = baseTrips().filter(t => !state.pearlsOnly || t.pearl);
+  const all = baseTrips().filter(t => cost(t).pp <= state.max);
+  const trips = all.filter(t => !state.pearlsOnly || isPearl(t));
+  $("weeksTitle").textContent = state.pearlsOnly ? "Najtańsza perełka w każdy weekend, za osobę" : "Najtańszy wyjazd w każdy weekend, za osobę";
   const mins = DATA.windows.map(w => {
-    const ts = trips.filter(t => t.window.from === w.from);
-    return { w, min: ts.length ? Math.min(...ts.map(t => cost(t).pp)) : null, n: ts.length };
-  });
-  const prices = mins.filter(m => m.min != null).map(m => m.min);
+    const ts = trips.filter(t => t.window.from === w.from).sort((a, b) => cost(a).pp - cost(b).pp);
+    return { w, best: ts[0] || null, n: ts.length, any: all.filter(t => t.window.from === w.from).length };
+  }).filter(m => new Date(m.w.to + "T23:59") > new Date());
+  const prices = mins.filter(m => m.best).map(m => cost(m.best).pp);
   const hi = Math.max(...prices, 1), lo = Math.min(...prices, hi);
-  $("weeks").innerHTML = mins.map(({ w, min, n }) => {
+  $("weeks").innerHTML = mins.map(({ w, best, n, any }) => {
     const A = new Date(w.from), B = new Date(w.to);
     const label = w.from === w.to ? `${A.getDate()} ${MON_SHORT[A.getMonth()]}` :
       A.getMonth() === B.getMonth() ? `${A.getDate()}–${B.getDate()} ${MON_SHORT[A.getMonth()]}` :
       `${A.getDate()} ${MON_SHORT[A.getMonth()]}–${B.getDate()} ${MON_SHORT[B.getMonth()]}`;
+    const min = best ? cost(best).pp : null;
     const h = min == null ? 0 : Math.max(6, 100 * min / hi);
-    return `<button class="week${min != null && min <= lo * 1.08 ? " cheap" : ""}" data-week="${w.from}" aria-pressed="${state.week === w.from}">
-      <span class="bar-box">${min == null ? "" : `<span class="bar" style="height:${h}%"></span>`}</span>
-      <span class="p${min == null ? " none" : ""}">${min == null ? "brak" : `${zl(min)} zł`}</span>
-      <span class="d"><b>${label}</b>${w.long ? "długi weekend" : n ? plural(n, "wyjazd", "wyjazdy", "wyjazdów") : ""}</span>
+    const cls = min != null && min <= lo * 1.08 ? (isPearl(best) ? " cheap is-pearl" : " cheap") : "";
+    const count = n ? plural(n, "wyjazd", "wyjazdy", "wyjazdów") : any ? "bez perełek" : "brak lotów";
+    return `<button class="week${cls}" data-week="${w.from}" aria-pressed="${state.week === w.from}"${n ? "" : " disabled"}>
+      <span class="bar-box">${min == null ? "" : `<span class="wbar" style="height:${h}%"></span>`}</span>
+      <span class="p${min == null ? " none" : ""}">${min == null ? "–" : `${zl(min)} zł`}</span>
+      <span class="d"><b>${label}</b>${w.long ? "długi weekend, " : ""}${count}</span>
     </button>`;
   }).join("");
 }
@@ -130,14 +149,16 @@ function renderWeeks() {
 const LAST_MINUTE_DAYS = 14;
 function packageCard(p) {
   const n = state.people;
-  const off = p.catalog_pp > p.price_pp * 1.01 ? Math.round((1 - p.price_pp / p.catalog_pp) * 100) : 0;
+  const ref = p.lowest_30d_pp || p.catalog_pp;         // Omnibus lowest 30-day price beats the catalogue price
+  const off = ref > p.price_pp * 1.01 ? Math.round((1 - p.price_pp / ref) * 100) : 0;
+  const refLabel = p.lowest_30d_pp ? "najniższa z 30 dni" : "katalogowo";
   const dates = p.out_dep ? `${when(p.out_dep)} → ${when(p.in_arr)}` : `${p.out_date} → ${p.in_date}`;
   return `<a class="pkg" href="${esc(p.url)}" target="_blank" rel="noopener">
     <span class="pkg-src">${esc(p.supplier)}, lot z ${p.origin === "KTW" ? "Katowic" : "Krakowa"}</span>
     <span class="pkg-dest">${esc(p.dest)}</span>
     <span class="pkg-hotel">${esc(p.title)}${p.meal ? `, ${esc(p.meal.toLowerCase())}` : ""}</span>
     <span class="pkg-dates">${dates}, ${plural(p.nights, "noc", "noce", "nocy")}${p.hours_confirmed ? "" : ", godziny lotów do potwierdzenia"}</span>
-    <span class="pkg-price"><b>${zl(p.price_pp * n)} zł</b> za ${plural(n, "osobę", "osoby", "osób")}, lot + hotel${off ? `<span class="pkg-off">katalogowo ${zl(p.catalog_pp * n)} zł, ${off}% taniej</span>` : ""}</span>
+    <span class="pkg-price"><b>${zl(p.price_pp * 2)} zł</b> za 2 osoby w pokoju 2-osobowym, lot + hotel${n !== 2 ? `, dla ${plural(n, "osoby", "osób", "osób")} cena w ofercie` : ""}${off ? `<span class="pkg-off">${refLabel} ${zl(ref * 2)} zł, teraz ${off}% taniej</span>` : ""}</span>
     <span class="open-hint">Zobacz ofertę ${ICON.ext}</span>
   </a>`;
 }
@@ -162,14 +183,14 @@ function renderLastMinute() {
         : `<p class="empty">W najbliższych ${LAST_MINUTE_DAYS} dniach nie ma lotów bezpośrednich, które mieszczą się w wolnym czasie.</p>`}
     </div>
     <div class="lm-block">
-      <h3>Biura podróży: lot + hotel w wolne dni <span class="tag">krótkie pakiety last minute, które mieszczą się w weekendzie albo w długim weekendzie, cena za ${plural(state.people, "osobę", "osoby", "osób")}</span></h3>
+      <h3>Biura podróży: lot + hotel w wolne dni <span class="tag">krótkie pakiety last minute, które mieszczą się w weekendzie albo w długim weekendzie, ceny z oferty dla 2 osób</span></h3>
       ${pPick.length ? `<div class="pkgs">${pPick.map(packageCard).join("")}</div>`
         : `<p class="empty">Żaden krótki pakiet last minute nie mieści się teraz w wolnych dniach. Biura latają czarterami głównie w środku tygodnia, więc pasują zwykle tylko długie weekendy.</p>`}
     </div>
     ${deals.length ? `<div class="lm-block">
       <h3>Okazje z blogów z wylotem z Katowic lub Krakowa <span class="tag">lastminuter.pl i fly4free.pl, sprawdź daty: część to tygodniowe wyjazdy</span></h3>
       <ul class="deals">${deals.slice(0, 8).map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>
-        <span class="deal-meta">${esc(d.source)}${d.weekend ? ", weekendowo" : d.long ? ", tydzień, wymaga urlopu" : ""}</span></li>`).join("")}</ul>
+        <span class="deal-meta">${esc(d.source)}${d.weekend ? ", weekendowo" : d.long ? ", tydzień, wymaga urlopu" : ", termin do sprawdzenia"}</span></li>`).join("")}</ul>
     </div>` : ""}`;
 }
 
@@ -180,12 +201,12 @@ function renderList(trips) {
   const html = [...byWin.values()].filter(w => w.trips.length).map(w => {
     const shown = open.has(w.from) ? w.trips : w.trips.slice(0, 6);
     return `<section class="weekend">
-      <h2>${dayRange(w.from, w.to)}${w.holidays.length ? `<span class="tag">${w.long ? "długi weekend: " : ""}${esc(w.holidays.join(", "))}</span>` : ""}</h2>
+      <h2>${dayRange(w.from, w.to)}${w.holidays.length ? `<span class="tag">${w.long ? "długi weekend: " : ""}${esc([...new Set(w.holidays.map(h => HOLIDAY_SHORT[h] || h))].join(", "))}</span>` : ""}</h2>
       <div class="grid">${shown.map(t => ticket(t)).join("")}</div>
       ${w.trips.length > shown.length ? `<button class="more" data-win="${w.from}">Pokaż wszystkie (${w.trips.length})</button>` : ""}
     </section>`;
   }).join("");
-  $("list").innerHTML = html || (trips.length ? "" : `<p class="empty">Brak innych wyjazdów w tych filtrach.</p>`);
+  $("list").innerHTML = html || (trips.length ? "" : `<p class="empty">Nic nie pasuje do filtrów.</p>`);
   $("count").textContent = plural(trips.length, "wyjazd", "wyjazdy", "wyjazdów");
 
   const f = [];
@@ -254,23 +275,23 @@ function detailHtml(t, g, loading) {
   const onSite = b ? n * ((pln(b.entries, cur) || 0) + (pln(b.transit, cur) || 0) + (pln(b.food, cur) || 0)) : null;
   const tr = t.transfer;
   const timeline = [
-    [a.leave_home, `Wyjście z domu, ${a.mode === "car" ? `autem na lotnisko ${t.origin_name}` : `komunikacją na lotnisko ${t.origin_name}`}`],
-    [t.out_dep, `Wylot ${t.flights[0] || ""} do ${t.city}`],
-    [t.out_arr, `Lądowanie${tr ? `, potem ${esc(tr.how)} (${tr.minutes} min)` : ""}`],
-    [t.in_dep, `Wylot powrotny ${t.flights[1] || ""}${tr ? `, z centrum wyjdźcie ok. ${hm(new Date(new Date(t.in_dep) - (tr.minutes + 90) * 60000).toISOString().slice(0, 19))}` : ""}`],
+    [a.leave_home, `Wyjście z domu, ${MODE[a.mode]} na lotnisko ${ORIGIN_NAME[t.origin] || t.origin}`],
+    [t.out_dep, `Wylot ${t.flights[0] || ""}, ${t.origin} → ${t.dest} (${esc(t.city)})`],
+    [t.out_arr, `Lądowanie${tr ? `, dalej ${esc(lower1(tr.how))}, ok. ${tr.minutes} min` : ""}`],
+    [t.in_dep, `Wylot powrotny ${t.flights[1] || ""}${tr ? `, z centrum wyjdźcie ok. ${hm(new Date(new Date(t.in_dep) - (tr.minutes + 90) * 60000))}` : ""}`],
     [t.in_arr, `Lądowanie w ${t.origin === "KTW" ? "Katowicach" : "Krakowie"}`],
     [a.back_home, "W domu"],
   ];
   return `
-  <div class="d-head${t.pearl ? " is-pearl" : ""}">
+  <div class="d-head${isPearl(t) ? " is-pearl" : ""}">
     <button class="d-close" data-close aria-label="Zamknij">${ICON.x}</button>
-    ${t.pearl ? `<span class="pearl-mark">Perełka</span>` : ""}
+    ${isPearl(t) ? `<span class="pearl-mark">Perełka</span>` : ""}
     <h2 class="city" id="dTitle">${esc(destName(t))}</h2>
     <div class="country">${esc(t.country)}, ${dayRange(t.window.from, t.window.to)}, ${plural(n, "osoba", "osoby", "osób")}</div>
     ${vsHtml(t)}
     ${g?.intro ? `<p class="d-intro">${esc(g.intro)}</p>` : ""}
   </div>
-  <div class="d-body${t.pearl ? " is-pearl" : ""}">
+  <div class="d-body${isPearl(t) ? " is-pearl" : ""}">
     <section>
       <h3>Ile to kosztuje</h3>
       <table class="costs">
@@ -383,7 +404,7 @@ const Globe = (() => {
 
     // sea: one ink tone, a small shift toward the lit side
     const sea = ctx.createRadialGradient(cx - r * .3, cy - r * .35, r * .1, cx, cy, r);
-    sea.addColorStop(0, "#121621"); sea.addColorStop(1, "#0c0f16");
+    sea.addColorStop(0, "#10131b"); sea.addColorStop(1, "#0b0d14");
     ctx.fillStyle = sea; ctx.beginPath(); path({ type: "Sphere" }); ctx.fill();
     ctx.strokeStyle = "rgba(238,240,245,.04)"; ctx.lineWidth = .6; ctx.beginPath(); path(graticule); ctx.stroke();
     if (land) {
@@ -400,7 +421,7 @@ const Globe = (() => {
       const line = { type: "LineString", coordinates: pts };
       const hot = hover === arc.t.dest;
       ctx.lineWidth = hot ? 2 : 1.2;
-      ctx.strokeStyle = hot ? "#f2c14e" : arc.t.pearl ? "rgba(242,193,78,.55)" : "rgba(163,169,184,.4)";
+      ctx.strokeStyle = hot ? "#f2c14e" : isPearl(arc.t) ? "rgba(242,193,78,.55)" : "rgba(163,169,184,.4)";
       ctx.beginPath(); path(line); ctx.stroke();
       // plane
       if (grow >= 1) {
@@ -428,7 +449,7 @@ const Globe = (() => {
     const placed = order.map(d => { const [x, y] = projection(d.at); return { x: x - 5, y: y - 5, w: 10, h: 10, self: d }; });
     for (const o of placed) {
       const d = o.self, x = o.x + 5, y = o.y + 5;
-      ctx.fillStyle = d.t.pearl ? "#f2c14e" : "#a3a9b8";
+      ctx.fillStyle = isPearl(d.t) ? "#f2c14e" : "#a3a9b8";
       ctx.beginPath(); ctx.arc(x, y, hover === d.t.dest ? 4.5 : 3.5, 0, 2 * Math.PI); ctx.fill();
       ctx.strokeStyle = "#0b0d14"; ctx.lineWidth = 1.5; ctx.stroke();
     }
@@ -443,7 +464,7 @@ const Globe = (() => {
       ctx.fillStyle = "rgba(11,13,20,.86)";
       ctx.beginPath(); ctx.roundRect(box.x, box.y, box.w, box.h, 4); ctx.fill();
       ctx.fillStyle = "#eef0f5"; ctx.fillText(name, box.x + 6, y + 1);
-      ctx.fillStyle = d.t.pearl ? "#f2c14e" : "#a3a9b8"; ctx.fillText(price, box.x + 6 + wn, y + 1);
+      ctx.fillStyle = isPearl(d.t) ? "#f2c14e" : "#a3a9b8"; ctx.fillText(price, box.x + 6 + wn, y + 1);
     }
   }
 

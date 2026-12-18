@@ -113,7 +113,7 @@
           "name": "Powrót i lunch",
           "what": "Lunch przed lotniskiem.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -137,7 +137,7 @@
     "Kobiety: ubiór zakrywający ramiona i kolana w medynie jest mile widziany."
   ],
   "budget_per_person": {
-    "entries": 80,
+    "entries": 95,
     "transit": 60,
     "food": 450,
     "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny w MAD, szacunki"

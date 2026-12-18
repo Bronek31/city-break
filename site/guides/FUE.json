@@ -7,28 +7,125 @@
   "checked": "2026-12",
   "intro": "Wyspa wiatru i wydm: Corralejo to turystyczna baza nad Parkiem Narodowym Dunas de Corralejo, a obok jest wyspa Lobos. Zamiast zwiedzania miasta bierzesz plażę i krajobraz.",
   "season_note": "Przez cały rok ok. 20–25 °C. Zimą woda ma ok. 19 °C i często wieje, latem gorąco i tłoczno: dobre na weekend w każdym miesiącu.",
-  "transfer": {"how": "Autobus linii 3 z lotniska do Puerto del Rosario, przesiadka na linię 6 do Corralejo", "minutes": 90, "price": 4.8, "per": "osoba, w jedną stronę", "source": "http://www.fuerteventuraairport.net/transport/buses.shtml"},
+  "transfer": {
+    "how": "Autobus linii 3 z lotniska do Puerto del Rosario, przesiadka na linię 6 do Corralejo",
+    "minutes": 90,
+    "price": 4.8,
+    "per": "osoba, w jedną stronę",
+    "source": "http://www.fuerteventuraairport.net/transport/buses.shtml"
+  },
   "costs": {
-    "transit_day": {"label": "brak biletu dobowego, Corralejo na piechotę", "price": 0.0, "source": null},
-    "coffee": {"label": "café cortado / con leche", "price": 1.6, "source": null},
-    "beer": {"label": "piwo 0,5 l w barze", "price": 3.0, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 45.0, "source": null}
+    "transit_day": {
+      "label": "brak biletu dobowego, Corralejo na piechotę",
+      "price": 0.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "café cortado / con leche",
+      "price": 1.6,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Corralejo i wydmy", "stops": [
-      {"name": "Stare miasto i port w Corralejo", "what": "Port rybacki, promenada i kawiarnie.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Park Narodowy Dunas de Corralejo", "what": "Białe wydmy i długie plaże (Grandes Playas), darmowy wstęp.", "minutes": 180, "price": 0, "booking_tip": "Latem unikaj południa; weź wodę i krem.", "source": null},
-      {"name": "Playa del Moro i Playa Waikiki", "what": "Spokojniejsze, osłonięte plaże w mieście.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Kolacja w Corralejo", "what": "Ryby i papas arrugadas z mojo w knajpie przy porcie.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
-    ]},
-    {"title": "Dzień 2: Isla de Lobos", "stops": [
-      {"name": "Prom do Isla de Lobos", "what": "Prom z portu Corralejo, ok. 15–20 min w jedną stronę.", "minutes": 40, "price": 17.0, "booking_tip": "Cena ok. 17 EUR za bilet powrotny (źródła się różnią); wymagane darmowe zezwolenie Cabildo.", "source": null},
-      {"name": "Playa de la Concha i Puertito", "what": "Spacer po wyspie, lagunę i wioskę rybacką.", "minutes": 150, "price": 0, "booking_tip": "Ostatni prom powrotny sprawdź przed wyjazdem.", "source": null},
-      {"name": "Powrót autobusem na lotnisko", "what": "Linia 6 + 3; zarezerwuj zapas czasu.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Corralejo i wydmy",
+      "stops": [
+        {
+          "name": "Stare miasto i port w Corralejo",
+          "what": "Port rybacki, promenada i kawiarnie.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Park Narodowy Dunas de Corralejo",
+          "what": "Białe wydmy i długie plaże (Grandes Playas), darmowy wstęp.",
+          "minutes": 180,
+          "price": 0,
+          "booking_tip": "Latem unikaj południa; weź wodę i krem.",
+          "source": null
+        },
+        {
+          "name": "Playa del Moro i Playa Waikiki",
+          "what": "Spokojniejsze, osłonięte plaże w mieście.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kolacja w Corralejo",
+          "what": "Ryby i papas arrugadas z mojo w knajpie przy porcie.",
+          "minutes": 90,
+          "price": null,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Isla de Lobos",
+      "stops": [
+        {
+          "name": "Prom do Isla de Lobos",
+          "what": "Prom z portu Corralejo, ok. 15–20 min w jedną stronę.",
+          "minutes": 40,
+          "price": 17.0,
+          "booking_tip": "Cena ok. 17 EUR za bilet powrotny (źródła się różnią); wymagane darmowe zezwolenie Cabildo.",
+          "source": null
+        },
+        {
+          "name": "Playa de la Concha i Puertito",
+          "what": "Spacer po wyspie, lagunę i wioskę rybacką.",
+          "minutes": 150,
+          "price": 0,
+          "booking_tip": "Ostatni prom powrotny sprawdź przed wyjazdem.",
+          "source": null
+        },
+        {
+          "name": "Powrót autobusem na lotnisko",
+          "what": "Linia 6 + 3; zarezerwuj zapas czasu.",
+          "minutes": 90,
+          "price": null,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
-  "food": ["Papas arrugadas con mojo: ok. 5–6 EUR", "Queso majorero (kozi ser): ok. 6–8 EUR", "Świeże ryby (vieja): 18–25 EUR", "Gofio i cabra: dania lokalne 12–18 EUR"],
-  "free": ["Wydmy Dunas de Corralejo", "Plaże Corralejo", "Promenada i port", "Widok na Lanzarote z plaży"],
-  "tips": ["Transfer z lotniska to ok. 1,5 h i dwa autobusy (1,40 + 3,40 EUR), rozkład linii 6 sprawdź na stronie Tiadhe; taxi/Uber ok. 60 EUR.", "Bilet na Isla de Lobos wymaga zezwolenia Cabildo (darmowe, online) oraz osobnego biletu na prom.", "Wiatr jest codziennością; zimą weź bluzę nawet na plażę.", "Samochód ułatwia (Cotillo, Betancuria), ale w 2 dni nie jest konieczny."],
-  "budget_per_person": {"entries": 17.0, "transit": 0.0, "food": 50.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 4,8 EUR w jedną stronę)"}
+  "food": [
+    "Papas arrugadas con mojo: ok. 5–6 EUR",
+    "Queso majorero (kozi ser): ok. 6–8 EUR",
+    "Świeże ryby (vieja): 18–25 EUR",
+    "Gofio i cabra: dania lokalne 12–18 EUR"
+  ],
+  "free": [
+    "Wydmy Dunas de Corralejo",
+    "Plaże Corralejo",
+    "Promenada i port",
+    "Widok na Lanzarote z plaży"
+  ],
+  "tips": [
+    "Transfer z lotniska to ok. 1,5 h i dwa autobusy (1,40 + 3,40 EUR), rozkład linii 6 sprawdź na stronie Tiadhe; taxi/Uber ok. 60 EUR.",
+    "Bilet na Isla de Lobos wymaga zezwolenia Cabildo (darmowe, online) oraz osobnego biletu na prom.",
+    "Wiatr jest codziennością; zimą weź bluzę nawet na plażę.",
+    "Samochód ułatwia (Cotillo, Betancuria), ale w 2 dni nie jest konieczny."
+  ],
+  "budget_per_person": {
+    "entries": 17.0,
+    "transit": 0.0,
+    "food": 50.0,
+    "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 4,8 EUR w jedną stronę)"
+  }
 }

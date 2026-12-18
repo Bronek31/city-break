@@ -105,7 +105,7 @@
           "name": "Lunch na Immermannstraße (japońska dzielnica)",
           "what": "Düsseldorf ma największą japońską społeczność w Niemczech: ramen, sushi i sklepy.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

@@ -10,9 +10,9 @@
   "transfer": {
     "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
     "minutes": 40,
-    "price": 139.0,
+    "price": 129.0,
     "per": "osoba, w jedną stronę",
-    "source": null
+    "source": "https://www.thetraveler.org/arlanda-express-or-airport-bus-best-stockholm-transfer/"
   },
   "costs": {
     "transit_day": {

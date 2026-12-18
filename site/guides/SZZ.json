@@ -113,7 +113,7 @@
           "name": "Lunch w Starym Mieście",
           "what": "Obiad przed lotniskiem.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -137,7 +137,7 @@
     "Ceny muzeów mogą się różnić."
   ],
   "budget_per_person": {
-    "entries": 45,
+    "entries": 85,
     "transit": 30,
     "food": 160,
     "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny w PLN szacunkowe"

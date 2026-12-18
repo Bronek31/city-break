@@ -76,7 +76,7 @@
           "name": "Kolacja z rybami",
           "what": "Arrosticini (jagnięce szaszłyki) lub brodetto di pesce w knajpie nad morzem.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -105,7 +105,7 @@
           "name": "Powrót i lunch w Pescarze",
           "what": "Arrosticini w Pescarze przed lotniskiem.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

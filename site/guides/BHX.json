@@ -89,7 +89,7 @@
           "name": "Balti Triangle (brunch)",
           "what": "Dzielnica z tanimi indyjskimi i pakistańskimi knajpami.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },

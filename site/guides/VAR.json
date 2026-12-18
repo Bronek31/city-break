@@ -113,7 +113,7 @@
           "name": "Powrót na lotnisko",
           "what": "Autobus 409.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

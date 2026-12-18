@@ -24,7 +24,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 ITAKA = "https://www.itaka.pl"
 ITAKA_ORIGINS = {"KTW": "z-katowic", "KRK": "z-krakowa"}
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
-HREF = re.compile(r'href="(/[^"]+,([A-Z0-9]+)/\?id=([^"&]+))')
+HREF = re.compile(r'href="(/[^"]+,([A-Z0-9]+)/\?id(?:%5B0%5D)?=([^"&]+))')
 
 
 def _dt(day: str, hm: str | None) -> datetime | None:

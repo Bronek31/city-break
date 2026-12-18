@@ -76,7 +76,7 @@
           "name": "Suki w medynie i kolacja na tarasie",
           "what": "Targowanie obowiązkowe; kolacja na dachu z widokiem na plac.",
           "minutes": 120,
-          "price": 0,
+          "price": null,
           "booking_tip": "Ceny w sukach negocjuj: zaczynaj od 30-40% pierwszej oferty.",
           "source": null
         }
@@ -113,7 +113,7 @@
           "name": "Autobus 19 na lotnisko",
           "what": "Zapas czasu: korki bywają duże.",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -140,7 +140,7 @@
     "W piątek wiele miejsc zamkniętych w południe na modlitwę."
   ],
   "budget_per_person": {
-    "entries": 340.0,
+    "entries": 490.0,
     "transit": 120.0,
     "food": 380.0,
     "note": "2 dni, bez noclegu i lotów; transfer 2x 30 MAD (źródło: przewodnik 2026); ceny wejść szacunkowe, nie potwierdzone oficjalnie"

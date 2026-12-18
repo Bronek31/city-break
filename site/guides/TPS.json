@@ -113,7 +113,7 @@
           "name": "Obiad i powrót na lotnisko",
           "what": "Kuskus rybny na pożegnanie.",
           "minutes": 90,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

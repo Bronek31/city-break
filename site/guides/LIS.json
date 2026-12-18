@@ -7,28 +7,126 @@
   "checked": "2026-12",
   "intro": "Wzgórza, żółte tramwaje, azulejos i pastéis de nata; Lizbona jest tania jak na stolicę zachodniej Europy, a lotnisko leży 20 minut metrem od centrum.",
   "season_note": "Zimą 9-16°C, sporo słońca, ale i deszcz; mało turystów. Wąskie, strome ulice po deszczu są śliskie, weź wygodne buty.",
-  "transfer": {"how": "Metro, linia czerwona z lotniska do Alameda lub Saldanha, przesiadka do centrum (bilet 1,90 EUR + karta Viva Viagem 0,50 EUR)", "minutes": 25, "price": 2.4, "per": "osoba, w jedną stronę (z kartą Viva Viagem; wielorazowa)", "source": "https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf"},
+  "transfer": {
+    "how": "Metro, linia czerwona z lotniska do Alameda lub Saldanha, przesiadka do centrum (bilet 1,90 EUR + karta Viva Viagem 0,50 EUR)",
+    "minutes": 25,
+    "price": 2.4,
+    "per": "osoba, w jedną stronę (z kartą Viva Viagem; wielorazowa)",
+    "source": "https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf"
+  },
   "costs": {
-    "transit_day": {"label": "bilet 24 h Carris/Metro (z tramwajami i windami, w tym tramwajem 28)", "price": 7.25, "source": "https://carris.pt/en/buy/occasional-journeys-2/"},
-    "coffee": {"label": "bica (espresso) w pasteleria", "price": 1.0, "source": null},
-    "beer": {"label": "imperial (0,2 l) lub 0,5 l w barze", "price": 2.5, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 35.0, "source": null}
+    "transit_day": {
+      "label": "bilet 24 h Carris/Metro (z tramwajami i windami, w tym tramwajem 28)",
+      "price": 7.25,
+      "source": "https://carris.pt/en/buy/occasional-journeys-2/"
+    },
+    "coffee": {
+      "label": "bica (espresso) w pasteleria",
+      "price": 1.0,
+      "source": null
+    },
+    "beer": {
+      "label": "imperial (0,2 l) lub 0,5 l w barze",
+      "price": 2.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Alfama i Baixa", "stops": [
-      {"name": "Castelo de São Jorge", "what": "Zamek na wzgórzu z widokiem na całą Lizbonę i Tag; najlepszy panoramiczny punkt.", "minutes": 90, "price": 15.0, "booking_tip": "Cena orientacyjna; bilety online są tańsze o ok. 1-2 EUR.", "source": null},
-      {"name": "Alfama i Sé (katedra)", "what": "Labirynt wąskich uliczek, miradouro Santa Luzia i romańska katedra (wejście do katedry bezpłatne, klasztor płatny).", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Praça do Comércio i Rua Augusta", "what": "Wielki plac nad rzeką z łukiem triumfalnym, deptak Rua Augusta i winda Santa Justa z zewnątrz.", "minutes": 60, "price": 0, "booking_tip": "Winda Santa Justa ok. 6 EUR; bilet 24 h jej nie obejmuje w pełni - sprawdź zasady na miejscu.", "source": null},
-      {"name": "Chiado i Bairro Alto", "what": "Księgarnie, Convento do Carmo bez dachu i wieczorem bary z jedzeniem i fado.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Tramwaj 28", "what": "Jazda po wzgórzach między Alfama a Estrela; włączony w bilet 24 h, ok. 3,10 EUR w jedną stronę gdzie indziej.", "minutes": 45, "price": 0, "booking_tip": "Wsiadaj na pętli (Martim Moniz) o 8-9 rano, w ciągu dnia długie kolejki.", "source": null}
-    ]},
-    {"title": "Dzień 2: Belém", "stops": [
-      {"name": "Mosteiro dos Jerónimos", "what": "Manuelińskie arcydzieło: klasztor z kamiennymi kolumnami, grób Vasco da Gamy.", "minutes": 75, "price": 18.0, "booking_tip": "Cena z lokalnych źródeł ok. 10-18 EUR; sprawdź oficjalną stronę. Zamknięty w poniedziałek, otwarty w niedzielę.", "source": "https://www.lisbontourism.org/lisboa-card/"},
-      {"name": "Torre de Belém", "what": "Symbol Lizbony nad rzeką, w 2026 po remoncie; wejście płatne, zdjęcia z zewnątrz za darmo.", "minutes": 45, "price": 15.0, "booking_tip": "Cena orientacyjna; sprawdź godziny i konieczność rezerwacji czasowej.", "source": "https://www.lisbontourism.org/lisboa-card/"},
-      {"name": "Pastéis de Belém", "what": "Oryginalne ciastka nata z 1837 r.; kolejka jest szybka, kup na wynos (ok. 1,50 EUR za sztukę).", "minutes": 30, "price": 1.5, "booking_tip": null, "source": null},
-      {"name": "Pomnik Odkrywców (Padrão dos Descobrimentos)", "what": "Monument nad Tagiem; sam pomnik z zewnątrz za darmo, wjazd na taras płatny.", "minutes": 20, "price": 0, "booking_tip": null, "source": null},
-      {"name": "LX Factory", "what": "Dawna fabryka z księgarniami, sklepami i knajpami; w niedzielę działa targ.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Alfama i Baixa",
+      "stops": [
+        {
+          "name": "Castelo de São Jorge",
+          "what": "Zamek na wzgórzu z widokiem na całą Lizbonę i Tag; najlepszy panoramiczny punkt.",
+          "minutes": 90,
+          "price": 15.0,
+          "booking_tip": "Cena orientacyjna; bilety online są tańsze o ok. 1-2 EUR.",
+          "source": null
+        },
+        {
+          "name": "Alfama i Sé (katedra)",
+          "what": "Labirynt wąskich uliczek, miradouro Santa Luzia i romańska katedra (wejście do katedry bezpłatne, klasztor płatny).",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Praça do Comércio i Rua Augusta",
+          "what": "Wielki plac nad rzeką z łukiem triumfalnym, deptak Rua Augusta i winda Santa Justa z zewnątrz.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": "Winda Santa Justa ok. 6 EUR; bilet 24 h jej nie obejmuje w pełni - sprawdź zasady na miejscu.",
+          "source": null
+        },
+        {
+          "name": "Chiado i Bairro Alto",
+          "what": "Księgarnie, Convento do Carmo bez dachu i wieczorem bary z jedzeniem i fado.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Tramwaj 28",
+          "what": "Jazda po wzgórzach między Alfama a Estrela; włączony w bilet 24 h, ok. 3,10 EUR w jedną stronę gdzie indziej.",
+          "minutes": 45,
+          "price": null,
+          "booking_tip": "Wsiadaj na pętli (Martim Moniz) o 8-9 rano, w ciągu dnia długie kolejki.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Belém",
+      "stops": [
+        {
+          "name": "Mosteiro dos Jerónimos",
+          "what": "Manuelińskie arcydzieło: klasztor z kamiennymi kolumnami, grób Vasco da Gamy.",
+          "minutes": 75,
+          "price": 18.0,
+          "booking_tip": "Cena z lokalnych źródeł ok. 10-18 EUR; sprawdź oficjalną stronę. Zamknięty w poniedziałek, otwarty w niedzielę.",
+          "source": "https://www.lisbontourism.org/lisboa-card/"
+        },
+        {
+          "name": "Torre de Belém",
+          "what": "Symbol Lizbony nad rzeką, w 2026 po remoncie; wejście płatne, zdjęcia z zewnątrz za darmo.",
+          "minutes": 45,
+          "price": 15.0,
+          "booking_tip": "Cena orientacyjna; sprawdź godziny i konieczność rezerwacji czasowej.",
+          "source": "https://www.lisbontourism.org/lisboa-card/"
+        },
+        {
+          "name": "Pastéis de Belém",
+          "what": "Oryginalne ciastka nata z 1837 r.; kolejka jest szybka, kup na wynos (ok. 1,50 EUR za sztukę).",
+          "minutes": 30,
+          "price": 1.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pomnik Odkrywców (Padrão dos Descobrimentos)",
+          "what": "Monument nad Tagiem; sam pomnik z zewnątrz za darmo, wjazd na taras płatny.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "LX Factory",
+          "what": "Dawna fabryka z księgarniami, sklepami i knajpami; w niedzielę działa targ.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
   "food": [
     "Pastel de nata: ok. 1,20-1,80 EUR",
@@ -52,5 +150,10 @@
     "Wiele muzeów jest zamkniętych w poniedziałek; w niedzielę działają z krótszymi godzinami.",
     "Ceny atrakcji (zamek, Jerónimos, Belém) bywają podawane różnie w źródłach - potwierdź przed zakupem."
   ],
-  "budget_per_person": {"entries": 49.5, "transit": 7.25, "food": 40.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum"}
+  "budget_per_person": {
+    "entries": 49.5,
+    "transit": 7.25,
+    "food": 40.0,
+    "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum"
+  }
 }

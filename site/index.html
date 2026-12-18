@@ -31,16 +31,9 @@
   <div class="hero-text" id="hero"></div>
   <div class="globe-wrap" id="globeWrap">
     <canvas id="globe" aria-label="Globus z trasami lotów do najlepszych miast" role="img"></canvas>
-    <p class="globe-hint">Przeciągnij, żeby obrócić, kółkiem przybliż, kliknij miasto, żeby zobaczyć jego wyjazdy</p>
+    <p class="globe-hint"><span class="h-mouse">Przeciągnij, żeby obrócić, kółkiem przybliż, kliknij miasto, żeby zobaczyć jego wyjazdy</span><span class="h-touch">Dotknij miasta, żeby zobaczyć jego wyjazdy</span></p>
   </div>
 </section>
-
-<section class="weeks-wrap" aria-label="Najtańszy wyjazd w każdy weekend">
-  <div class="weeks-head"><span>Najtańszy wyjazd w każdy weekend, za osobę</span><span>niższy słupek, taniej</span></div>
-  <div class="weeks" id="weeks"></div>
-</section>
-
-<section class="lastminute wrap" id="lastMinute" aria-label="Last minute" hidden></section>
 
 <div class="filters wrap" role="group" aria-label="Filtry">
   <label class="check"><input type="checkbox" id="pearlsOnly" checked> Tylko perełki</label>
@@ -50,6 +43,15 @@
 </div>
 <p class="pearl-rule wrap" id="pearlRule"></p>
 <p class="warn wrap" id="warn" hidden></p>
+
+<section class="weeks-wrap" aria-label="Najtańszy wyjazd w każdy weekend">
+  <div class="weeks-head"><span id="weeksTitle">Najtańsza perełka w każdy weekend, za osobę</span><span>niższy słupek, taniej</span></div>
+  <div class="weeks" id="weeks"></div>
+</section>
+
+<section class="lastminute wrap" id="lastMinute" aria-label="Last minute" hidden></section>
+
+
 
 <main class="wrap" id="list"></main>
 

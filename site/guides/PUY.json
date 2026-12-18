@@ -105,7 +105,7 @@
           "name": "Powrót i lunch",
           "what": "Uliczki starego miasta i jedzenie przed lotniskiem.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -131,7 +131,7 @@
     "Płatności kartą w większości miejsc, ale poza centrum bywa gotówka."
   ],
   "budget_per_person": {
-    "entries": 20.0,
+    "entries": 26.0,
     "transit": 10.0,
     "food": 55.0,
     "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 4 EUR (niepotwierdzone); ceny wejść orientacyjne (Arena ok. 11-12 USD wg listingów)"

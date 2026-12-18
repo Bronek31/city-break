@@ -105,7 +105,7 @@
           "name": "Powrót do portu i obiad",
           "what": "Czas na lunch i transfer na lotnisko.",
           "minutes": 90,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

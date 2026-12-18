@@ -44,7 +44,7 @@
           "name": "Old Market Square",
           "what": "Główny plac z ratuszem i lwami.",
           "minutes": 20,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },
@@ -76,7 +76,7 @@
           "name": "Lace Market i Hockley",
           "what": "Dzielnica z kawiarniami i barami.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

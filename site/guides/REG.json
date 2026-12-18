@@ -113,7 +113,7 @@
           "name": "Powrót i lunch w Reggio",
           "what": "Czas na obiad i dojazd na lotnisko.",
           "minutes": 90,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -137,7 +137,7 @@
     "Pociągi regionalne Trenitalia, bilet kup w automacie i skasuj."
   ],
   "budget_per_person": {
-    "entries": 11,
+    "entries": 19.5,
     "transit": 6,
     "food": 50,
     "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny muzeów i autobusu szacunkowe"

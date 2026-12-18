@@ -105,7 +105,7 @@
           "name": "Powrót na lotnisko",
           "what": "Bus 51 do lotniska ok. 50 min.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

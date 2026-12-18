@@ -105,7 +105,7 @@
           "name": "Borough Market",
           "what": "Targ z jedzeniem; w niedzielę otwarty krócej.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

@@ -7,30 +7,142 @@
   "checked": "2026-12",
   "intro": "Starożytne zabytki wśród gęstego, głośnego miasta, dobre jedzenie i ciepło jeszcze zimą. Zwiedza się głównie pieszo wokół Akropolu.",
   "season_note": "Zimą 10-15 stopni, mniej tłumów i krótsze kolejki. W listopadzie-marcu bilet na Akropol bywa tańszy, sprawdź przed zakupem.",
-  "transfer": {"how": "Autobus ekspresowy X95 z lotniska na plac Syntagma", "minutes": 60, "price": 5.5, "per": "osoba, w jedną stronę", "source": "https://www.thisisathens.org/plan-your-trip/getting-around/public-transport/"},
+  "transfer": {
+    "how": "Autobus ekspresowy X95 z lotniska na plac Syntagma",
+    "minutes": 60,
+    "price": 5.5,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.thisisathens.org/plan-your-trip/getting-around/public-transport/"
+  },
   "costs": {
-    "transit_day": {"label": "bilet 24 h na komunikację miejską (bez lotniska)", "price": 4.1, "source": "https://www.thisisathens.org/plan-your-trip/getting-around/public-transport/"},
-    "coffee": {"label": "kawa (frappe lub espresso) w kawiarni", "price": 3.0, "source": null},
-    "beer": {"label": "piwo 0,5 l w barze", "price": 5.0, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w tawernie, bez alkoholu", "price": 35.0, "source": null}
+    "transit_day": {
+      "label": "bilet 24 h na komunikację miejską (bez lotniska)",
+      "price": 4.1,
+      "source": "https://www.thisisathens.org/plan-your-trip/getting-around/public-transport/"
+    },
+    "coffee": {
+      "label": "kawa (frappe lub espresso) w kawiarni",
+      "price": 3.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w tawernie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Akropol i Plaka", "stops": [
-      {"name": "Akropol i Partenon", "what": "Główny zabytek miasta, wejście z biletem na wybraną godzinę.", "minutes": 150, "price": 30.0, "booking_tip": "Kup bilet online na wybrany slot, w sezonie zimowym cena może być niższa.", "source": "https://grandpl.com/en/greece/article/acropolis-tickets-vs-museum-entry-2026-official-prices--booking-guide/"},
-      {"name": "Muzeum Akropolu", "what": "Rzeźby z Akropolu w nowoczesnym budynku pod samym wzgórzem.", "minutes": 90, "price": 20.0, "booking_tip": "Wejście w pierwszą niedzielę miesiąca bywa bezpłatne w sezonie zimowym, sprawdź.", "source": "https://www.artvisitguide.com/acropolis-museum-tickets-guide/"},
-      {"name": "Plaka i ulica Adrianou", "what": "Wąskie uliczki pod Akropolem, sklepiki i tawerny.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Starożytna Agora i Świątynia Hefajstosa", "what": "Najlepiej zachowana świątynia w Grecji i ruiny agory.", "minutes": 75, "price": 10.0, "booking_tip": "Cena szacunkowa.", "source": null},
-      {"name": "Monastiraki i kolacja", "what": "Plac, bazar i widok na Akropol z tarasu po zmroku.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
-    ]},
-    {"title": "Dzień 2: Wzgórza i centrum", "stops": [
-      {"name": "Wzgórze Likawitos", "what": "Widok na całe miasto i morze, można wejść pieszo.", "minutes": 75, "price": 0, "booking_tip": "Kolejka linowa ok. 10 EUR (szacunek), pieszo za darmo.", "source": null},
-      {"name": "Plac Syntagma i zmiana warty", "what": "Parlament i ceremonia ewzonów.", "minutes": 30, "price": 0, "booking_tip": "Pełna zmiana w niedzielę o 11:00.", "source": null},
-      {"name": "Ogród Narodowy i Stadion Panatenajski", "what": "Spokojny park i marmurowy stadion pierwszych nowożytnych igrzysk.", "minutes": 60, "price": 10.0, "booking_tip": "Cena za stadion, szacunek.", "source": null},
-      {"name": "Targ Varvakios i Monastiraki w niedzielę", "what": "Targ pchli i uliczne jedzenie w niedzielę rano.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Akropol i Plaka",
+      "stops": [
+        {
+          "name": "Akropol i Partenon",
+          "what": "Główny zabytek miasta, wejście z biletem na wybraną godzinę.",
+          "minutes": 150,
+          "price": 30.0,
+          "booking_tip": "Kup bilet online na wybrany slot, w sezonie zimowym cena może być niższa.",
+          "source": "https://grandpl.com/en/greece/article/acropolis-tickets-vs-museum-entry-2026-official-prices--booking-guide/"
+        },
+        {
+          "name": "Muzeum Akropolu",
+          "what": "Rzeźby z Akropolu w nowoczesnym budynku pod samym wzgórzem.",
+          "minutes": 90,
+          "price": 20.0,
+          "booking_tip": "Wejście w pierwszą niedzielę miesiąca bywa bezpłatne w sezonie zimowym, sprawdź.",
+          "source": "https://www.artvisitguide.com/acropolis-museum-tickets-guide/"
+        },
+        {
+          "name": "Plaka i ulica Adrianou",
+          "what": "Wąskie uliczki pod Akropolem, sklepiki i tawerny.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Starożytna Agora i Świątynia Hefajstosa",
+          "what": "Najlepiej zachowana świątynia w Grecji i ruiny agory.",
+          "minutes": 75,
+          "price": 10.0,
+          "booking_tip": "Cena szacunkowa.",
+          "source": null
+        },
+        {
+          "name": "Monastiraki i kolacja",
+          "what": "Plac, bazar i widok na Akropol z tarasu po zmroku.",
+          "minutes": 90,
+          "price": null,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Wzgórza i centrum",
+      "stops": [
+        {
+          "name": "Wzgórze Likawitos",
+          "what": "Widok na całe miasto i morze, można wejść pieszo.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": "Kolejka linowa ok. 10 EUR (szacunek), pieszo za darmo.",
+          "source": null
+        },
+        {
+          "name": "Plac Syntagma i zmiana warty",
+          "what": "Parlament i ceremonia ewzonów.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": "Pełna zmiana w niedzielę o 11:00.",
+          "source": null
+        },
+        {
+          "name": "Ogród Narodowy i Stadion Panatenajski",
+          "what": "Spokojny park i marmurowy stadion pierwszych nowożytnych igrzysk.",
+          "minutes": 60,
+          "price": 10.0,
+          "booking_tip": "Cena za stadion, szacunek.",
+          "source": null
+        },
+        {
+          "name": "Targ Varvakios i Monastiraki w niedzielę",
+          "what": "Targ pchli i uliczne jedzenie w niedzielę rano.",
+          "minutes": 60,
+          "price": null,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
-  "food": ["Souvlaki z pitą, ok. 3-5 EUR", "Gyros w Monastiraki, ok. 3,5 EUR", "Sałatka grecka i musaka w tawernie, ok. 8-12 EUR", "Koulouri (obwarzanek) na śniadanie, ok. 1 EUR"],
-  "free": ["Plaka i Monastiraki", "Wzgórze Likawitos", "Ogród Narodowy", "Zmiana warty na Syntagma", "Wzgórze Filopappou z widokiem na Akropol"],
-  "tips": ["Z lotniska metrem jedzie się 40 min za 9 EUR, autobusem X95 godzinę za 5,50 EUR.", "Bilet 24 h nie obejmuje lotniska.", "Wejście na Akropol jest ciasne o 9:00 i w południe, wybierz późne popołudnie.", "Uważaj na kieszonkowców w metrze i w Monastiraki."],
-  "budget_per_person": {"entries": 60.0, "transit": 5.0, "food": 45.0, "note": "2 dni, bez noclegu i lotów; transit = bilet 24 h"}
+  "food": [
+    "Souvlaki z pitą, ok. 3-5 EUR",
+    "Gyros w Monastiraki, ok. 3,5 EUR",
+    "Sałatka grecka i musaka w tawernie, ok. 8-12 EUR",
+    "Koulouri (obwarzanek) na śniadanie, ok. 1 EUR"
+  ],
+  "free": [
+    "Plaka i Monastiraki",
+    "Wzgórze Likawitos",
+    "Ogród Narodowy",
+    "Zmiana warty na Syntagma",
+    "Wzgórze Filopappou z widokiem na Akropol"
+  ],
+  "tips": [
+    "Z lotniska metrem jedzie się 40 min za 9 EUR, autobusem X95 godzinę za 5,50 EUR.",
+    "Bilet 24 h nie obejmuje lotniska.",
+    "Wejście na Akropol jest ciasne o 9:00 i w południe, wybierz późne popołudnie.",
+    "Uważaj na kieszonkowców w metrze i w Monastiraki."
+  ],
+  "budget_per_person": {
+    "entries": 70.0,
+    "transit": 5.0,
+    "food": 45.0,
+    "note": "2 dni, bez noclegu i lotów; transit = bilet 24 h"
+  }
 }

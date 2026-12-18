@@ -76,7 +76,7 @@
           "name": "Pub z muzyką na żywo",
           "what": "Wieczór w jednym z pubów w centrum; muzyka bywa w weekendy.",
           "minutes": 90,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

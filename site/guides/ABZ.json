@@ -7,29 +7,134 @@
   "checked": "2026-12",
   "intro": "Szare granitowe miasto nad Morzem Północnym z darmowymi muzeami, portem i plażą. Z niego łatwo wyskoczyć do zamku Dunnottar nad klifem.",
   "season_note": "Zimą krótki dzień (zmierzch ok. 15:30), zimno i wietrznie. Dunnottar jest otwarty, ale w złą pogodę klify bywają zamknięte.",
-  "transfer": {"how": "Autobus 727 (Stagecoach) z lotniska do Union Square", "minutes": 25, "price": 5.0, "per": "osoba, w jedną stronę", "source": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-727-jet-service/"},
+  "transfer": {
+    "how": "Autobus 727 (Stagecoach) z lotniska do Union Square",
+    "minutes": 25,
+    "price": 5.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.aberdeenairport.com/transport-and-directions/aberdeen-airport-727-jet-service/"
+  },
   "costs": {
-    "transit_day": {"label": "bilet dobowy na autobusy w Aberdeen (szacunek)", "price": 5.5, "source": null},
-    "coffee": {"label": "kawa w kawiarni", "price": 3.2, "source": null},
-    "beer": {"label": "pinta piwa w pubie", "price": 5.2, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłym pubie lub restauracji, bez alkoholu", "price": 38.0, "source": null}
+    "transit_day": {
+      "label": "bilet dobowy na autobusy w Aberdeen (szacunek)",
+      "price": 5.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.2,
+      "source": null
+    },
+    "beer": {
+      "label": "pinta piwa w pubie",
+      "price": 5.2,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłym pubie lub restauracji, bez alkoholu",
+      "price": 38.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Centrum, muzea i port", "stops": [
-      {"name": "Union Street i Marischal College", "what": "Spacer główną ulicą i obok monumentalnego granitowego Marischal College.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Provost Skene's House", "what": "Najstarszy zachowany dom w mieście, wnętrza z XVII wieku.", "minutes": 30, "price": 0, "booking_tip": "Sprawdź godziny, zimą bywa otwarty krócej.", "source": null},
-      {"name": "Aberdeen Art Gallery", "what": "Dobra kolekcja sztuki brytyjskiej w odnowionym budynku, wstęp bezpłatny.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Aberdeen Maritime Museum", "what": "Historia portu i przemysłu naftowego, widok na dok.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Footdee (Fittie)", "what": "Mała wioska rybacka z kolorowymi domkami przy ujściu portu.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
-    ]},
-    {"title": "Dzień 2: Stonehaven i zamek Dunnottar", "stops": [
-      {"name": "Pociąg do Stonehaven", "what": "Ok. 15 minut pociągiem z Aberdeen, potem spacer po nadmorskiej promenadzie.", "minutes": 60, "price": 4.0, "booking_tip": "Cena to szacowany bilet w jedną stronę.", "source": null},
-      {"name": "Zamek Dunnottar", "what": "Ruiny zamku na klifie, ok. 2,5 km spaceru od Stonehaven ścieżką wzdłuż morza.", "minutes": 120, "price": 14.0, "booking_tip": "Sprawdź godziny otwarcia na zimę i kup bilet online, gdy to możliwe.", "source": null},
-      {"name": "Stary Aberdeen i katedra St Machar", "what": "Uniwersytet King's College i kamienna katedra, spokojna część miasta.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Centrum, muzea i port",
+      "stops": [
+        {
+          "name": "Union Street i Marischal College",
+          "what": "Spacer główną ulicą i obok monumentalnego granitowego Marischal College.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Provost Skene's House",
+          "what": "Najstarszy zachowany dom w mieście, wnętrza z XVII wieku.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": "Sprawdź godziny, zimą bywa otwarty krócej.",
+          "source": null
+        },
+        {
+          "name": "Aberdeen Art Gallery",
+          "what": "Dobra kolekcja sztuki brytyjskiej w odnowionym budynku, wstęp bezpłatny.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Aberdeen Maritime Museum",
+          "what": "Historia portu i przemysłu naftowego, widok na dok.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Footdee (Fittie)",
+          "what": "Mała wioska rybacka z kolorowymi domkami przy ujściu portu.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Stonehaven i zamek Dunnottar",
+      "stops": [
+        {
+          "name": "Pociąg do Stonehaven",
+          "what": "Ok. 15 minut pociągiem z Aberdeen, potem spacer po nadmorskiej promenadzie.",
+          "minutes": 60,
+          "price": 4.0,
+          "booking_tip": "Cena to szacowany bilet w jedną stronę.",
+          "source": null
+        },
+        {
+          "name": "Zamek Dunnottar",
+          "what": "Ruiny zamku na klifie, ok. 2,5 km spaceru od Stonehaven ścieżką wzdłuż morza.",
+          "minutes": 120,
+          "price": 14.0,
+          "booking_tip": "Sprawdź godziny otwarcia na zimę i kup bilet online, gdy to możliwe.",
+          "source": null
+        },
+        {
+          "name": "Stary Aberdeen i katedra St Machar",
+          "what": "Uniwersytet King's College i kamienna katedra, spokojna część miasta.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
-  "food": ["Rowie (aberdeen buttery) z piekarni, ok. 1,5 GBP", "Fish and chips w porcie, ok. 11-14 GBP za porcję", "Cullen skink (zupa rybna) w pubie, ok. 7-9 GBP", "Porridge i full Scottish breakfast, ok. 10-13 GBP"],
-  "free": ["Aberdeen Art Gallery", "Maritime Museum", "Provost Skene's House", "Plaża Aberdeen Beach", "Duthie Park Winter Gardens"],
-  "tips": ["Autobus 727 jeździ całą dobę i w niedzielę, ale rano sprawdź rozkład.", "W niedzielę pociągi do Stonehaven kursują rzadziej, zaplanuj powrót z wyprzedzeniem.", "Zabierz wiatroodporną kurtkę, nad morzem jest zimno nawet w słoneczny dzień.", "Płatność kartą działa niemal wszędzie."],
-  "budget_per_person": {"entries": 14.0, "transit": 13.0, "food": 55.0, "note": "2 dni, bez noclegu i lotów; transit = lokalny autobus + pociąg do Stonehaven"}
+  "food": [
+    "Rowie (aberdeen buttery) z piekarni, ok. 1,5 GBP",
+    "Fish and chips w porcie, ok. 11-14 GBP za porcję",
+    "Cullen skink (zupa rybna) w pubie, ok. 7-9 GBP",
+    "Porridge i full Scottish breakfast, ok. 10-13 GBP"
+  ],
+  "free": [
+    "Aberdeen Art Gallery",
+    "Maritime Museum",
+    "Provost Skene's House",
+    "Plaża Aberdeen Beach",
+    "Duthie Park Winter Gardens"
+  ],
+  "tips": [
+    "Autobus 727 jeździ całą dobę i w niedzielę, ale rano sprawdź rozkład.",
+    "W niedzielę pociągi do Stonehaven kursują rzadziej, zaplanuj powrót z wyprzedzeniem.",
+    "Zabierz wiatroodporną kurtkę, nad morzem jest zimno nawet w słoneczny dzień.",
+    "Płatność kartą działa niemal wszędzie."
+  ],
+  "budget_per_person": {
+    "entries": 18.0,
+    "transit": 13.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; transit = lokalny autobus + pociąg do Stonehaven"
+  }
 }

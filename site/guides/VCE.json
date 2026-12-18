@@ -44,7 +44,7 @@
           "name": "Rialto i targ rybny",
           "what": "Most i targ, rano najlepszy klimat.",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },
@@ -105,7 +105,7 @@
           "name": "Rejs vaporetto Kanałem Grande",
           "what": "Linia 1 lub 2, widok na pałace.",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

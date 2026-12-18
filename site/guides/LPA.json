@@ -113,7 +113,7 @@
           "name": "Las Canteras - lunch",
           "what": "Powrót nad ocean i lunch z widokiem.",
           "minutes": 90,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

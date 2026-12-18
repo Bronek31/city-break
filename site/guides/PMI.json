@@ -76,7 +76,7 @@
           "name": "Passeig des Born i wieczorna kolacja",
           "what": "Reprezentacyjna aleja ze sklepami; kolacja w tapas barze.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -113,7 +113,7 @@
           "name": "Lunch i powrót autobusem A1",
           "what": "Zjedz ensaimadę i jedź na lotnisko.",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

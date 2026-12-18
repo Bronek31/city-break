@@ -8,9 +8,9 @@
   "intro": "Podgorica sama w sobie jest mało atrakcyjna, więc plan jest na Kotor: Stare Miasto UNESCO w fiordzie, mury, Perast. To wypad nad Adriatyk w 2 dni.",
   "season_note": "Kwiecień–październik najlepiej; zimą Kotor działa, ale morze zimne i mniej połączeń.",
   "transfer": {
-    "how": "Pociąg lub autobus z lotniska do dworca w Podgoricy, potem autobus do Kotoru (ok. 1,5 h)",
-    "minutes": 120,
-    "price": 10.0,
+    "how": "Taksówka z lotniska na dworzec autobusowy w Podgoricy (ok. 10–15 EUR za auto), potem autobus do Kotoru (ok. 2 h, 8–10 EUR)",
+    "minutes": 165,
+    "price": 15.0,
     "per": "osoba, w jedną stronę",
     "source": null
   },
@@ -113,7 +113,7 @@
           "name": "Powrót do Podgoricy",
           "what": "Zapasowy czas na dojazd, planuj 2 h.",
           "minutes": 120,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -137,7 +137,7 @@
     "Powrót w niedzielę zaplanuj z buforem."
   ],
   "budget_per_person": {
-    "entries": 26,
+    "entries": 30,
     "transit": 12,
     "food": 45,
     "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; dojazd w obie strony ok. 20 EUR"

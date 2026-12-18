@@ -61,7 +61,7 @@ button { font: inherit; color: inherit; }
   display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 40px; align-items: center;
 }
 .hero-text h1 {
-  margin: 0 0 8px; font-weight: 500; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.08;
+  margin: 0 0 8px; font-weight: 500; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.08; text-wrap: balance;
   letter-spacing: -.02em; font-variation-settings: "wdth" 90; max-width: 14em;
 }
 .hero-text .lead { margin: 0 0 24px; color: var(--text-2); font-size: 17px; line-height: 26px; max-width: 34em; }
@@ -77,6 +77,11 @@ button { font: inherit; color: inherit; }
 .globe-wrap canvas:active { cursor: grabbing; }
 .globe-hint { margin: 4px 0 0; text-align: center; color: var(--muted); font-size: 13px; line-height: 20px; }
 .globe-wrap.failed { display: none; }
+.h-touch { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .globe-wrap canvas { touch-action: pan-y; }
+  .h-mouse { display: none; } .h-touch { display: inline; }
+}
 
 /* ---------- ticket ---------- */
 .ticket {
@@ -124,19 +129,22 @@ button { font: inherit; color: inherit; }
 
 /* ---------- weekend strip: one bar per weekend, height = cheapest price ---------- */
 .weeks-wrap { max-width: 1280px; margin: 0 auto 24px; padding: 0 32px; }
-.weeks-head { max-width: none; display: flex; justify-content: space-between; gap: 16px; margin-bottom: 8px; font-size: 13px; line-height: 20px; color: var(--muted); }
+.weeks-head { max-width: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin-bottom: 8px; font-size: 13px; line-height: 20px; color: var(--muted); }
 .weeks { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(84px, 1fr); gap: 4px; overflow-x: auto; padding-bottom: 4px; }
 .week {
-  display: grid; grid-template-rows: 64px auto auto; gap: 4px; padding: 8px; text-align: left; cursor: pointer;
+  display: grid; grid-template-rows: 64px auto auto; align-content: start; gap: 4px; padding: 8px; text-align: left; cursor: pointer;
   border: 1px solid transparent; border-radius: var(--r-control); background: none;
   transition: background-color .15s var(--ease), border-color .15s var(--ease);
 }
 .week:hover { background: var(--card); }
 .week[aria-pressed="true"] { background: var(--card); border-color: var(--hair-2); }
 .week .bar-box { display: flex; align-items: flex-end; border-bottom: 1px solid var(--hair-2); }
-.week .bar { width: 100%; min-height: 2px; border-radius: 2px 2px 0 0; background: #2a3040; transition: background-color .15s var(--ease); }
-.week:hover .bar { background: #3a4152; }
-.week.cheap .bar { background: var(--gold); }
+.week .wbar { width: 100%; min-height: 2px; border-radius: 2px 2px 0 0; background: #2a3040; transition: background-color .15s var(--ease); }
+.week:hover .wbar { background: #3a4152; }
+.week.cheap .wbar { background: var(--text-2); }
+.week.cheap.is-pearl .wbar { background: var(--gold); }
+.week:disabled { cursor: default; }
+.week:disabled:hover { background: none; }
 .week .p { font-weight: 500; font-size: 14px; line-height: 20px; }
 .week .p.none { color: var(--muted); font-weight: 400; }
 .week .d { font-size: 12px; line-height: 16px; color: var(--muted); }
@@ -170,6 +178,7 @@ button { font: inherit; color: inherit; }
 @media (max-width: 600px) { .deals li { flex-direction: column; gap: 2px; } .deal-meta { white-space: normal; } }
 
 /* ---------- filters ---------- */
+.filters.wrap { padding-inline: 0; width: calc(100% - 64px); max-width: 1216px; }
 .filters {
   display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding-block: 12px; margin-bottom: 8px;
   border-block: 1px solid var(--hair); font-size: 14px;
@@ -185,7 +194,7 @@ input[type=range] { accent-color: var(--text-2); width: 160px; }
 .active-filter button { display: grid; place-items: center; width: 20px; height: 20px; border: 0; background: none; cursor: pointer; color: var(--muted); border-radius: 4px; }
 .active-filter button:hover { color: var(--text); }
 .count { margin-left: auto; color: var(--muted); }
-.pearl-rule { margin: 0 auto 32px; color: var(--muted); font-size: 13px; line-height: 20px; }
+.pearl-rule { margin: 0 auto 24px; color: var(--muted); font-size: 13px; line-height: 20px; }
 .pearl-rule > span, .note > span { display: block; max-width: 80ch; }
 .pearl-rule b { color: var(--gold); font-weight: 500; }
 .warn { color: var(--red); margin: 0 auto 16px; }
@@ -218,7 +227,7 @@ dialog::backdrop { background: rgba(4, 5, 9, .72); }
 .d-head.is-pearl::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 8px; background: var(--stripe); }
 .d-head .city { font-size: clamp(44px, 7vw, 72px); letter-spacing: -.02em; }
 .d-close {
-  position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; display: grid; place-items: center;
+  position: sticky; top: 16px; float: right; margin: -16px -16px 0 16px; z-index: 1; width: 36px; height: 36px; display: grid; place-items: center;
   border: 1px solid var(--hair); background: var(--raised); border-radius: var(--r-control); cursor: pointer; color: var(--text-2);
 }
 .d-close:hover { color: var(--text); }
@@ -243,7 +252,7 @@ dialog::backdrop { background: rgba(4, 5, 9, .72); }
 .stop:first-of-type { border-top: 0; }
 .stop .what { grid-column: 1 / -1; color: var(--muted); font-size: 13px; line-height: 20px; }
 .stop .pr { white-space: nowrap; color: var(--text); }
-.lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; font-size: 14px; }
+.lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px; font-size: 14px; }
 .lists ul { margin: 0; padding-left: 16px; color: var(--text-2); }
 .lists li { margin-bottom: 4px; }
 .lists li::marker { color: var(--muted); }
@@ -268,10 +277,11 @@ dialog::backdrop { background: rgba(4, 5, 9, .72); }
 }
 @media (max-width: 600px) {
   .wrap, .bar, .hero, .weeks-wrap { padding-inline: 16px; }
+  .filters.wrap { padding-inline: 0; width: calc(100% - 32px); }
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
   .hero-text h1 { font-size: 36px; }
   .count { margin-left: 0; }
   .d-head, .d-body, .d-head.is-pearl, .d-body.is-pearl { padding-left: 24px; padding-right: 20px; }
-  .timeline li { grid-template-columns: 104px 1fr; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .hero .ticket { animation: rise .4s .1s var(--ease) both; }

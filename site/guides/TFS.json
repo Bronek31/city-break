@@ -8,11 +8,11 @@
   "intro": "Wyspa z wulkanem Teide, klifami Los Gigantes i ciepłem przez cały rok. Baza: Playa de las Américas / Costa Adeje, blisko lotniska i wielu atrakcji.",
   "season_note": "Zimą 19-22 °C na południu, ale Teide może być w śniegu; pogoda bywa zmienna, wiatr w Teide.",
   "transfer": {
-    "how": "Autobus Titsa z lotniska do Playa de las Américas (linie 343/711)",
+    "how": "Autobus Titsa linii 111 (rzadziej 343) z lotniska do Los Cristianos i Playa de las Américas",
     "minutes": 40,
     "price": 3.7,
     "per": "osoba, w jedną stronę",
-    "source": null
+    "source": "https://www.alsa.com/en/airports/tenerife-south"
   },
   "costs": {
     "transit_day": {
@@ -44,7 +44,7 @@
           "name": "Autobus lub wynajęte auto do Parku Narodowego Teide",
           "what": "Ok. 1,5 h w jedną stronę; najlepsza opcja to wynajem auta na dzień (ok. 30-50 €).",
           "minutes": 120,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },

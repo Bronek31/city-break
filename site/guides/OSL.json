@@ -84,7 +84,7 @@
           "name": "Kolacja w Grünerløkka",
           "what": "Kawiarnie, vintage i hipsterska dzielnica nad rzeką Akerselva.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -121,7 +121,7 @@
           "name": "Lunch i powrót na lotnisko",
           "what": "Zjedz coś prostego i jedź pociągiem Vy L12.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -149,7 +149,7 @@
     "Płatności kartą wszędzie; gotówka prawie niepotrzebna."
   ],
   "budget_per_person": {
-    "entries": 380.0,
+    "entries": 500.0,
     "transit": 450.0,
     "food": 600.0,
     "note": "2 dni, bez noclegu i lotów; transfer 2x 129 NOK + bilet 24 h 190 NOK (cena wg przewodników 2026, nieoficjalna)"

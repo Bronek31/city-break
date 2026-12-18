@@ -97,7 +97,7 @@
           "name": "Plaża Rabat i kawa nad oceanem",
           "what": "Promenada i plaża u stóp Kasbah.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },
@@ -105,7 +105,7 @@
           "name": "Rynek Rabat Ville i lunch",
           "what": "Zjedz tajine lub rybę w prostej knajpie.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },
@@ -113,7 +113,7 @@
           "name": "Tramwaj i taksówka na lotnisko",
           "what": "Zaplanuj ok. 1 h na dojazd.",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

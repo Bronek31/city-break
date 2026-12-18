@@ -134,13 +134,16 @@ def mark_pearls(trips: list[dict], cfg: dict) -> None:
         med = statistics.median(by_dest[t["dest"]])
         t["median_flights"] = round(med, 2)
         t["median_n"] = len(by_dest[t["dest"]])
-        t["vs_median"] = round(t["price_flights"] / med, 2) if med else 1.0
+        ratio = t["price_flights"] / med if med else 1.0
+        t["vs_median"] = round(ratio, 2)
         reasons = []
         if t["total"] > p["max_total_pln"]:
-            reasons.append("za drogo")
+            reasons.append("za drogo")       # the UI re-checks this one for the chosen number of people
         if t["hours_on_site"] < p["min_hours_on_site"]:
             reasons.append("za krótko na miejscu")
-        if len(by_dest[t["dest"]]) >= 3 and t["vs_median"] > p["max_vs_median"]:
+        if len(by_dest[t["dest"]]) < 3:
+            reasons.append("brak porównania")  # a pearl must prove it is cheaper than usual
+        elif ratio > p["max_vs_median"]:
             reasons.append("zwykła cena")
         t["pearl"] = not reasons
         t["not_pearl_because"] = reasons

@@ -76,7 +76,7 @@
           "name": "Kolacja w centrum",
           "what": "Piemoncka kuchnia.",
           "minutes": 90,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -113,7 +113,7 @@
           "name": "Powrót na lotnisko",
           "what": "Zapas czasu.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -137,7 +137,7 @@
     "W niedzielę część sklepów zamknięta."
   ],
   "budget_per_person": {
-    "entries": 27,
+    "entries": 33,
     "transit": 13,
     "food": 55,
     "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny muzeów i GTT szacunkowe"

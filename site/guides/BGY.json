@@ -10,7 +10,7 @@
   "transfer": {
     "how": "Autobus ATB linii 1 z lotniska do dworca w Bergamo (stamtąd funikular lub bus do Città Alta)",
     "minutes": 25,
-    "price": 2.6,
+    "price": 3.0,
     "per": "osoba, w jedną stronę",
     "source": "https://www.atb.bergamo.it/en/atb-network/tourism-in-bergamo/airport-bus"
   },
@@ -44,7 +44,7 @@
           "name": "Funikular do Città Alta",
           "what": "Zabytkowy funikular łączy dolne miasto z wysokim; obowiązuje bilet ATB.",
           "minutes": 15,
-          "price": 0,
+          "price": null,
           "booking_tip": "Wliczony w bilet ATB.",
           "source": null
         },
@@ -105,7 +105,7 @@
           "name": "Lunch z polentą",
           "what": "Polenta e osei i casoncelli w trattorii w Città Alta.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

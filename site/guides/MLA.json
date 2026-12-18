@@ -44,7 +44,7 @@
           "name": "City Gate i Republic Street",
           "what": "Główna ulica miasta z Pałacem Wielkiego Mistrza.",
           "minutes": 30,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },
@@ -105,7 +105,7 @@
           "name": "Strait Street i lunch",
           "what": "Wąska ulica z barami i kawiarniami w Valletcie.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

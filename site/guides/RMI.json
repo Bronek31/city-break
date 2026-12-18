@@ -113,7 +113,7 @@
           "name": "Obiad i powrót na lotnisko",
           "what": "Piadina na pożegnanie.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

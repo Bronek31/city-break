@@ -113,7 +113,7 @@
           "name": "Harbourside i prom",
           "what": "Spacer wzdłuż Floating Harbour i rejs promem do Temple Meads (ok. 2-5 £).",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

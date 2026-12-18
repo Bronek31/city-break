@@ -44,7 +44,7 @@
           "name": "Długi Targ i Fontanna Neptuna",
           "what": "Najładniejszy trakt Gdańska, Dwór Artusa, Złota Brama.",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         },

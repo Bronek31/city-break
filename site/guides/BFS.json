@@ -7,29 +7,134 @@
   "checked": "2026-12",
   "intro": "Miasto Titanica, kolorowych murali i dobrego jedzenia na St George's Market. Zwarte centrum, pubs z muzyką na żywo i ciekawa, trudna historia.",
   "season_note": "Najlepiej maj–wrzesień, ale i zimą działa: pogoda bywa mokra, więc warto mieć plan w muzeach.",
-  "transfer": {"how": "Airport Express 300 z lotniska Belfast International do dworca Grand Central", "minutes": 35, "price": 8.0, "per": "osoba, w jedną stronę", "source": "https://www.belfastairport.com/to-from/by-buscoach"},
+  "transfer": {
+    "how": "Airport Express 300 z lotniska Belfast International do dworca Grand Central",
+    "minutes": 35,
+    "price": 8.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.belfastairport.com/to-from/by-buscoach"
+  },
   "costs": {
-    "transit_day": {"label": "bilet dobowy Belfast Metro/Glider (szacunek; centrum wygodnie na piechotę)", "price": 5.0, "source": null},
-    "coffee": {"label": "flat white w kawiarni", "price": 3.3, "source": null},
-    "beer": {"label": "pint piwa w pubie", "price": 5.5, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 50.0, "source": null}
+    "transit_day": {
+      "label": "bilet dobowy Belfast Metro/Glider (szacunek; centrum wygodnie na piechotę)",
+      "price": 5.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "flat white w kawiarni",
+      "price": 3.3,
+      "source": null
+    },
+    "beer": {
+      "label": "pint piwa w pubie",
+      "price": 5.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 50.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Centrum i Titanic Quarter", "stops": [
-      {"name": "St George's Market", "what": "Sobotni targ z jedzeniem i rękodziełem w wiktoriańskiej hali.", "minutes": 60, "price": 0, "booking_tip": "W sobotę City Food & Craft Market; piątek i niedziela inne godziny.", "source": null},
-      {"name": "City Hall", "what": "Pałac ratusza z darmowym wejściem do holu i ogrodu; plac Donegall.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Black Taxi Tour po muralach", "what": "Jazda taksówką po Falls i Shankill z miejscowym kierowcą-przewodnikiem.", "minutes": 90, "price": 15.0, "booking_tip": "Cena orientacyjna na osobę (taxi dzieli się na 3–4 osoby); rezerwuj w dzień wcześniej.", "source": null},
-      {"name": "Titanic Belfast", "what": "Interaktywna wystawa w miejscu budowy statku; wliczone wejście na SS Nomadic.", "minutes": 150, "price": 24.95, "booking_tip": "Taniej online (24,95 GBP), przy kasie 26,95 GBP.", "source": "https://www.titanicbelfast.com/visitor-information/prices/"},
-      {"name": "Cathedral Quarter", "what": "Pubs i muzyka na żywo, np. The Dirty Onion, Duke of York.", "minutes": 120, "price": 0, "booking_tip": null, "source": null}
-    ]},
-    {"title": "Dzień 2: Muzeum i więzienie", "stops": [
-      {"name": "Botanic Gardens i Ulster Museum", "what": "Duże darmowe muzeum z mumią Takabuti i kolekcją sztuki.", "minutes": 120, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Crumlin Road Gaol", "what": "Więzienie z XIX w. zwiedzane z przewodnikiem, tunel do sądu.", "minutes": 75, "price": 16.5, "booking_tip": "Cena orientacyjna; rezerwuj termin online.", "source": null},
-      {"name": "Cave Hill lub Queen's Quarter", "what": "Widok na miasto z Napoleon's Nose albo spacer po dzielnicy uniwersyteckiej.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Centrum i Titanic Quarter",
+      "stops": [
+        {
+          "name": "St George's Market",
+          "what": "Sobotni targ z jedzeniem i rękodziełem w wiktoriańskiej hali.",
+          "minutes": 60,
+          "price": null,
+          "booking_tip": "W sobotę City Food & Craft Market; piątek i niedziela inne godziny.",
+          "source": null
+        },
+        {
+          "name": "City Hall",
+          "what": "Pałac ratusza z darmowym wejściem do holu i ogrodu; plac Donegall.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Black Taxi Tour po muralach",
+          "what": "Jazda taksówką po Falls i Shankill z miejscowym kierowcą-przewodnikiem.",
+          "minutes": 90,
+          "price": 15.0,
+          "booking_tip": "Cena orientacyjna na osobę (taxi dzieli się na 3–4 osoby); rezerwuj w dzień wcześniej.",
+          "source": null
+        },
+        {
+          "name": "Titanic Belfast",
+          "what": "Interaktywna wystawa w miejscu budowy statku; wliczone wejście na SS Nomadic.",
+          "minutes": 150,
+          "price": 24.95,
+          "booking_tip": "Taniej online (24,95 GBP), przy kasie 26,95 GBP.",
+          "source": "https://www.titanicbelfast.com/visitor-information/prices/"
+        },
+        {
+          "name": "Cathedral Quarter",
+          "what": "Pubs i muzyka na żywo, np. The Dirty Onion, Duke of York.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Muzeum i więzienie",
+      "stops": [
+        {
+          "name": "Botanic Gardens i Ulster Museum",
+          "what": "Duże darmowe muzeum z mumią Takabuti i kolekcją sztuki.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Crumlin Road Gaol",
+          "what": "Więzienie z XIX w. zwiedzane z przewodnikiem, tunel do sądu.",
+          "minutes": 75,
+          "price": 16.5,
+          "booking_tip": "Cena orientacyjna; rezerwuj termin online.",
+          "source": null
+        },
+        {
+          "name": "Cave Hill lub Queen's Quarter",
+          "what": "Widok na miasto z Napoleon's Nose albo spacer po dzielnicy uniwersyteckiej.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
-  "food": ["Ulster fry (śniadanie): ok. 9–12 GBP", "Fish and chips: ok. 10–13 GBP", "Soda bread i sernik w St George's Market: ok. 4–8 GBP", "Pub grub: 12–16 GBP"],
-  "free": ["St George's Market", "City Hall", "Ulster Museum i Botanic Gardens", "Peace Walls i murale (bez przewodnika)", "Cave Hill"],
-  "tips": ["Przystanek Grand Central to nowy dworzec; stamtąd do centrum 5 minut pieszo.", "Titanic Belfast jest dalej od centrum: kolejka Glider lub 25 min na piechotę.", "Do Giant's Causeway bez auta trzeba całego dnia: raczej nie na 2 dni.", "Płacisz funtami szkockimi lub angielskimi; banknoty z Północnej Irlandii nie zawsze są przyjmowane w Anglii."],
-  "budget_per_person": {"entries": 56.5, "transit": 5.0, "food": 65.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 8 GBP w jedną stronę; część źródeł podaje do 9,50 GBP)"}
+  "food": [
+    "Ulster fry (śniadanie): ok. 9–12 GBP",
+    "Fish and chips: ok. 10–13 GBP",
+    "Soda bread i sernik w St George's Market: ok. 4–8 GBP",
+    "Pub grub: 12–16 GBP"
+  ],
+  "free": [
+    "St George's Market",
+    "City Hall",
+    "Ulster Museum i Botanic Gardens",
+    "Peace Walls i murale (bez przewodnika)",
+    "Cave Hill"
+  ],
+  "tips": [
+    "Przystanek Grand Central to nowy dworzec; stamtąd do centrum 5 minut pieszo.",
+    "Titanic Belfast jest dalej od centrum: kolejka Glider lub 25 min na piechotę.",
+    "Do Giant's Causeway bez auta trzeba całego dnia: raczej nie na 2 dni.",
+    "Płacisz funtami szkockimi lub angielskimi; banknoty z Północnej Irlandii nie zawsze są przyjmowane w Anglii."
+  ],
+  "budget_per_person": {
+    "entries": 56.5,
+    "transit": 5.0,
+    "food": 65.0,
+    "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 8 GBP w jedną stronę; część źródeł podaje do 9,50 GBP)"
+  }
 }

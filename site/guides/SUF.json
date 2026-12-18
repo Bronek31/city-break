@@ -8,9 +8,9 @@
   "intro": "Lotnisko SUF leży w środku Kalabrii, więc docelowo jedziemy do Tropea - perły wybrzeża Tyrreńskiego z klifami i starym miastem, ok. 1 h autobusem lub pociągiem. Zimą spokojnie, ale nie na plażowanie.",
   "season_note": "Zimą 9-15 °C; wiele restauracji i kwater w Tropea jest zamkniętych poza sezonem, plaże puste.",
   "transfer": {
-    "how": "Autobus lub pociąg z lotniska/Lamezia Centrale do Tropea (szacunek; sprawdź rozkład)",
-    "minutes": 80,
-    "price": 6.5,
+    "how": "Autobus albo shuttle z lotniska na dworzec Lamezia Terme Centrale, potem pociąg regionalny do Tropei (często z przesiadką)",
+    "minutes": 100,
+    "price": 8.0,
     "per": "osoba, w jedną stronę",
     "source": null
   },
@@ -105,7 +105,7 @@
           "name": "Lunch i powrót na lotnisko",
           "what": "Wyjedź tak, by być na SUF min. 2,5 h przed lotem (dojazd 1-1,25 h).",
           "minutes": 90,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

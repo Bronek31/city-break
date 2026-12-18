@@ -7,29 +7,133 @@
   "checked": "2026-12",
   "intro": "Weneckie miasto na północnym zachodzie Krety z portem, tureckimi łaźniami i uliczkami pełnymi tawern. Zwarte stare miasto, a plaże są niedaleko.",
   "season_note": "Najlepiej kwiecień–październik. Zimą ok. 15 °C, część plaż i tawern zamknięta; Wąwóz Samaria jest otwarty tylko mniej więcej od maja do października.",
-  "transfer": {"how": "Autobus KTEL z lotniska (ok. 14 km) do dworca w Chanii, potem 10 min pieszo do portu", "minutes": 35, "price": 2.5, "per": "osoba, w jedną stronę", "source": "https://www.davestravelpages.com/chania-airport-to-chania-town/"},
+  "transfer": {
+    "how": "Autobus KTEL z lotniska (ok. 14 km) do dworca w Chanii, potem 10 min pieszo do portu",
+    "minutes": 35,
+    "price": 2.5,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.davestravelpages.com/chania-airport-to-chania-town/"
+  },
   "costs": {
-    "transit_day": {"label": "brak biletu dobowego, stare miasto jest na piechotę", "price": 0.0, "source": null},
-    "coffee": {"label": "freddo espresso w kawiarni", "price": 3.0, "source": null},
-    "beer": {"label": "piwo 0,5 l w barze", "price": 4.5, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej tawernie, bez alkoholu", "price": 45.0, "source": null}
+    "transit_day": {
+      "label": "brak biletu dobowego, stare miasto jest na piechotę",
+      "price": 0.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "freddo espresso w kawiarni",
+      "price": 3.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej tawernie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Port i stare miasto", "stops": [
-      {"name": "Wenecki port i latarnia morska", "what": "Spacer po nabrzeżu do latarni i meczetu Yali Tzami.", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Morskie Muzeum Krety i Firkas", "what": "Muzeum morskie w twierdzy Firkas z widokiem na port.", "minutes": 60, "price": 4.0, "booking_tip": "Cena orientacyjna, sprawdź godziny.", "source": null},
-      {"name": "Hala targowa (Agora)", "what": "Miejska hala z serami, oliwą i szybkim lunchem.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Splantzia i Topanas", "what": "Dzielnice z tawernami i sklepikami rzemieślniczymi.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Zachód słońca na murach Wenecji", "what": "Fortyfikacje nad portem; kolacja w tawernie przy porcie.", "minutes": 120, "price": 0, "booking_tip": null, "source": null}
-    ]},
-    {"title": "Dzień 2: Muzeum i plaża", "stops": [
-      {"name": "Muzeum Archeologiczne w Chanii", "what": "Zabytki minojskie i rzymskie w dawnym kościele św. Franciszka.", "minutes": 75, "price": 4.0, "booking_tip": "Cena orientacyjna; latem może być wyższa.", "source": null},
-      {"name": "Nea Chora", "what": "Plaża miejska i promenada z kawiarniami, 15 min pieszo od starego miasta.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Ostatni spacer po Kum Kapi i Splantzia", "what": "Mały spacer tuż przed wyjazdem na lotnisko.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Port i stare miasto",
+      "stops": [
+        {
+          "name": "Wenecki port i latarnia morska",
+          "what": "Spacer po nabrzeżu do latarni i meczetu Yali Tzami.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Morskie Muzeum Krety i Firkas",
+          "what": "Muzeum morskie w twierdzy Firkas z widokiem na port.",
+          "minutes": 60,
+          "price": 4.0,
+          "booking_tip": "Cena orientacyjna, sprawdź godziny.",
+          "source": null
+        },
+        {
+          "name": "Hala targowa (Agora)",
+          "what": "Miejska hala z serami, oliwą i szybkim lunchem.",
+          "minutes": 45,
+          "price": null,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Splantzia i Topanas",
+          "what": "Dzielnice z tawernami i sklepikami rzemieślniczymi.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Zachód słońca na murach Wenecji",
+          "what": "Fortyfikacje nad portem; kolacja w tawernie przy porcie.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Muzeum i plaża",
+      "stops": [
+        {
+          "name": "Muzeum Archeologiczne w Chanii",
+          "what": "Zabytki minojskie i rzymskie w dawnym kościele św. Franciszka.",
+          "minutes": 75,
+          "price": 4.0,
+          "booking_tip": "Cena orientacyjna; latem może być wyższa.",
+          "source": null
+        },
+        {
+          "name": "Nea Chora",
+          "what": "Plaża miejska i promenada z kawiarniami, 15 min pieszo od starego miasta.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Ostatni spacer po Kum Kapi i Splantzia",
+          "what": "Mały spacer tuż przed wyjazdem na lotnisko.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
-  "food": ["Dakos (sucharek z pomidorami i serem): ok. 7–9 EUR", "Kalitsounia (ciastka serowe): ok. 1,5 EUR", "Souvlaki / gyros: 3,5–4 EUR", "Gotowane ślimaki lub rybki: 12–18 EUR"],
-  "free": ["Wenecki port i latarnia", "Mury weneckie i zachód słońca", "Agora", "Plaża Nea Chora"],
-  "tips": ["Wąwóz Samaria (ok. 10 EUR wstępu, od 2025) wymaga całego dnia i jest otwarty tylko latem: nie pasuje do weekendu.", "Bilet na bus kupisz u kierowcy gotówką lub w kasie; autobusów jest ok. 10 dziennie, więc zaplanuj powrót na lotnisko.", "Plaże Elafonisi i Balos wymagają samochodu lub całodniowego rejsu: poza weekendem.", "Zimą wieje: kurtka obowiązkowa."],
-  "budget_per_person": {"entries": 8.0, "transit": 0.0, "food": 55.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 2,5 EUR w jedną stronę)"}
+  "food": [
+    "Dakos (sucharek z pomidorami i serem): ok. 7–9 EUR",
+    "Kalitsounia (ciastka serowe): ok. 1,5 EUR",
+    "Souvlaki / gyros: 3,5–4 EUR",
+    "Gotowane ślimaki lub rybki: 12–18 EUR"
+  ],
+  "free": [
+    "Wenecki port i latarnia",
+    "Mury weneckie i zachód słońca",
+    "Agora",
+    "Plaża Nea Chora"
+  ],
+  "tips": [
+    "Wąwóz Samaria (ok. 10 EUR wstępu, od 2025) wymaga całego dnia i jest otwarty tylko latem: nie pasuje do weekendu.",
+    "Bilet na bus kupisz u kierowcy gotówką lub w kasie; autobusów jest ok. 10 dziennie, więc zaplanuj powrót na lotnisko.",
+    "Plaże Elafonisi i Balos wymagają samochodu lub całodniowego rejsu: poza weekendem.",
+    "Zimą wieje: kurtka obowiązkowa."
+  ],
+  "budget_per_person": {
+    "entries": 8.0,
+    "transit": 0.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 2,5 EUR w jedną stronę)"
+  }
 }

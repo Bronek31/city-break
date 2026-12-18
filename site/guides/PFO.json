@@ -76,7 +76,7 @@
           "name": "Kolacja w tawernie przy porcie",
           "what": "Meze za dwoje.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

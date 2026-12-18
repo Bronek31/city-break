@@ -105,7 +105,7 @@
           "name": "Powrót na EIN",
           "what": "Pociąg + autobus 400; zaplanuj ok. 2,5 h do odlotu.",
           "minutes": 115,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

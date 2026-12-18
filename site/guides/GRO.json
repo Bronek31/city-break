@@ -113,7 +113,7 @@
           "name": "Ostatnie zakupy na Carrer Santa Clara i lunch",
           "what": "Krótki spacer po handlowej ulicy i ostatnie tapas.",
           "minutes": 60,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }

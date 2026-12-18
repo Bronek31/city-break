@@ -7,27 +7,118 @@
   "checked": "2026-12",
   "intro": "Bari Vecchia to żywa, niedużą starówka, gdzie babcie robią makaron na ulicy, a kuchnia apulijska jest tania i świetna. Z Bari łatwo dojechać pociągiem do białego Polignano a Mare.",
   "season_note": "Zimą 8-14°C, wiatr od morza i deszcze; mało turystów. Polignano a Mare i plaże są wtedy spokojne, ale część restauracji i atrakcji ma krótsze godziny lub jest zamknięta.",
-  "transfer": {"how": "Pociąg Ferrotramviaria z lotniska do Bari Centrale", "minutes": 25, "price": 5.3, "per": "osoba, w jedną stronę", "source": "https://blog.gettransfer.com/from-bari-airport-to-bari-city-center-best-transport-options"},
+  "transfer": {
+    "how": "Pociąg Ferrotramviaria z lotniska do Bari Centrale",
+    "minutes": 25,
+    "price": 5.3,
+    "per": "osoba, w jedną stronę",
+    "source": "https://blog.gettransfer.com/from-bari-airport-to-bari-city-center-best-transport-options"
+  },
   "costs": {
-    "transit_day": {"label": "dwa przejazdy autobusem miejskim AMTAB lub pociąg do Polignano w jedną stronę", "price": 4.0, "source": null},
-    "coffee": {"label": "espresso w barze (przy ladzie)", "price": 1.2, "source": null},
-    "beer": {"label": "piwo 0,4-0,5 l w barze", "price": 4.5, "source": null},
-    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 40.0, "source": null}
+    "transit_day": {
+      "label": "dwa przejazdy autobusem miejskim AMTAB lub pociąg do Polignano w jedną stronę",
+      "price": 4.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "espresso w barze (przy ladzie)",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,4-0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
   },
   "days": [
-    {"title": "Dzień 1: Bari Vecchia i starówka", "stops": [
-      {"name": "Bari Vecchia i Strada delle Orecchiette", "what": "Uliczka, gdzie lokalne signore ręcznie robią orecchiette i sprzedają je z progów domów.", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Bazylika św. Mikołaja (San Nicola)", "what": "Romańska bazylika z relikwiami św. Mikołaja, ważna dla katolików i prawosławnych; krypta z grobem.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Katedra San Sabino i Piazza Mercantile", "what": "Prosta romańska katedra i plac z kawiarniami, dobre miejsce na przerwę.", "minutes": 40, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Castello Svevo", "what": "Nadmorska twierdza Fryderyka II z dziedzińcem i wystawami; prosty obiekt na krótką wizytę.", "minutes": 60, "price": 10.0, "booking_tip": "Cena orientacyjna; sprawdź godziny, zimą bywają krótsze.", "source": null},
-      {"name": "Lungomare Nazario Sauro i Murat", "what": "Spacer promenadą nad morzem, Teatro Petruzzelli, deptak Via Sparano na zakupy i aperitivo.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
-    ]},
-    {"title": "Dzień 2: Polignano a Mare", "stops": [
-      {"name": "Pociąg z Bari do Polignano a Mare", "what": "Regionalny pociąg Trenitalia, ok. 30-35 min; bilet kup w automacie lub aplikacji i skasuj przed jazdą.", "minutes": 35, "price": 3.5, "booking_tip": "Sprawdź rozkład: w niedzielę kursuje rzadziej. Cena orientacyjna w jedną stronę.", "source": null},
-      {"name": "Lama Monachile i stare miasto Polignano", "what": "Wąska zatoka z kamienistą plażą pod mostem i białe uliczki ze skałami nad morzem.", "minutes": 120, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Punkt widokowy na Grotta Palazzese", "what": "Widok na jaskinię i klify z tarasu przy ulicy; restauracja w środku jest droga, sam widok darmowy.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
-      {"name": "Powrót do Bari i lunch", "what": "Focaccia barese, panzerotti lub świeże owoce morza w centrum, zanim pojedziesz na lotnisko.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
-    ]}
+    {
+      "title": "Dzień 1: Bari Vecchia i starówka",
+      "stops": [
+        {
+          "name": "Bari Vecchia i Strada delle Orecchiette",
+          "what": "Uliczka, gdzie lokalne signore ręcznie robią orecchiette i sprzedają je z progów domów.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Bazylika św. Mikołaja (San Nicola)",
+          "what": "Romańska bazylika z relikwiami św. Mikołaja, ważna dla katolików i prawosławnych; krypta z grobem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra San Sabino i Piazza Mercantile",
+          "what": "Prosta romańska katedra i plac z kawiarniami, dobre miejsce na przerwę.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Castello Svevo",
+          "what": "Nadmorska twierdza Fryderyka II z dziedzińcem i wystawami; prosty obiekt na krótką wizytę.",
+          "minutes": 60,
+          "price": 10.0,
+          "booking_tip": "Cena orientacyjna; sprawdź godziny, zimą bywają krótsze.",
+          "source": null
+        },
+        {
+          "name": "Lungomare Nazario Sauro i Murat",
+          "what": "Spacer promenadą nad morzem, Teatro Petruzzelli, deptak Via Sparano na zakupy i aperitivo.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Polignano a Mare",
+      "stops": [
+        {
+          "name": "Pociąg z Bari do Polignano a Mare",
+          "what": "Regionalny pociąg Trenitalia, ok. 30-35 min; bilet kup w automacie lub aplikacji i skasuj przed jazdą.",
+          "minutes": 35,
+          "price": 3.5,
+          "booking_tip": "Sprawdź rozkład: w niedzielę kursuje rzadziej. Cena orientacyjna w jedną stronę.",
+          "source": null
+        },
+        {
+          "name": "Lama Monachile i stare miasto Polignano",
+          "what": "Wąska zatoka z kamienistą plażą pod mostem i białe uliczki ze skałami nad morzem.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Punkt widokowy na Grotta Palazzese",
+          "what": "Widok na jaskinię i klify z tarasu przy ulicy; restauracja w środku jest droga, sam widok darmowy.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót do Bari i lunch",
+          "what": "Focaccia barese, panzerotti lub świeże owoce morza w centrum, zanim pojedziesz na lotnisko.",
+          "minutes": 60,
+          "price": null,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
   ],
   "food": [
     "Focaccia barese z pomidorami: ok. 1,5-2,5 EUR za kawałek",
@@ -50,5 +141,10 @@
     "Dojazd do Alberobello pociągiem to ok. 1,5 h w jedną stronę - przy weekendzie raczej odpuścić.",
     "Bari Vecchia bywa labiryntem; telefon z mapą offline pomoże, wieczorem trzymaj się głównych uliczek."
   ],
-  "budget_per_person": {"entries": 13.5, "transit": 4.0, "food": 35.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum; entries zawiera pociąg do Polignano w jedną stronę, transit to powrót i autobusy"}
+  "budget_per_person": {
+    "entries": 13.5,
+    "transit": 4.0,
+    "food": 35.0,
+    "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum; entries zawiera pociąg do Polignano w jedną stronę, transit to powrót i autobusy"
+  }
 }

@@ -113,7 +113,7 @@
           "name": "Powrót do Piazzale Roma",
           "what": "Dojazd na lotnisko, planuj 2 h.",
           "minutes": 120,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -137,7 +137,7 @@
     "Ostatni autobus na Treviso kończy kurs wcześnie, sprawdź."
   ],
   "budget_per_person": {
-    "entries": 35,
+    "entries": 44.5,
     "transit": 14,
     "food": 70,
     "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny wejść i ATVO do potwierdzenia"

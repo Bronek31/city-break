@@ -76,7 +76,7 @@
           "name": "Kolacja w centrum",
           "what": "Ristorante lub trattoria w uliczkach za katedrą.",
           "minutes": 75,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -113,7 +113,7 @@
           "name": "Powrót i lotnisko",
           "what": "Wróć do Perugii przed lotniskiem; rezerwa na korki.",
           "minutes": 45,
-          "price": 0,
+          "price": null,
           "booking_tip": null,
           "source": null
         }
@@ -139,7 +139,7 @@
     "Wiele sklepów zamkniętych w niedzielę po południu."
   ],
   "budget_per_person": {
-    "entries": 19.0,
+    "entries": 11.0,
     "transit": 18.0,
     "food": 55.0,
     "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 6 EUR (cena niepotwierdzona); ceny wejść orientacyjne"
