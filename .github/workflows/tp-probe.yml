@@ -7,4 +7,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install requests && python scripts/tp_probe.py
         env:
-          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
