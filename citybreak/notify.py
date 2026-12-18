@@ -78,7 +78,8 @@ def main() -> int:
         for m in msgs:
             try:
                 webpush(subscription_info=sub, data=json.dumps(m, ensure_ascii=False),
-                        vapid_private_key=key, vapid_claims={"sub": "https://bronek31.github.io"}  # host only: py_vapid rejects a path, ttl=12 * 3600)
+                        vapid_private_key=key, vapid_claims={"sub": "https://bronek31.github.io"},  # host only: py_vapid rejects a path
+                        ttl=12 * 3600)
             except WebPushException as e:
                 failed += 1
                 code = getattr(e.response, "status_code", "?")
