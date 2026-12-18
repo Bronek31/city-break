@@ -14,7 +14,7 @@ from pathlib import Path
 
 import requests
 
-from . import aviasales, extras, live, packages, ryanair
+from . import aviasales, extras, flixbus, live, packages, ryanair
 from .costs import access_options, hours_on_site, nights
 from .windows import Window, free_windows
 
@@ -86,9 +86,9 @@ def pair_days(earliest_dep: datetime, w: Window, after: date | None = None) -> l
 
 
 def build_trip(f: ryanair.Fare, ap_cfg: dict, cfg: dict, w: Window,
-               transfers: dict | None = None) -> dict | None:
+               transfers: dict | None = None, bus=None) -> dict | None:
     adults = cfg["search"]["adults"]
-    feasible = [a for a in access_options(ap_cfg, cfg, f.out_dep, f.in_arr, adults)
+    feasible = [a for a in access_options(ap_cfg, cfg, f.out_dep, f.in_arr, adults, bus)
                 if a.leave_home >= w.leave_home and a.back_home <= w.back_home]
     if not feasible:
         return None
@@ -188,6 +188,8 @@ def main() -> None:
         airports = {}
         errors.append(f"routes: {e}")
     transfers = load_transfers(fx["pln"])
+    buses = {o: flixbus.Timetable(a["bus"]["home_city"], a["bus"]["airport_city"], s, errors)
+             for o, a in cfg["airports"].items() if "bus" in a}
     print(f"{len(airports)} destinations, {len(transfers)} guides with transfer data")
     for w in windows:
         for origin, ap_cfg in cfg["airports"].items():
@@ -197,7 +199,7 @@ def main() -> None:
                 errors.append(f"{origin} {w.first_free}: {e}")
                 continue
             for f in fares:
-                t = build_trip(f, ap_cfg, cfg, w, transfers)
+                t = build_trip(f, ap_cfg, cfg, w, transfers, buses.get(origin))
                 if t:
                     trips.append(t)
         print(f"{w.first_free}..{w.last_free}: {len(trips)} trips so far")
@@ -207,7 +209,7 @@ def main() -> None:
         if f.origin not in cfg["airports"]:
             continue
         for w in windows:
-            t = build_trip(f, cfg["airports"][f.origin], cfg, w, transfers)
+            t = build_trip(f, cfg["airports"][f.origin], cfg, w, transfers, buses.get(f.origin))
             if t:
                 trips.append(t)
                 if f.dest not in airports and (info := aviasales.airport_info(f.dest, ref)):
@@ -241,6 +243,9 @@ def main() -> None:
         "origins": extras.origin_coords(),
         "airports": airports,
         "trips": trips,
+        # pearls that were not pearls in the previous scan -> phone notifications
+        "new_pearls": [t["id"] for t in trips if t["pearl"]
+                       and t["id"] not in {p["id"] for p in previous if p.get("pearl")}],
         "packages": pkgs,
         "deals": deals,
     }, ensure_ascii=False, indent=1), encoding="utf-8")

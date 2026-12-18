@@ -186,3 +186,33 @@ def test_live_check_matches_exact_flight(monkeypatch):
     monkeypatch.setenv("SERPAPI_KEY", "x")
     assert live.check(t, 2, S(resp)) == 716
     assert live.check({**t, "flights": ["W69999", ""]}, 2, S(resp)) is None
+
+
+def test_bus_to_krakow_airport_uses_timetable():
+    cfg = load_config()
+    krk = cfg["airports"]["KRK"]
+
+    class FakeBus:
+        def rides(self, direction, day):
+            if direction == "there" and day == date(2027, 1, 22):
+                return [(datetime(2027, 1, 22, 16, 15), datetime(2027, 1, 22, 17, 10), 34.99),
+                        (datetime(2027, 1, 22, 19, 15), datetime(2027, 1, 22, 20, 15), 34.99)]
+            if direction == "back" and day == date(2027, 1, 24):
+                return [(datetime(2027, 1, 24, 10, 0), datetime(2027, 1, 24, 11, 0), 34.99)]
+            return []
+    bus = [o for o in access_options(krk, cfg, datetime(2027, 1, 22, 21, 55), datetime(2027, 1, 24, 9, 30), 2, FakeBus())
+           if o.mode == "bus"][0]
+    assert bus.leave_home == datetime(2027, 1, 22, 18, 45)   # 19:15 coach (arrives 20:15 <= 21:55 - 75 min) - 30 min
+    assert bus.back_home == datetime(2027, 1, 24, 11, 30)
+    assert bus.cost_per_person == 69.98
+
+
+def test_notification_texts():
+    from citybreak.notify import messages
+    t = {"id": "KRK-BGY-1", "city": "Bergamo", "out_dep": "2027-02-12T22:05:00", "in_dep": "2027-02-14T10:30:00",
+         "total": 272.0, "vs_median": 0.59, "pearl": True}
+    m = messages({"trips": [t], "new_pearls": ["KRK-BGY-1"], "scanned_for": 2})
+    assert m == [{"title": "Perełka: Bergamo", "body": "12.02–14.02, 544 zł za 2 osoby od drzwi do drzwi, 41% taniej niż zwykle",
+                  "url": "https://bronek31.github.io/city-break/#t=KRK-BGY-1", "tag": "KRK-BGY-1"}]
+    many = messages({"trips": [{**t, "id": str(i)} for i in range(5)], "new_pearls": [str(i) for i in range(5)]})
+    assert len(many) == 1 and many[0]["title"] == "5 nowych perełek"

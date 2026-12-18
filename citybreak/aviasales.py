@@ -51,11 +51,13 @@ def months(windows) -> list[str]:
     return out
 
 
-def fetch(origin: str, month: str, s: requests.Session) -> list[dict]:
-    r = s.get(URL, timeout=30, headers={"X-Access-Token": token(), "Accept-Encoding": "gzip"},
-              params=dict(origin=origin, departure_at=month, return_at=month, direct="true",
-                          one_way="false", sorting="price", currency="pln", limit=1000))
-    time.sleep(1)
+def fetch(origin: str, month: str, s: requests.Session, dest: str | None = None) -> list[dict]:
+    p = dict(origin=origin, departure_at=month, return_at=month, direct="true",
+             one_way="false", sorting="price", currency="pln", limit=1000)
+    if dest:
+        p["destination"] = dest
+    r = s.get(URL, timeout=30, params=p, headers={"X-Access-Token": token(), "Accept-Encoding": "gzip"})
+    time.sleep(0.3)
     r.raise_for_status()
     return r.json().get("data", [])
 
@@ -111,20 +113,35 @@ def fares(origins, windows, cfg, s: requests.Session, errors: list[str]) -> tupl
         return [], {}
     out: list[Fare] = []
     for origin in origins:
+        # A query without a destination returns only a sample of each route; it is used to find
+        # the routes, then every route is asked month by month for all its date pairs.
+        rows, routes = [], set()
         for m in months(windows):
             try:
-                rows = fetch(origin, m, s)
+                sample = fetch(origin, m, s)
             except (requests.RequestException, ValueError) as e:
                 errors.append(f"Aviasales {origin} {m}: {e}")
                 continue
-            for x in rows:
+            routes |= {x["destination"] for x in sample if x.get("airline") not in SKIP_AIRLINES}
+        for dest in sorted(routes):
+            for m in months(windows):
                 try:
-                    f = to_fare(x, ref, cfg["search"]["adults"])
-                except (KeyError, TypeError, ValueError) as e:
-                    errors.append(f"Aviasales {origin}: skipped fare ({type(e).__name__}: {e})")
-                    continue
-                if f:
-                    out.append(f)
+                    rows += fetch(origin, m, s, dest)
+                except (requests.RequestException, ValueError) as e:
+                    errors.append(f"Aviasales {origin}-{dest} {m}: {e}")
+        seen = set()
+        for x in rows:
+            k = (x.get("airline"), x.get("flight_number"), x.get("departure_at"), x.get("return_at"))
+            if k in seen:
+                continue
+            seen.add(k)
+            try:
+                f = to_fare(x, ref, cfg["search"]["adults"])
+            except (KeyError, TypeError, ValueError) as e:
+                errors.append(f"Aviasales {origin}: skipped fare ({type(e).__name__}: {e})")
+                continue
+            if f:
+                out.append(f)
     return out, ref
 
 

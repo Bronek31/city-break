@@ -19,7 +19,7 @@ const dayRange = (a, b) => {
   if (A.getMonth() === B.getMonth()) return `${A.getDate()}–${B.getDate()} ${MONTHS[A.getMonth()]}`;
   return `${A.getDate()} ${MONTHS[A.getMonth()]} – ${B.getDate()} ${MONTHS[B.getMonth()]}`;
 };
-const MODE = { car: "autem", public: "komunikacją" };
+const MODE = { car: "autem", public: "komunikacją", bus: "autobusem" };
 const HOLIDAY_SHORT = { "Wigilia Bożego Narodzenia": "Wigilia", "Boże Narodzenie (pierwszy dzień)": "Święta",
   "Boże Narodzenie (drugi dzień)": "Święta", "Nowy Rok": "Nowy Rok", "Święto Trzech Króli": "Trzech Króli" };
 const ORIGIN_NAME = { KTW: "Katowice-Pyrzowice", KRK: "Kraków-Balice" };
@@ -595,4 +595,44 @@ $("max").addEventListener("input", e => { state.max = +e.target.value; $("maxOut
   render();
   const h = decodeURIComponent(location.hash.slice(1));
   if (h.startsWith("t=")) openDetail(h.slice(2));
+})();
+
+/* ---------- app install + push notifications ---------- */
+const VAPID_PUBLIC = "BMSP7HRXMgNDX7EVYPaIurJMSwNlPB_KKDuYn_axbWqGnB6ON7TVp7KkvkBYxqd49ijmkfpn5qRkQ2NmnAxM8_s";
+const b64urlToBytes = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(s.length / 4) * 4, "=")), c => c.charCodeAt(0));
+
+(async function setupNotifications() {
+  if (!("serviceWorker" in navigator)) return;
+  const reg = await navigator.serviceWorker.register("sw.js").catch(() => null);
+  const box = $("notify");
+  if (!reg || !box) return;
+  box.hidden = false;
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const text = $("nText"), btn = $("nBtn");
+  if (!("PushManager" in window) || !("Notification" in window)) {
+    text.textContent = ios && !standalone
+      ? "Na iPhonie powiadomienia działają tylko z ikony na ekranie: w Safari wybierz Udostępnij, potem „Do ekranu początkowego”, otwórz aplikację z ikony i wróć tutaj."
+      : "Ta przeglądarka nie obsługuje powiadomień. Na Androidzie otwórz stronę w Chrome.";
+    btn.hidden = true;
+    return;
+  }
+  const show = sub => {
+    $("nSub").value = JSON.stringify(sub);
+    $("nOut").hidden = false;
+    btn.textContent = "Powiadomienia włączone na tym telefonie";
+  };
+  const existing = await reg.pushManager.getSubscription();
+  if (existing) show(existing);
+  if (!standalone) text.textContent += " Najpierw zainstaluj stronę jako aplikację: w Chrome menu ⋮, potem „Zainstaluj aplikację” (iPhone: Udostępnij, „Do ekranu początkowego”).";
+  btn.addEventListener("click", async () => {
+    try {
+      if (await Notification.requestPermission() !== "granted") { text.textContent = "Bez zgody na powiadomienia nic nie przyjdzie. Zmienisz to w ustawieniach strony w przeglądarce."; return; }
+      const ready = await navigator.serviceWorker.ready;
+      const sub = await ready.pushManager.getSubscription()
+        || await ready.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64urlToBytes(VAPID_PUBLIC) });
+      show(sub);
+    } catch (e) { text.textContent = `Nie udało się włączyć powiadomień: ${e.message}`; }
+  });
+  $("nCopy").addEventListener("click", () => navigator.clipboard?.writeText($("nSub").value).then(() => { $("nCopy").textContent = "Skopiowane"; }));
 })();

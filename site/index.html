@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07080d">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="City Break">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <title>City Break z Katowic</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,10 +63,24 @@
 <main class="wrap" id="list"></main>
 
 <p class="note wrap"><span>
-  Cena to wszystko poza hotelem: loty w obie strony, dojazd z domu na lotnisko (paliwo, parking, autostrada albo bilety)
-  i przejazd z lotniska do centrum. Liczę tylko loty bezpośrednie: wylot w piątek po pracy albo w weekend,
-  powrót do domu najpóźniej w niedzielę w nocy. Ceny lotów sprawdzone dla dwóch osób; dla innej liczby osób są orientacyjne.
+  Cena to wszystko poza hotelem: loty w obie strony, dojazd z domu na lotnisko (paliwo, parking, autostrada,
+  pociąg albo autobus, co tańsze i zdąży) i przejazd z lotniska do centrum. Liczę tylko loty bezpośrednie: wylot w piątek
+  po pracy albo w weekend, powrót do domu najpóźniej w niedzielę w nocy. Ryanair na żywo; Wizz Air i inne linie z wyszukiwań
+  ostatnich dni, najlepsze sprawdzane codziennie w Google Flights. Ceny lotów dla dwóch osób; dla innej liczby osób orientacyjne.
+  Skan odświeża się sam co rano.
 </span></p>
+
+<section class="notify wrap" id="notify" hidden>
+  <h2>Powiadomienia o nowych perełkach</h2>
+  <p id="nText">Rano, po skanie, telefon dostaje wiadomość o każdej nowej perełce.</p>
+  <button class="btn" id="nBtn" type="button">Włącz powiadomienia</button>
+  <div id="nOut" hidden>
+    <p>Ostatni krok, raz na telefon: skopiuj poniższy tekst, wyślij go sobie na komputer i tam w PowerShell wpisz
+      <code>gh secret set PUSH_PHONE_1 -R Bronek31/city-break</code> (drugi telefon: <code>PUSH_PHONE_2</code>), a gdy zapyta, wklej tekst.</p>
+    <textarea id="nSub" readonly rows="4" aria-label="Dane subskrypcji"></textarea>
+    <button class="btn" id="nCopy" type="button">Kopiuj</button>
+  </div>
+</section>
 
 <dialog id="detail" aria-labelledby="dTitle"></dialog>
 

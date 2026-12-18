@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 4 * * *"   # every day ~05:17 Polish time
   workflow_dispatch:
+    inputs:
+      test_push:
+        description: "Only send a test notification to the subscribed phones"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -22,7 +27,7 @@ env:
 jobs:
   scan:
     # a push only republishes the site; fares are scanned on schedule or by hand
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' && !inputs.test_push
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -65,3 +70,31 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  notify:
+    # after the new data is live, so the link in the notification opens the new trip
+    needs: [scan, deploy]
+    if: always() && (needs.deploy.result == 'success' || inputs.test_push)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pywebpush==2.0.3
+      - name: Push new pearls to the phones
+        if: needs.scan.result == 'success'
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_PHONE_1: ${{ secrets.PUSH_PHONE_1 }}
+          PUSH_PHONE_2: ${{ secrets.PUSH_PHONE_2 }}
+        run: python -m citybreak.notify
+      - name: Test notification
+        if: inputs.test_push
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_PHONE_1: ${{ secrets.PUSH_PHONE_1 }}
+          PUSH_PHONE_2: ${{ secrets.PUSH_PHONE_2 }}
+        run: python -m citybreak.notify --test

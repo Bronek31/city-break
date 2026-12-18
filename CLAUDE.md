@@ -17,6 +17,11 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - `citybreak/ryanair.py` - Ryanair fare finder client (`farfnd/v4/roundTripFares`)
 - `citybreak/costs.py` - door-to-door access cost and feasibility (car vs public transport)
 - `citybreak/extras.py` - airport coordinates (Ryanair routes API) and NBP exchange rates (tables B then A)
+- `citybreak/aviasales.py` - other airlines (Wizz Air, LOT, Norwegian...) from the Travelpayouts/Aviasales Data API cache (`TRAVELPAYOUTS_TOKEN`): sample query per month finds routes, then one query per route and month. Ryanair rows are skipped (scanned live).
+- `citybreak/live.py` - confirms the best cache-priced trips on Google Flights via SerpApi free plan (`SERPAPI_KEY`): at most `live.daily_checks` a day, refuses a paid plan, drops trips Google does not list, reuses checks for `reuse_days`.
+- `citybreak/flixbus.py` - real FlixBus timetable Katowice <-> Port Lotniczy Kraków (unofficial public search API, lazily per day) for the `bus` access mode.
+- `citybreak/notify.py` - Web Push of new pearls (`new_pearls` in trips.json) to phones; secrets `VAPID_PRIVATE_KEY`, `PUSH_PHONE_1/2` (PushSubscription JSON from the site). Public key: `VAPID_PUBLIC` in `site/app.js`.
+- `site/manifest.json`, `site/sw.js`, icons - installable PWA, offline fallback, push handler.
 - `citybreak/packages.py` - travel-agency last minute: short Itaka packages (lot + hotel) that fit a free window, plus lastminuter.pl / fly4free.pl RSS posts mentioning KTW/KRK
 - `citybreak/run.py` - pipeline: windows -> fares -> trips -> transfers -> pearls -> `site/trips.json`
 - `site/index.html`, `site/style.css`, `site/app.js` - static UI (d3 globe from jsdelivr), reads `trips.json` and `guides/<IATA>.json`
@@ -28,6 +33,8 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - Direct flights only.
 - "Pearl" = door-to-door total under `pearl.max_total_pln`, at least `min_hours_on_site` on site, and flights at most `max_vs_median` of the usual flight price for that destination (median of flight prices over the scan). A destination with fewer than 3 trips cannot be a pearl ("brak porównania"): a pearl must prove it is cheaper than usual. The price cap is re-checked in the UI for the chosen number of people.
 - `hours_on_site` = landing to return departure, minus the transfer both ways and the destination airport buffers (`airport_buffer`). `leave_centre` is when to leave the city for the return flight; the UI warns when it is before 05:30. The UI shows "zwykle X zł, teraz Y zł" for each pearl.
+- Access modes per airport: car (fuel, parking, A4 toll to KRK), public (assumed times: AP bus to KTW, train + SKA1 to KRK), bus (FlixBus timetable to KRK). Each trip takes the cheapest mode that fits leave-home/back-home times.
+- Non-Ryanair prices are a cache of other users' searches: `price_source` = `cache` until confirmed (`live`). A cache price cannot make a pearl ("cena niepotwierdzona").
 - Last minute = flights leaving in the next 14 days (pearl or not) + Itaka packages that fit a free window (charters fly mid-week, so mostly holiday long weekends) + deal RSS posts.
 - Hotels: there is no free legitimate API. Do not scrape Booking and do not invent hotel prices; the site links to Booking with dates and filters.
 
@@ -47,10 +54,13 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - `hours_on_site` ignores DST changes (accepted).
 - Booking.com: ToS forbids scraping, the Demand API needs an affiliate contract; Genius discounts only by manual booking through the link.
 - Itaka: no API; `packages.py` reads the JSON in `<script id="__NEXT_DATA__">` of public result pages (robots.txt blocks only /api, /booking). Offer links use `?id%5B0%5D=<rateId>`. Prices are for 2 adults in a double room. If Itaka fails, the scan keeps the previous still-future packages.
-- Not integrated, decided against or pending: Wizz/easyJet/LOT need Google Flights automation (ToS risk, user's call); RegioJet trains (public API) and FlixBus help only on long weekends; Travelplanet ToS forbids bots; TUI/Merlinx need contracts.
+- Secrets live only in GitHub Actions (TRAVELPAYOUTS_TOKEN, SERPAPI_KEY, VAPID_PRIVATE_KEY, PUSH_PHONE_1/2). Local runs without them skip other airlines, live checks and push. Claude Code settings deny reading `.env`.
+- SerpApi free plan = 250 searches/month; never raise `live.daily_checks` above 8. Actions logs are public: never print a push endpoint or a key.
+- Test push: Actions -> "Scan fares and publish" -> Run workflow with "test_push".
+- Not integrated: RegioJet trains / FlixBus to destinations (only long weekends); Travelplanet ToS forbids bots; TUI/Merlinx need contracts; Kiwi Tequila invite-only.
 - The Actions scan may be blocked by Ryanair from GitHub IPs; the workflow keeps the previous `trips.json` if a scan returns fewer than 50 trips.
 
 ## Roadmap
 1. Done: Ryanair, KTW+KRK, windows, door-to-door cost, pearls, globe UI, city guides, last minute, daily Actions run + Pages.
-2. Wizz Air via Google Flights, price history (CSV like Smart-Home), push notifications (Smart-Home `wyslij.py` pattern).
+2. Done: Wizz Air and other airlines (Aviasales cache + SerpApi live check), FlixBus to KRK, PWA + push. Next: price history.
 3. Trains (RegioJet API has Katowice -> Praha/Wien/Budapest), hotel prices (Xotelo, free, TripAdvisor-based).

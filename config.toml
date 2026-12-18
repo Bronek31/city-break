@@ -57,6 +57,15 @@ name = "Krakow-Balice"
   service_from = "04:30"  # assumed: first/last useful train
   service_to = "22:30"
 
+  [airports.KRK.bus]
+  # Direct coach Katowice -> Port Lotniczy Krakow, real timetable and prices from FlixBus
+  # (about 16 rides a day, 50-60 min, 35 zl; checked 18.12.2026).
+  name = "autobus FlixBus"
+  home_city = "40de7b94-8646-11e6-9066-549f350fcb0c"     # FlixBus city id: Katowice
+  airport_city = "12fb32b4-db51-4e59-9cae-7dc9d629934b"  # FlixBus city id: Port Lotniczy Krakow
+  to_stop_minutes = 30    # assumed: home -> Katowice coach stop (Sadowa) incl. 10 min margin
+  max_wait_h = 3          # at most this long waiting for the coach back after landing
+
 [pearl]
 # A "pearl" = a really cheap and good trip
 max_total_pln = 450       # door-to-door per person, without the hotel

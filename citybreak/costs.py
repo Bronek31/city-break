@@ -9,7 +9,7 @@ from datetime import date, datetime, time, timedelta
 
 @dataclass(frozen=True)
 class Access:
-    mode: str                 # "car" or "public"
+    mode: str                 # "car", "public" or "bus" (timetabled coach to the airport)
     cost_per_person: float    # for the scanned number of travellers
     fixed: float              # cost that does not depend on the group size (car)
     per_person: float         # cost per traveller (tickets)
@@ -29,7 +29,8 @@ def parking_cost(days: int, per_day: float, per_week: float, tiers: list | None 
 
 
 def access_options(airport_cfg: dict, cfg: dict, out_dep: datetime, in_arr: datetime,
-                   adults: int) -> list[Access]:
+                   adults: int, bus=None) -> list[Access]:
+    """`bus`: a flixbus.Timetable for this airport, or None."""
     buf = cfg["airport_buffer"]
     before = timedelta(minutes=buf["before_departure_min"])
     after = timedelta(minutes=buf["after_arrival_min"])
@@ -64,6 +65,22 @@ def access_options(airport_cfg: dict, cfg: dict, out_dep: datetime, in_arr: date
             opts.append(Access("public", round(2 * pub["cost_one_way"], 2), 0.0,
                                round(2 * pub["cost_one_way"], 2), leave, back,
                                "komunikacja publiczna w obie strony"))
+
+    bc = airport_cfg.get("bus")
+    if bc and bus is not None:
+        walk = timedelta(minutes=bc["to_stop_minutes"])
+        latest_arr = out_dep - before
+        there = [r for d in (out_dep.date() - timedelta(days=1), out_dep.date())
+                 for r in bus.rides("there", d) if r[1] <= latest_arr]
+        ready = in_arr + after
+        back = [r for d in (ready.date(), ready.date() + timedelta(days=1))
+                for r in bus.rides("back", d) if r[0] >= ready]
+        if there and back:
+            go, ret = max(there), min(back)
+            if ret[0] - ready <= timedelta(hours=bc.get("max_wait_h", 3)):
+                pp = round(go[2] + ret[2], 2)
+                opts.append(Access("bus", pp, 0.0, pp, go[0] - walk, ret[1] + walk,
+                                   f"{bc['name']} {go[0]:%H:%M} z Katowic, powrót {ret[0]:%H:%M} z lotniska"))
     return opts
 
 
