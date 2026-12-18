@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:00",
+ "generated_at": "2026-12-18T21:05",
  "windows": [
   {
    "from": "2026-12-19",
@@ -3164,7 +3164,7 @@
    },
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
    "vs_median": 0.51,
    "pearl": false,
@@ -3847,7 +3847,7 @@
    },
    "check_in": "2027-02-06",
    "check_out": "2027-02-07",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
    "vs_median": 0.58,
    "pearl": false,
@@ -4108,7 +4108,7 @@
    },
    "check_in": "2027-02-19",
    "check_out": "2027-02-21",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
    "vs_median": 0.58,
    "pearl": true,
@@ -4771,9 +4771,9 @@
    },
    "check_in": "2027-02-12",
    "check_out": "2027-02-14",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 0.63,
+   "vs_median": 0.62,
    "pearl": true,
    "not_pearl_because": []
   },
@@ -5237,9 +5237,9 @@
    },
    "check_in": "2027-02-05",
    "check_out": "2027-02-07",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 0.66,
+   "vs_median": 0.65,
    "pearl": true,
    "not_pearl_because": []
   },
@@ -7570,9 +7570,9 @@
    },
    "check_in": "2027-02-26",
    "check_out": "2027-02-28",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 0.8,
+   "vs_median": 0.79,
    "pearl": false,
    "not_pearl_because": [
     "zwykła cena"
@@ -9266,75 +9266,6 @@
    ]
   },
   {
-   "id": "KTW-CTA-202612190615-202612201000",
-   "carrier": "Ryanair",
-   "origin": "KTW",
-   "origin_name": "Katowice-Pyrzowice",
-   "dest": "CTA",
-   "city": "Katania",
-   "country": "Włochy",
-   "out_dep": "2026-12-19T06:15:00",
-   "out_arr": "2026-12-19T08:50:00",
-   "in_dep": "2026-12-20T10:00:00",
-   "in_arr": "2026-12-20T12:30:00",
-   "flights": [
-    "FR6373",
-    "FR6372"
-   ],
-   "price_flights": 406.97,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 83.16,
-     "per_person": 0.0,
-     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
-     "leave_home": "2026-12-19T04:20:00",
-     "back_home": "2026-12-20T13:40:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 14.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-19T03:40:00",
-     "back_home": "2026-12-20T14:20:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 14.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-19T03:40:00",
-   "back_home": "2026-12-20T14:20:00",
-   "transfer": {
-    "pp": 35.58,
-    "minutes": 30,
-    "how": "Autobus Alibus z lotniska do centrum (Piazza Duomo / dworzec)",
-    "target_city": "Katania"
-   },
-   "total": 456.55,
-   "nights": 1,
-   "hours_on_site": 22.4,
-   "leave_centre": "2026-12-20T08:15:00",
-   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-20",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2026-12-19",
-   "check_out": "2026-12-20",
-   "median_flights": 343.53,
-   "median_n": 33,
-   "vs_median": 1.18,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-LBA-202701222020-202701240935",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -9674,6 +9605,75 @@
    ]
   },
   {
+   "id": "KTW-CTA-202612190615-202612201000",
+   "carrier": "Ryanair",
+   "origin": "KTW",
+   "origin_name": "Katowice-Pyrzowice",
+   "dest": "CTA",
+   "city": "Katania",
+   "country": "Włochy",
+   "out_dep": "2026-12-19T06:15:00",
+   "out_arr": "2026-12-19T08:50:00",
+   "in_dep": "2026-12-20T10:00:00",
+   "in_arr": "2026-12-20T12:30:00",
+   "flights": [
+    "FR6373",
+    "FR6372"
+   ],
+   "price_flights": 411.42,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 83.16,
+     "per_person": 0.0,
+     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
+     "leave_home": "2026-12-19T04:20:00",
+     "back_home": "2026-12-20T13:40:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 14.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-19T03:40:00",
+     "back_home": "2026-12-20T14:20:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 14.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-19T03:40:00",
+   "back_home": "2026-12-20T14:20:00",
+   "transfer": {
+    "pp": 35.58,
+    "minutes": 30,
+    "how": "Autobus Alibus z lotniska do centrum (Piazza Duomo / dworzec)",
+    "target_city": "Katania"
+   },
+   "total": 461.0,
+   "nights": 1,
+   "hours_on_site": 22.4,
+   "leave_centre": "2026-12-20T08:15:00",
+   "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2026-12-19",
+   "check_out": "2026-12-20",
+   "median_flights": 343.53,
+   "median_n": 33,
+   "vs_median": 1.2,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-GOT-202701010810-202701021545",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -9741,78 +9741,6 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-ARN-202612241325-202612261925",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "ARN",
-   "city": "Sztokholm",
-   "country": "Szwecja",
-   "out_dep": "2026-12-24T13:25:00",
-   "out_arr": "2026-12-24T15:30:00",
-   "in_dep": "2026-12-26T19:25:00",
-   "in_arr": "2026-12-26T21:25:00",
-   "flights": [
-    "FR4627",
-    "FR6692"
-   ],
-   "price_flights": 269.77,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T10:55:00",
-     "back_home": "2026-12-26T23:10:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T10:00:00",
-     "back_home": "2026-12-27T00:05:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T10:00:00",
-   "back_home": "2026-12-27T00:05:00",
-   "transfer": {
-    "pp": 101.58,
-    "minutes": 40,
-    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
-    "target_city": "Sztokholm"
-   },
-   "total": 461.35,
-   "nights": 2,
-   "hours_on_site": 48.8,
-   "leave_centre": "2026-12-26T17:30:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 304.8,
-   "median_n": 18,
-   "vs_median": 0.89,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
     "zwykła cena"
    ]
   },
@@ -10095,7 +10023,7 @@
     "FR5535",
     "FR2471"
    ],
-   "price_flights": 227.55,
+   "price_flights": 228.26,
    "scanned_for": 2,
    "access": [
     {
@@ -10126,7 +10054,7 @@
     "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
     "target_city": "Londyn"
    },
-   "total": 464.33,
+   "total": 465.04,
    "nights": 1,
    "hours_on_site": 3.4,
    "leave_centre": "2027-01-17T04:10:00",
@@ -10140,7 +10068,7 @@
    "check_out": "2027-01-17",
    "median_flights": 524.12,
    "median_n": 43,
-   "vs_median": 0.43,
+   "vs_median": 0.44,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -10330,6 +10258,78 @@
    "median_flights": 364.0,
    "median_n": 12,
    "vs_median": 1.04,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-ARN-202612241325-202612261925",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "ARN",
+   "city": "Sztokholm",
+   "country": "Szwecja",
+   "out_dep": "2026-12-24T13:25:00",
+   "out_arr": "2026-12-24T15:30:00",
+   "in_dep": "2026-12-26T19:25:00",
+   "in_arr": "2026-12-26T21:25:00",
+   "flights": [
+    "FR4627",
+    "FR6692"
+   ],
+   "price_flights": 274.21,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T10:55:00",
+     "back_home": "2026-12-26T23:10:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T10:00:00",
+     "back_home": "2026-12-27T00:05:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T10:00:00",
+   "back_home": "2026-12-27T00:05:00",
+   "transfer": {
+    "pp": 101.58,
+    "minutes": 40,
+    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
+    "target_city": "Sztokholm"
+   },
+   "total": 465.79,
+   "nights": 2,
+   "hours_on_site": 48.8,
+   "leave_centre": "2026-12-26T17:30:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 307.02,
+   "median_n": 18,
+   "vs_median": 0.89,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -10592,7 +10592,7 @@
    },
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
    "vs_median": 0.91,
    "pearl": false,
@@ -11203,78 +11203,6 @@
    ]
   },
   {
-   "id": "KRK-ARN-202612241325-202612271410",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "ARN",
-   "city": "Sztokholm",
-   "country": "Szwecja",
-   "out_dep": "2026-12-24T13:25:00",
-   "out_arr": "2026-12-24T15:30:00",
-   "in_dep": "2026-12-27T14:10:00",
-   "in_arr": "2026-12-27T16:10:00",
-   "flights": [
-    "FR4627",
-    "FR4626"
-   ],
-   "price_flights": 283.11,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 264.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T10:55:00",
-     "back_home": "2026-12-27T17:55:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T10:00:00",
-     "back_home": "2026-12-27T18:50:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T10:00:00",
-   "back_home": "2026-12-27T18:50:00",
-   "transfer": {
-    "pp": 101.58,
-    "minutes": 40,
-    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
-    "target_city": "Sztokholm"
-   },
-   "total": 474.69,
-   "nights": 3,
-   "hours_on_site": 67.6,
-   "leave_centre": "2026-12-27T12:15:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-27",
-   "median_flights": 304.8,
-   "median_n": 18,
-   "vs_median": 0.93,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-MXP-202701301210-202701310955",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -11681,6 +11609,78 @@
    ]
   },
   {
+   "id": "KRK-ARN-202612241325-202612271410",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "ARN",
+   "city": "Sztokholm",
+   "country": "Szwecja",
+   "out_dep": "2026-12-24T13:25:00",
+   "out_arr": "2026-12-24T15:30:00",
+   "in_dep": "2026-12-27T14:10:00",
+   "in_arr": "2026-12-27T16:10:00",
+   "flights": [
+    "FR4627",
+    "FR4626"
+   ],
+   "price_flights": 287.56,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 264.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T10:55:00",
+     "back_home": "2026-12-27T17:55:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T10:00:00",
+     "back_home": "2026-12-27T18:50:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T10:00:00",
+   "back_home": "2026-12-27T18:50:00",
+   "transfer": {
+    "pp": 101.58,
+    "minutes": 40,
+    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
+    "target_city": "Sztokholm"
+   },
+   "total": 479.14,
+   "nights": 3,
+   "hours_on_site": 67.6,
+   "leave_centre": "2026-12-27T12:15:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-27",
+   "median_flights": 307.02,
+   "median_n": 18,
+   "vs_median": 0.94,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-LBA-202702052020-202702070935",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -12080,6 +12080,78 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-SUF-202612241320-202612271405",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "SUF",
+   "city": "Lamezia",
+   "country": "Włochy",
+   "out_dep": "2026-12-24T13:20:00",
+   "out_arr": "2026-12-24T15:35:00",
+   "in_dep": "2026-12-27T14:05:00",
+   "in_arr": "2026-12-27T16:15:00",
+   "flights": [
+    "FR5145",
+    "FR5144"
+   ],
+   "price_flights": 327.51,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 264.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T10:50:00",
+     "back_home": "2026-12-27T18:00:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T09:55:00",
+     "back_home": "2026-12-27T18:55:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T09:55:00",
+   "back_home": "2026-12-27T18:55:00",
+   "transfer": {
+    "pp": 71.16,
+    "minutes": 100,
+    "how": "Autobus albo shuttle z lotniska na dworzec Lamezia Terme Centrale, potem pociąg regionalny do Tropei (często z przesiadką)",
+    "target_city": "Tropea"
+   },
+   "total": 488.67,
+   "nights": 3,
+   "hours_on_site": 65.4,
+   "leave_centre": "2026-12-27T11:10:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-27",
+   "median_flights": 391.85,
+   "median_n": 5,
+   "vs_median": 0.84,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -12486,78 +12558,6 @@
    "median_flights": 265.11,
    "median_n": 24,
    "vs_median": 1.33,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-SUF-202612241320-202612271405",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SUF",
-   "city": "Lamezia",
-   "country": "Włochy",
-   "out_dep": "2026-12-24T13:20:00",
-   "out_arr": "2026-12-24T15:35:00",
-   "in_dep": "2026-12-27T14:05:00",
-   "in_arr": "2026-12-27T16:15:00",
-   "flights": [
-    "FR5145",
-    "FR5144"
-   ],
-   "price_flights": 336.4,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 264.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T10:50:00",
-     "back_home": "2026-12-27T18:00:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T09:55:00",
-     "back_home": "2026-12-27T18:55:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T09:55:00",
-   "back_home": "2026-12-27T18:55:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 100,
-    "how": "Autobus albo shuttle z lotniska na dworzec Lamezia Terme Centrale, potem pociąg regionalny do Tropei (często z przesiadką)",
-    "target_city": "Tropea"
-   },
-   "total": 497.56,
-   "nights": 3,
-   "hours_on_site": 65.4,
-   "leave_centre": "2026-12-27T11:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-27",
-   "median_flights": 391.85,
-   "median_n": 5,
-   "vs_median": 0.86,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -13563,67 +13563,6 @@
    ]
   },
   {
-   "id": "KRK-SNN-202701161625-202701171725",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SNN",
-   "city": "Shannon",
-   "country": "Irlandia",
-   "out_dep": "2027-01-16T16:25:00",
-   "out_arr": "2027-01-16T18:40:00",
-   "in_dep": "2027-01-17T17:25:00",
-   "in_arr": "2027-01-17T21:30:00",
-   "flights": [
-    "FR3326",
-    "FR3327"
-   ],
-   "price_flights": 346.72,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-16T13:55:00",
-     "back_home": "2027-01-17T23:15:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2027-01-16T13:55:00",
-   "back_home": "2027-01-17T23:15:00",
-   "transfer": {
-    "pp": 60.48,
-    "minutes": 40,
-    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
-    "target_city": "Limerick"
-   },
-   "total": 509.5,
-   "nights": 1,
-   "hours_on_site": 19.7,
-   "leave_centre": "2027-01-17T15:30:00",
-   "window": {
-    "from": "2027-01-16",
-    "to": "2027-01-17",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-16",
-   "check_out": "2027-01-17",
-   "median_flights": 388.84,
-   "median_n": 17,
-   "vs_median": 0.89,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-TRF-202701231120-202701241445",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -13958,66 +13897,6 @@
    ]
   },
   {
-   "id": "KRK-SNN-202701152025-202701171725",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SNN",
-   "city": "Shannon",
-   "country": "Irlandia",
-   "out_dep": "2027-01-15T20:25:00",
-   "out_arr": "2027-01-15T22:40:00",
-   "in_dep": "2027-01-17T17:25:00",
-   "in_arr": "2027-01-17T21:30:00",
-   "flights": [
-    "FR3326",
-    "FR3327"
-   ],
-   "price_flights": 337.87,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2027-01-15T17:55:00",
-     "back_home": "2027-01-17T23:15:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 117.3,
-   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-   "leave_home": "2027-01-15T17:55:00",
-   "back_home": "2027-01-17T23:15:00",
-   "transfer": {
-    "pp": 60.48,
-    "minutes": 40,
-    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
-    "target_city": "Limerick"
-   },
-   "total": 515.65,
-   "nights": 2,
-   "hours_on_site": 39.7,
-   "leave_centre": "2027-01-17T15:30:00",
-   "window": {
-    "from": "2027-01-16",
-    "to": "2027-01-17",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-15",
-   "check_out": "2027-01-17",
-   "median_flights": 388.84,
-   "median_n": 17,
-   "vs_median": 0.87,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-CPH-202702202205-202702210920",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -14214,85 +14093,14 @@
    },
    "check_in": "2027-03-06",
    "check_out": "2027-03-07",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 1.07,
+   "vs_median": 1.06,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
     "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-TRF-202612241235-202612260850",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "TRF",
-   "city": "Sandefjord",
-   "country": "Norwegia",
-   "out_dep": "2026-12-24T12:35:00",
-   "out_arr": "2026-12-24T14:45:00",
-   "in_dep": "2026-12-26T08:50:00",
-   "in_arr": "2026-12-26T10:55:00",
-   "flights": [
-    "FR6310",
-    "FR6311"
-   ],
-   "price_flights": 227.76,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T10:05:00",
-     "back_home": "2026-12-26T12:40:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T09:10:00",
-     "back_home": "2026-12-26T13:35:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T09:10:00",
-   "back_home": "2026-12-26T13:35:00",
-   "transfer": {
-    "pp": 200.66,
-    "minutes": 105,
-    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
-    "target_city": "Oslo"
-   },
-   "total": 518.42,
-   "nights": 2,
-   "hours_on_site": 36.9,
-   "leave_centre": "2026-12-26T05:50:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 339.02,
-   "median_n": 15,
-   "vs_median": 0.67,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo"
    ]
   },
   {
@@ -14354,7 +14162,7 @@
    },
    "check_in": "2027-02-13",
    "check_out": "2027-02-14",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
    "vs_median": 1.07,
    "pearl": false,
@@ -14482,6 +14290,77 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu"
+   ]
+  },
+  {
+   "id": "KRK-TRF-202612241235-202612260850",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "TRF",
+   "city": "Sandefjord",
+   "country": "Norwegia",
+   "out_dep": "2026-12-24T12:35:00",
+   "out_arr": "2026-12-24T14:45:00",
+   "in_dep": "2026-12-26T08:50:00",
+   "in_arr": "2026-12-26T10:55:00",
+   "flights": [
+    "FR6310",
+    "FR6311"
+   ],
+   "price_flights": 232.21,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T10:05:00",
+     "back_home": "2026-12-26T12:40:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T09:10:00",
+     "back_home": "2026-12-26T13:35:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T09:10:00",
+   "back_home": "2026-12-26T13:35:00",
+   "transfer": {
+    "pp": 200.66,
+    "minutes": 105,
+    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
+    "target_city": "Oslo"
+   },
+   "total": 522.87,
+   "nights": 2,
+   "hours_on_site": 36.9,
+   "leave_centre": "2026-12-26T05:50:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 339.02,
+   "median_n": 15,
+   "vs_median": 0.68,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo"
    ]
   },
   {
@@ -14884,6 +14763,67 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu"
+   ]
+  },
+  {
+   "id": "KRK-SNN-202701161625-202701171725",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "SNN",
+   "city": "Shannon",
+   "country": "Irlandia",
+   "out_dep": "2027-01-16T16:25:00",
+   "out_arr": "2027-01-16T18:40:00",
+   "in_dep": "2027-01-17T17:25:00",
+   "in_arr": "2027-01-17T21:30:00",
+   "flights": [
+    "FR3326",
+    "FR3327"
+   ],
+   "price_flights": 364.51,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-16T13:55:00",
+     "back_home": "2027-01-17T23:15:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2027-01-16T13:55:00",
+   "back_home": "2027-01-17T23:15:00",
+   "transfer": {
+    "pp": 60.48,
+    "minutes": 40,
+    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
+    "target_city": "Limerick"
+   },
+   "total": 527.29,
+   "nights": 1,
+   "hours_on_site": 19.7,
+   "leave_centre": "2027-01-17T15:30:00",
+   "window": {
+    "from": "2027-01-16",
+    "to": "2027-01-17",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-16",
+   "check_out": "2027-01-17",
+   "median_flights": 388.84,
+   "median_n": 17,
+   "vs_median": 0.94,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
    ]
   },
   {
@@ -15342,9 +15282,9 @@
    },
    "check_in": "2027-03-05",
    "check_out": "2027-03-07",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 1.12,
+   "vs_median": 1.11,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -15486,6 +15426,66 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-SNN-202701152025-202701171725",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "SNN",
+   "city": "Shannon",
+   "country": "Irlandia",
+   "out_dep": "2027-01-15T20:25:00",
+   "out_arr": "2027-01-15T22:40:00",
+   "in_dep": "2027-01-17T17:25:00",
+   "in_arr": "2027-01-17T21:30:00",
+   "flights": [
+    "FR3326",
+    "FR3327"
+   ],
+   "price_flights": 355.66,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2027-01-15T17:55:00",
+     "back_home": "2027-01-17T23:15:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 117.3,
+   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+   "leave_home": "2027-01-15T17:55:00",
+   "back_home": "2027-01-17T23:15:00",
+   "transfer": {
+    "pp": 60.48,
+    "minutes": 40,
+    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
+    "target_city": "Limerick"
+   },
+   "total": 533.44,
+   "nights": 2,
+   "hours_on_site": 39.7,
+   "leave_centre": "2027-01-17T15:30:00",
+   "window": {
+    "from": "2027-01-16",
+    "to": "2027-01-17",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-15",
+   "check_out": "2027-01-17",
+   "median_flights": 388.84,
+   "median_n": 17,
+   "vs_median": 0.91,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -15766,77 +15766,6 @@
    ]
   },
   {
-   "id": "KRK-TRF-202612241235-202612271445",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "TRF",
-   "city": "Sandefjord",
-   "country": "Norwegia",
-   "out_dep": "2026-12-24T12:35:00",
-   "out_arr": "2026-12-24T14:45:00",
-   "in_dep": "2026-12-27T14:45:00",
-   "in_arr": "2026-12-27T16:50:00",
-   "flights": [
-    "FR6310",
-    "FR6217"
-   ],
-   "price_flights": 250.0,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 264.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T10:05:00",
-     "back_home": "2026-12-27T18:35:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T09:10:00",
-     "back_home": "2026-12-27T19:30:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T09:10:00",
-   "back_home": "2026-12-27T19:30:00",
-   "transfer": {
-    "pp": 200.66,
-    "minutes": 105,
-    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
-    "target_city": "Oslo"
-   },
-   "total": 540.66,
-   "nights": 3,
-   "hours_on_site": 66.8,
-   "leave_centre": "2026-12-27T11:45:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-27",
-   "median_flights": 339.02,
-   "median_n": 15,
-   "vs_median": 0.74,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo"
-   ]
-  },
-  {
    "id": "KRK-VIE-202701010705-202701030745",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -15889,9 +15818,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
-   "median_flights": 426.41,
+   "median_flights": 430.86,
    "median_n": 2,
-   "vs_median": 0.91,
+   "vs_median": 0.9,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -16172,6 +16101,78 @@
    ]
   },
   {
+   "id": "KRK-TRF-202612241235-202612271445",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "TRF",
+   "city": "Sandefjord",
+   "country": "Norwegia",
+   "out_dep": "2026-12-24T12:35:00",
+   "out_arr": "2026-12-24T14:45:00",
+   "in_dep": "2026-12-27T14:45:00",
+   "in_arr": "2026-12-27T16:50:00",
+   "flights": [
+    "FR6310",
+    "FR6217"
+   ],
+   "price_flights": 254.45,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 264.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T10:05:00",
+     "back_home": "2026-12-27T18:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T09:10:00",
+     "back_home": "2026-12-27T19:30:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T09:10:00",
+   "back_home": "2026-12-27T19:30:00",
+   "transfer": {
+    "pp": 200.66,
+    "minutes": 105,
+    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
+    "target_city": "Oslo"
+   },
+   "total": 545.11,
+   "nights": 3,
+   "hours_on_site": 66.8,
+   "leave_centre": "2026-12-27T11:45:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-27",
+   "median_flights": 339.02,
+   "median_n": 15,
+   "vs_median": 0.75,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-VLC-202702131720-202702141300",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -16437,9 +16438,9 @@
    },
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 0.74,
+   "vs_median": 0.69,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -17124,67 +17125,6 @@
    ]
   },
   {
-   "id": "KRK-NAP-202612190710-202612201020",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "NAP",
-   "city": "Neapol",
-   "country": "Włochy",
-   "out_dep": "2026-12-19T07:10:00",
-   "out_arr": "2026-12-19T09:15:00",
-   "in_dep": "2026-12-20T10:20:00",
-   "in_arr": "2026-12-20T12:20:00",
-   "flights": [
-    "FR4046",
-    "FR723"
-   ],
-   "price_flights": 417.92,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-19T04:40:00",
-     "back_home": "2026-12-20T14:05:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2026-12-19T04:40:00",
-   "back_home": "2026-12-20T14:05:00",
-   "transfer": {
-    "pp": 44.46,
-    "minutes": 20,
-    "how": "Autobus Alibus z lotniska na Piazza Garibaldi i do portu",
-    "target_city": "Neapol"
-   },
-   "total": 564.68,
-   "nights": 1,
-   "hours_on_site": 22.7,
-   "leave_centre": "2026-12-20T08:45:00",
-   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-20",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2026-12-19",
-   "check_out": "2026-12-20",
-   "median_flights": 364.0,
-   "median_n": 12,
-   "vs_median": 1.15,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KTW-CTA-202701020615-202701031000",
    "carrier": "Ryanair",
    "origin": "KTW",
@@ -17452,77 +17392,6 @@
     "za drogo",
     "za krótko na miejscu",
     "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-RIX-202612241225-202612261255",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "RIX",
-   "city": "Ryga",
-   "country": "Łotwa",
-   "out_dep": "2026-12-24T12:25:00",
-   "out_arr": "2026-12-24T15:05:00",
-   "in_dep": "2026-12-26T12:55:00",
-   "in_arr": "2026-12-26T13:35:00",
-   "flights": [
-    "FR5428",
-    "FR5429"
-   ],
-   "price_flights": 462.38,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T09:55:00",
-     "back_home": "2026-12-26T15:20:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T09:00:00",
-     "back_home": "2026-12-26T16:15:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T09:00:00",
-   "back_home": "2026-12-26T16:15:00",
-   "transfer": {
-    "pp": 16.1,
-    "minutes": 30,
-    "how": "Autobus 22 z lotniska do centrum",
-    "target_city": "Ryga"
-   },
-   "total": 568.48,
-   "nights": 2,
-   "hours_on_site": 43.0,
-   "leave_centre": "2026-12-26T11:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 642.82,
-   "median_n": 4,
-   "vs_median": 0.72,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo"
    ]
   },
   {
@@ -17990,79 +17859,6 @@
    ]
   },
   {
-   "id": "KRK-ARN-202612260810-202612271410",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "ARN",
-   "city": "Sztokholm",
-   "country": "Szwecja",
-   "out_dep": "2026-12-26T08:10:00",
-   "out_arr": "2026-12-26T10:15:00",
-   "in_dep": "2026-12-27T14:10:00",
-   "in_arr": "2026-12-27T16:10:00",
-   "flights": [
-    "FR4627",
-    "FR4626"
-   ],
-   "price_flights": 386.79,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T05:40:00",
-     "back_home": "2026-12-27T17:55:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T04:45:00",
-     "back_home": "2026-12-27T18:50:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T04:45:00",
-   "back_home": "2026-12-27T18:50:00",
-   "transfer": {
-    "pp": 101.58,
-    "minutes": 40,
-    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
-    "target_city": "Sztokholm"
-   },
-   "total": 578.37,
-   "nights": 1,
-   "hours_on_site": 24.8,
-   "leave_centre": "2026-12-27T12:15:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 304.8,
-   "median_n": 18,
-   "vs_median": 1.27,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-LBA-202701231720-202701240935",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -18269,70 +18065,6 @@
    ]
   },
   {
-   "id": "KRK-EDI-202612241025-202612262055",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "EDI",
-   "city": "Edynburg",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-24T10:25:00",
-   "out_arr": "2026-12-24T12:20:00",
-   "in_dep": "2026-12-26T20:55:00",
-   "in_arr": "2026-12-27T00:40:00",
-   "flights": [
-    "FR6625",
-    "FR6624"
-   ],
-   "price_flights": 399.31,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T07:55:00",
-     "back_home": "2026-12-27T02:25:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 117.3,
-   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-   "leave_home": "2026-12-24T07:55:00",
-   "back_home": "2026-12-27T02:25:00",
-   "transfer": {
-    "pp": 63.66,
-    "minutes": 30,
-    "how": "Autobus Airlink 100 do Waverley Bridge",
-    "target_city": "Edynburg"
-   },
-   "total": 580.27,
-   "nights": 2,
-   "hours_on_site": 53.9,
-   "leave_centre": "2026-12-26T19:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 497.35,
-   "median_n": 4,
-   "vs_median": 0.8,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KTW-MLA-202701231400-202701241030",
    "carrier": "Ryanair",
    "origin": "KTW",
@@ -18530,66 +18262,6 @@
    ]
   },
   {
-   "id": "KRK-STN-202701300630-202701311550",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-01-30T06:30:00",
-   "out_arr": "2027-01-30T08:00:00",
-   "in_dep": "2027-01-31T15:50:00",
-   "in_arr": "2027-01-31T19:10:00",
-   "flights": [
-    "FR2498",
-    "FR2434"
-   ],
-   "price_flights": 257.77,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-30T04:00:00",
-     "back_home": "2027-01-31T20:55:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2027-01-30T04:00:00",
-   "back_home": "2027-01-31T20:55:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 582.85,
-   "nights": 1,
-   "hours_on_site": 28.4,
-   "leave_centre": "2027-01-31T13:45:00",
-   "window": {
-    "from": "2027-01-30",
-    "to": "2027-01-31",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-30",
-   "check_out": "2027-01-31",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 0.49,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu"
-   ]
-  },
-  {
    "id": "KRK-CTA-202702201120-202702211620",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -18651,6 +18323,79 @@
    "median_flights": 343.53,
    "median_n": 33,
    "vs_median": 1.33,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-ARN-202612260810-202612271410",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "ARN",
+   "city": "Sztokholm",
+   "country": "Szwecja",
+   "out_dep": "2026-12-26T08:10:00",
+   "out_arr": "2026-12-26T10:15:00",
+   "in_dep": "2026-12-27T14:10:00",
+   "in_arr": "2026-12-27T16:10:00",
+   "flights": [
+    "FR4627",
+    "FR4626"
+   ],
+   "price_flights": 395.69,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T05:40:00",
+     "back_home": "2026-12-27T17:55:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T04:45:00",
+     "back_home": "2026-12-27T18:50:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T04:45:00",
+   "back_home": "2026-12-27T18:50:00",
+   "transfer": {
+    "pp": 101.58,
+    "minutes": 40,
+    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
+    "target_city": "Sztokholm"
+   },
+   "total": 587.27,
+   "nights": 1,
+   "hours_on_site": 24.8,
+   "leave_centre": "2026-12-27T12:15:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 307.02,
+   "median_n": 18,
+   "vs_median": 1.29,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -18854,6 +18599,142 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-RIX-202612241225-202612261255",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "RIX",
+   "city": "Ryga",
+   "country": "Łotwa",
+   "out_dep": "2026-12-24T12:25:00",
+   "out_arr": "2026-12-24T15:05:00",
+   "in_dep": "2026-12-26T12:55:00",
+   "in_arr": "2026-12-26T13:35:00",
+   "flights": [
+    "FR5428",
+    "FR5429"
+   ],
+   "price_flights": 484.62,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T09:55:00",
+     "back_home": "2026-12-26T15:20:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T09:00:00",
+     "back_home": "2026-12-26T16:15:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T09:00:00",
+   "back_home": "2026-12-26T16:15:00",
+   "transfer": {
+    "pp": 16.1,
+    "minutes": 30,
+    "how": "Autobus 22 z lotniska do centrum",
+    "target_city": "Ryga"
+   },
+   "total": 590.72,
+   "nights": 2,
+   "hours_on_site": 43.0,
+   "leave_centre": "2026-12-26T11:10:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 642.82,
+   "median_n": 4,
+   "vs_median": 0.75,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-EDI-202612241025-202612262055",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "EDI",
+   "city": "Edynburg",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-24T10:25:00",
+   "out_arr": "2026-12-24T12:20:00",
+   "in_dep": "2026-12-26T20:55:00",
+   "in_arr": "2026-12-27T00:40:00",
+   "flights": [
+    "FR6625",
+    "FR6624"
+   ],
+   "price_flights": 409.92,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T07:55:00",
+     "back_home": "2026-12-27T02:25:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 117.3,
+   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+   "leave_home": "2026-12-24T07:55:00",
+   "back_home": "2026-12-27T02:25:00",
+   "transfer": {
+    "pp": 63.66,
+    "minutes": 30,
+    "how": "Autobus Airlink 100 do Waverley Bridge",
+    "target_city": "Edynburg"
+   },
+   "total": 590.88,
+   "nights": 2,
+   "hours_on_site": 53.9,
+   "leave_centre": "2026-12-26T19:10:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 497.35,
+   "median_n": 4,
+   "vs_median": 0.82,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -19258,6 +19139,70 @@
    ]
   },
   {
+   "id": "KRK-NAP-202612240710-202612260940",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "NAP",
+   "city": "Neapol",
+   "country": "Włochy",
+   "out_dep": "2026-12-24T07:10:00",
+   "out_arr": "2026-12-24T09:15:00",
+   "in_dep": "2026-12-26T09:40:00",
+   "in_arr": "2026-12-26T11:40:00",
+   "flights": [
+    "FR4046",
+    "FR4045"
+   ],
+   "price_flights": 435.43,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T04:40:00",
+     "back_home": "2026-12-26T13:25:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 117.3,
+   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+   "leave_home": "2026-12-24T04:40:00",
+   "back_home": "2026-12-26T13:25:00",
+   "transfer": {
+    "pp": 44.46,
+    "minutes": 20,
+    "how": "Autobus Alibus z lotniska na Piazza Garibaldi i do portu",
+    "target_city": "Neapol"
+   },
+   "total": 597.19,
+   "nights": 2,
+   "hours_on_site": 46.0,
+   "leave_centre": "2026-12-26T08:05:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 364.0,
+   "median_n": 12,
+   "vs_median": 1.2,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KTW-ALC-202702122110-202702131255",
    "carrier": "Ryanair",
    "origin": "KTW",
@@ -19319,6 +19264,126 @@
    "median_flights": 591.53,
    "median_n": 18,
    "vs_median": 0.92,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-STN-202701300630-202701311755",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-01-30T06:30:00",
+   "out_arr": "2027-01-30T08:00:00",
+   "in_dep": "2027-01-31T17:55:00",
+   "in_arr": "2027-01-31T21:15:00",
+   "flights": [
+    "FR2498",
+    "FR2432"
+   ],
+   "price_flights": 273.69,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-30T04:00:00",
+     "back_home": "2027-01-31T23:00:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2027-01-30T04:00:00",
+   "back_home": "2027-01-31T23:00:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 598.77,
+   "nights": 1,
+   "hours_on_site": 30.5,
+   "leave_centre": "2027-01-31T15:50:00",
+   "window": {
+    "from": "2027-01-30",
+    "to": "2027-01-31",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-30",
+   "check_out": "2027-01-31",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 0.52,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo"
+   ]
+  },
+  {
+   "id": "KRK-NAP-202612190710-202612201020",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "NAP",
+   "city": "Neapol",
+   "country": "Włochy",
+   "out_dep": "2026-12-19T07:10:00",
+   "out_arr": "2026-12-19T09:15:00",
+   "in_dep": "2026-12-20T10:20:00",
+   "in_arr": "2026-12-20T12:20:00",
+   "flights": [
+    "FR4046",
+    "FR723"
+   ],
+   "price_flights": 453.5,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-19T04:40:00",
+     "back_home": "2026-12-20T14:05:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2026-12-19T04:40:00",
+   "back_home": "2026-12-20T14:05:00",
+   "transfer": {
+    "pp": 44.46,
+    "minutes": 20,
+    "how": "Autobus Alibus z lotniska na Piazza Garibaldi i do portu",
+    "target_city": "Neapol"
+   },
+   "total": 600.26,
+   "nights": 1,
+   "hours_on_site": 22.7,
+   "leave_centre": "2026-12-20T08:45:00",
+   "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2026-12-19",
+   "check_out": "2026-12-20",
+   "median_flights": 364.0,
+   "median_n": 12,
+   "vs_median": 1.25,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -19457,70 +19522,6 @@
    ]
   },
   {
-   "id": "KRK-NAP-202612240710-202612260940",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "NAP",
-   "city": "Neapol",
-   "country": "Włochy",
-   "out_dep": "2026-12-24T07:10:00",
-   "out_arr": "2026-12-24T09:15:00",
-   "in_dep": "2026-12-26T09:40:00",
-   "in_arr": "2026-12-26T11:40:00",
-   "flights": [
-    "FR4046",
-    "FR4045"
-   ],
-   "price_flights": 444.33,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T04:40:00",
-     "back_home": "2026-12-26T13:25:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 117.3,
-   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-   "leave_home": "2026-12-24T04:40:00",
-   "back_home": "2026-12-26T13:25:00",
-   "transfer": {
-    "pp": 44.46,
-    "minutes": 20,
-    "how": "Autobus Alibus z lotniska na Piazza Garibaldi i do portu",
-    "target_city": "Neapol"
-   },
-   "total": 606.09,
-   "nights": 2,
-   "hours_on_site": 46.0,
-   "leave_centre": "2026-12-26T08:05:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 364.0,
-   "median_n": 12,
-   "vs_median": 1.22,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-CTA-202703061120-202703070940",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -19655,69 +19656,6 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu"
-   ]
-  },
-  {
-   "id": "KRK-VIE-202701020545-202701030745",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "VIE",
-   "city": "Wiedeń",
-   "country": "Austria",
-   "out_dep": "2027-01-02T05:45:00",
-   "out_arr": "2027-01-02T06:45:00",
-   "in_dep": "2027-01-03T07:45:00",
-   "in_arr": "2027-01-03T08:50:00",
-   "flights": [
-    "FR946",
-    "FR947"
-   ],
-   "price_flights": 466.84,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-02T03:15:00",
-     "back_home": "2027-01-03T10:35:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2027-01-02T03:15:00",
-   "back_home": "2027-01-03T10:35:00",
-   "transfer": {
-    "pp": 39.14,
-    "minutes": 25,
-    "how": "Pociąg S7 z lotniska do Wien Mitte (CAT kosztuje 14,90 EUR i przez remont może nie dojeżdżać do Wien Mitte)",
-    "target_city": "Wiedeń"
-   },
-   "total": 608.28,
-   "nights": 1,
-   "hours_on_site": 22.4,
-   "leave_centre": "2027-01-03T06:05:00",
-   "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-03",
-    "long": true,
-    "holidays": [
-     "Nowy Rok"
-    ]
-   },
-   "check_in": "2027-01-02",
-   "check_out": "2027-01-03",
-   "median_flights": 426.41,
-   "median_n": 2,
-   "vs_median": 1.09,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "brak porównania"
    ]
   },
   {
@@ -20247,6 +20185,69 @@
    "not_pearl_because": [
     "za drogo",
     "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-VIE-202701020545-202701030745",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "VIE",
+   "city": "Wiedeń",
+   "country": "Austria",
+   "out_dep": "2027-01-02T05:45:00",
+   "out_arr": "2027-01-02T06:45:00",
+   "in_dep": "2027-01-03T07:45:00",
+   "in_arr": "2027-01-03T08:50:00",
+   "flights": [
+    "FR946",
+    "FR947"
+   ],
+   "price_flights": 475.73,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-02T03:15:00",
+     "back_home": "2027-01-03T10:35:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2027-01-02T03:15:00",
+   "back_home": "2027-01-03T10:35:00",
+   "transfer": {
+    "pp": 39.14,
+    "minutes": 25,
+    "how": "Pociąg S7 z lotniska do Wien Mitte (CAT kosztuje 14,90 EUR i przez remont może nie dojeżdżać do Wien Mitte)",
+    "target_city": "Wiedeń"
+   },
+   "total": 617.17,
+   "nights": 1,
+   "hours_on_site": 22.4,
+   "leave_centre": "2027-01-03T06:05:00",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03",
+    "long": true,
+    "holidays": [
+     "Nowy Rok"
+    ]
+   },
+   "check_in": "2027-01-02",
+   "check_out": "2027-01-03",
+   "median_flights": 430.86,
+   "median_n": 2,
+   "vs_median": 1.1,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "brak porównania"
    ]
   },
   {
@@ -21388,79 +21389,6 @@
    ]
   },
   {
-   "id": "KRK-TRF-202612261120-202612271445",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "TRF",
-   "city": "Sandefjord",
-   "country": "Norwegia",
-   "out_dep": "2026-12-26T11:20:00",
-   "out_arr": "2026-12-26T13:30:00",
-   "in_dep": "2026-12-27T14:45:00",
-   "in_arr": "2026-12-27T16:50:00",
-   "flights": [
-    "FR6216",
-    "FR6217"
-   ],
-   "price_flights": 349.78,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T08:50:00",
-     "back_home": "2026-12-27T18:35:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T07:55:00",
-     "back_home": "2026-12-27T19:30:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T07:55:00",
-   "back_home": "2026-12-27T19:30:00",
-   "transfer": {
-    "pp": 200.66,
-    "minutes": 105,
-    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
-    "target_city": "Oslo"
-   },
-   "total": 640.44,
-   "nights": 1,
-   "hours_on_site": 19.9,
-   "leave_centre": "2026-12-27T11:45:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 339.02,
-   "median_n": 15,
-   "vs_median": 1.03,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-TRF-202702270615-202702281445",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -21590,6 +21518,79 @@
    ]
   },
   {
+   "id": "KRK-TRF-202612261120-202612271445",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "TRF",
+   "city": "Sandefjord",
+   "country": "Norwegia",
+   "out_dep": "2026-12-26T11:20:00",
+   "out_arr": "2026-12-26T13:30:00",
+   "in_dep": "2026-12-27T14:45:00",
+   "in_arr": "2026-12-27T16:50:00",
+   "flights": [
+    "FR6216",
+    "FR6217"
+   ],
+   "price_flights": 354.23,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T08:50:00",
+     "back_home": "2026-12-27T18:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T07:55:00",
+     "back_home": "2026-12-27T19:30:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T07:55:00",
+   "back_home": "2026-12-27T19:30:00",
+   "transfer": {
+    "pp": 200.66,
+    "minutes": 105,
+    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
+    "target_city": "Oslo"
+   },
+   "total": 644.89,
+   "nights": 1,
+   "hours_on_site": 19.9,
+   "leave_centre": "2026-12-27T11:45:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 339.02,
+   "median_n": 15,
+   "vs_median": 1.04,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-LTN-202703062030-202703070840",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -21655,70 +21656,6 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-MXP-202612240655-202612270955",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "MXP",
-   "city": "Mediolan",
-   "country": "Włochy",
-   "out_dep": "2026-12-24T06:55:00",
-   "out_arr": "2026-12-24T08:50:00",
-   "in_dep": "2026-12-27T09:55:00",
-   "in_arr": "2026-12-27T11:50:00",
-   "flights": [
-    "FR4462",
-    "FR4463"
-   ],
-   "price_flights": 382.34,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 264.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T04:25:00",
-     "back_home": "2026-12-27T13:35:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 132.3,
-   "access_detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-   "leave_home": "2026-12-24T04:25:00",
-   "back_home": "2026-12-27T13:35:00",
-   "transfer": {
-    "pp": 133.4,
-    "minutes": 45,
-    "how": "Pociąg Malpensa Express do Milano Cadorna lub Centrale (autobus kosztuje ok. 10 EUR, ale jedzie dłużej)",
-    "target_city": "Mediolan"
-   },
-   "total": 648.04,
-   "nights": 3,
-   "hours_on_site": 69.8,
-   "leave_centre": "2026-12-27T07:55:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-27",
-   "median_flights": 247.68,
-   "median_n": 23,
-   "vs_median": 1.54,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
     "zwykła cena"
    ]
   },
@@ -21792,56 +21729,56 @@
    ]
   },
   {
-   "id": "KRK-MXP-202612261210-202612270955",
+   "id": "KRK-SUF-202612262230-202612271405",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "MXP",
-   "city": "Mediolan",
+   "dest": "SUF",
+   "city": "Lamezia",
    "country": "Włochy",
-   "out_dep": "2026-12-26T12:10:00",
-   "out_arr": "2026-12-26T14:05:00",
-   "in_dep": "2026-12-27T09:55:00",
-   "in_arr": "2026-12-27T11:50:00",
+   "out_dep": "2026-12-26T22:30:00",
+   "out_arr": "2026-12-27T00:45:00",
+   "in_dep": "2026-12-27T14:05:00",
+   "in_arr": "2026-12-27T16:15:00",
    "flights": [
-    "FR4462",
-    "FR4463"
+    "FR5145",
+    "FR5144"
    ],
-   "price_flights": 426.81,
+   "price_flights": 491.9,
    "scanned_for": 2,
    "access": [
     {
      "mode": "car",
-     "fixed": 204.59,
+     "fixed": 174.59,
      "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T09:40:00",
-     "back_home": "2026-12-27T13:35:00"
+     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T20:00:00",
+     "back_home": "2026-12-27T18:00:00"
     },
     {
      "mode": "public",
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T08:45:00",
-     "back_home": "2026-12-27T14:30:00"
+     "leave_home": "2026-12-26T19:05:00",
+     "back_home": "2026-12-27T18:55:00"
     }
    ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T08:45:00",
-   "back_home": "2026-12-27T14:30:00",
+   "access_mode": "car",
+   "access_cost": 87.3,
+   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T20:00:00",
+   "back_home": "2026-12-27T18:00:00",
    "transfer": {
-    "pp": 133.4,
-    "minutes": 45,
-    "how": "Pociąg Malpensa Express do Milano Cadorna lub Centrale (autobus kosztuje ok. 10 EUR, ale jedzie dłużej)",
-    "target_city": "Mediolan"
+    "pp": 71.16,
+    "minutes": 100,
+    "how": "Autobus albo shuttle z lotniska na dworzec Lamezia Terme Centrale, potem pociąg regionalny do Tropei (często z przesiadką)",
+    "target_city": "Tropea"
    },
-   "total": 650.21,
+   "total": 650.36,
    "nights": 1,
-   "hours_on_site": 16.6,
-   "leave_centre": "2026-12-27T07:55:00",
+   "hours_on_site": 8.2,
+   "leave_centre": "2026-12-27T11:10:00",
    "window": {
     "from": "2026-12-24",
     "to": "2026-12-27",
@@ -21854,9 +21791,9 @@
    },
    "check_in": "2026-12-26",
    "check_out": "2026-12-27",
-   "median_flights": 247.68,
-   "median_n": 23,
-   "vs_median": 1.72,
+   "median_flights": 391.85,
+   "median_n": 5,
+   "vs_median": 1.26,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -21921,6 +21858,79 @@
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-MXP-202612261210-202612270955",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "MXP",
+   "city": "Mediolan",
+   "country": "Włochy",
+   "out_dep": "2026-12-26T12:10:00",
+   "out_arr": "2026-12-26T14:05:00",
+   "in_dep": "2026-12-27T09:55:00",
+   "in_arr": "2026-12-27T11:50:00",
+   "flights": [
+    "FR4462",
+    "FR4463"
+   ],
+   "price_flights": 431.26,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T09:40:00",
+     "back_home": "2026-12-27T13:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T08:45:00",
+     "back_home": "2026-12-27T14:30:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T08:45:00",
+   "back_home": "2026-12-27T14:30:00",
+   "transfer": {
+    "pp": 133.4,
+    "minutes": 45,
+    "how": "Pociąg Malpensa Express do Milano Cadorna lub Centrale (autobus kosztuje ok. 10 EUR, ale jedzie dłużej)",
+    "target_city": "Mediolan"
+   },
+   "total": 654.66,
+   "nights": 1,
+   "hours_on_site": 16.6,
+   "leave_centre": "2026-12-27T07:55:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 247.68,
+   "median_n": 23,
+   "vs_median": 1.74,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -22050,13 +22060,77 @@
    },
    "check_in": "2027-02-13",
    "check_out": "2027-02-14",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 0.93,
+   "vs_median": 0.88,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-MXP-202612240655-202612270955",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "MXP",
+   "city": "Mediolan",
+   "country": "Włochy",
+   "out_dep": "2026-12-24T06:55:00",
+   "out_arr": "2026-12-24T08:50:00",
+   "in_dep": "2026-12-27T09:55:00",
+   "in_arr": "2026-12-27T11:50:00",
+   "flights": [
+    "FR4462",
+    "FR4463"
+   ],
+   "price_flights": 391.23,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 264.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T04:25:00",
+     "back_home": "2026-12-27T13:35:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 132.3,
+   "access_detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+   "leave_home": "2026-12-24T04:25:00",
+   "back_home": "2026-12-27T13:35:00",
+   "transfer": {
+    "pp": 133.4,
+    "minutes": 45,
+    "how": "Pociąg Malpensa Express do Milano Cadorna lub Centrale (autobus kosztuje ok. 10 EUR, ale jedzie dłużej)",
+    "target_city": "Mediolan"
+   },
+   "total": 656.93,
+   "nights": 3,
+   "hours_on_site": 69.8,
+   "leave_centre": "2026-12-27T07:55:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-27",
+   "median_flights": 247.68,
+   "median_n": 23,
+   "vs_median": 1.58,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -22195,79 +22269,6 @@
    "median_flights": 364.0,
    "median_n": 12,
    "vs_median": 1.44,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-SUF-202612262230-202612271405",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SUF",
-   "city": "Lamezia",
-   "country": "Włochy",
-   "out_dep": "2026-12-26T22:30:00",
-   "out_arr": "2026-12-27T00:45:00",
-   "in_dep": "2026-12-27T14:05:00",
-   "in_arr": "2026-12-27T16:15:00",
-   "flights": [
-    "FR5145",
-    "FR5144"
-   ],
-   "price_flights": 500.79,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 174.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T20:00:00",
-     "back_home": "2026-12-27T18:00:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T19:05:00",
-     "back_home": "2026-12-27T18:55:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 87.3,
-   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T20:00:00",
-   "back_home": "2026-12-27T18:00:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 100,
-    "how": "Autobus albo shuttle z lotniska na dworzec Lamezia Terme Centrale, potem pociąg regionalny do Tropei (często z przesiadką)",
-    "target_city": "Tropea"
-   },
-   "total": 659.25,
-   "nights": 1,
-   "hours_on_site": 8.2,
-   "leave_centre": "2026-12-27T11:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 391.85,
-   "median_n": 5,
-   "vs_median": 1.28,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -22950,9 +22951,9 @@
    },
    "check_in": "2027-03-06",
    "check_out": "2027-03-07",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 0.97,
+   "vs_median": 0.91,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -23094,75 +23095,6 @@
    "median_flights": 293.41,
    "median_n": 23,
    "vs_median": 1.9,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KTW-FCO-202612190715-202612201430",
-   "carrier": "Ryanair",
-   "origin": "KTW",
-   "origin_name": "Katowice-Pyrzowice",
-   "dest": "FCO",
-   "city": "Rzym",
-   "country": "Włochy",
-   "out_dep": "2026-12-19T07:15:00",
-   "out_arr": "2026-12-19T09:25:00",
-   "in_dep": "2026-12-20T14:30:00",
-   "in_arr": "2026-12-20T16:40:00",
-   "flights": [
-    "FR4113",
-    "FR4114"
-   ],
-   "price_flights": 542.43,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 83.16,
-     "per_person": 0.0,
-     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
-     "leave_home": "2026-12-19T05:20:00",
-     "back_home": "2026-12-20T17:50:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 14.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-19T04:40:00",
-     "back_home": "2026-12-20T18:30:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 14.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-19T04:40:00",
-   "back_home": "2026-12-20T18:30:00",
-   "transfer": {
-    "pp": 124.52,
-    "minutes": 32,
-    "how": "Pociąg Leonardo Express do stacji Termini",
-    "target_city": "Rzym"
-   },
-   "total": 680.95,
-   "nights": 1,
-   "hours_on_site": 26.3,
-   "leave_centre": "2026-12-20T12:43:00",
-   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-20",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2026-12-19",
-   "check_out": "2026-12-20",
-   "median_flights": 555.77,
-   "median_n": 9,
-   "vs_median": 0.98,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -23501,9 +23433,9 @@
    },
    "check_in": "2027-02-06",
    "check_out": "2027-02-07",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 1.0,
+   "vs_median": 0.94,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -23569,78 +23501,6 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-LPL-202612240955-202612261745",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "LPL",
-   "city": "Liverpool",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-24T09:55:00",
-   "out_arr": "2026-12-24T11:40:00",
-   "in_dep": "2026-12-26T17:45:00",
-   "in_arr": "2026-12-26T21:20:00",
-   "flights": [
-    "FR6359",
-    "FR6360"
-   ],
-   "price_flights": 584.22,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T07:25:00",
-     "back_home": "2026-12-26T23:05:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T06:30:00",
-     "back_home": "2026-12-27T00:00:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T06:30:00",
-   "back_home": "2026-12-27T00:00:00",
-   "transfer": {
-    "pp": 21.22,
-    "minutes": 35,
-    "how": "Autobus Arriva 86A z lotniska do Liverpool ONE",
-    "target_city": "Liverpool"
-   },
-   "total": 695.44,
-   "nights": 2,
-   "hours_on_site": 51.2,
-   "leave_centre": "2026-12-26T15:55:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 498.4,
-   "median_n": 12,
-   "vs_median": 1.17,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
     "zwykła cena"
    ]
   },
@@ -23839,6 +23699,78 @@
    ]
   },
   {
+   "id": "KRK-LPL-202612240955-202612261745",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "LPL",
+   "city": "Liverpool",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-24T09:55:00",
+   "out_arr": "2026-12-24T11:40:00",
+   "in_dep": "2026-12-26T17:45:00",
+   "in_arr": "2026-12-26T21:20:00",
+   "flights": [
+    "FR6359",
+    "FR6360"
+   ],
+   "price_flights": 594.83,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T07:25:00",
+     "back_home": "2026-12-26T23:05:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T06:30:00",
+     "back_home": "2026-12-27T00:00:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T06:30:00",
+   "back_home": "2026-12-27T00:00:00",
+   "transfer": {
+    "pp": 21.22,
+    "minutes": 35,
+    "how": "Autobus Arriva 86A z lotniska do Liverpool ONE",
+    "target_city": "Liverpool"
+   },
+   "total": 706.05,
+   "nights": 2,
+   "hours_on_site": 51.2,
+   "leave_centre": "2026-12-26T15:55:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 498.4,
+   "median_n": 12,
+   "vs_median": 1.19,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-OPO-202703061640-202703070905",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -23969,149 +23901,6 @@
    "median_flights": 518.47,
    "median_n": 26,
    "vs_median": 0.99,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-CRL-202612232020-202612271705",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "CRL",
-   "city": "Charleroi",
-   "country": "Belgia",
-   "out_dep": "2026-12-23T20:20:00",
-   "out_arr": "2026-12-23T22:25:00",
-   "in_dep": "2026-12-27T17:05:00",
-   "in_arr": "2026-12-27T19:05:00",
-   "flights": [
-    "FR5533",
-    "FR4934"
-   ],
-   "price_flights": 462.39,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 294.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 5 dób 150 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T17:50:00",
-     "back_home": "2026-12-27T20:50:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T16:55:00",
-     "back_home": "2026-12-27T21:45:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T16:55:00",
-   "back_home": "2026-12-27T21:45:00",
-   "transfer": {
-    "pp": 159.2,
-    "minutes": 60,
-    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
-    "target_city": "Bruksela"
-   },
-   "total": 711.59,
-   "nights": 4,
-   "hours_on_site": 87.0,
-   "leave_centre": "2026-12-27T14:50:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-23",
-   "check_out": "2026-12-27",
-   "median_flights": 630.81,
-   "median_n": 15,
-   "vs_median": 0.73,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo"
-   ]
-  },
-  {
-   "id": "KRK-STN-202612232125-202612271755",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-23T21:25:00",
-   "out_arr": "2026-12-23T22:55:00",
-   "in_dep": "2026-12-27T17:55:00",
-   "in_arr": "2026-12-27T21:15:00",
-   "flights": [
-    "FR2435",
-    "FR2432"
-   ],
-   "price_flights": 399.31,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 294.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 5 dób 150 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T18:55:00",
-     "back_home": "2026-12-27T23:00:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T18:00:00",
-     "back_home": "2026-12-27T23:55:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T18:00:00",
-   "back_home": "2026-12-27T23:55:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 712.09,
-   "nights": 4,
-   "hours_on_site": 87.6,
-   "leave_centre": "2026-12-27T15:50:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-23",
-   "check_out": "2026-12-27",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 0.76,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -24393,30 +24182,101 @@
    ]
   },
   {
-   "id": "KRK-STN-202612241540-202612271755",
+   "id": "KRK-CRL-202612232020-202612271705",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "CRL",
+   "city": "Charleroi",
+   "country": "Belgia",
+   "out_dep": "2026-12-23T20:20:00",
+   "out_arr": "2026-12-23T22:25:00",
+   "in_dep": "2026-12-27T17:05:00",
+   "in_arr": "2026-12-27T19:05:00",
+   "flights": [
+    "FR5533",
+    "FR4934"
+   ],
+   "price_flights": 471.28,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 294.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 5 dób 150 zł + autostrada 72 zł",
+     "leave_home": "2026-12-23T17:50:00",
+     "back_home": "2026-12-27T20:50:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-23T16:55:00",
+     "back_home": "2026-12-27T21:45:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-23T16:55:00",
+   "back_home": "2026-12-27T21:45:00",
+   "transfer": {
+    "pp": 159.2,
+    "minutes": 60,
+    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
+    "target_city": "Bruksela"
+   },
+   "total": 720.48,
+   "nights": 4,
+   "hours_on_site": 87.0,
+   "leave_centre": "2026-12-27T14:50:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-23",
+   "check_out": "2026-12-27",
+   "median_flights": 630.81,
+   "median_n": 15,
+   "vs_median": 0.75,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo"
+   ]
+  },
+  {
+   "id": "KRK-STN-202612232125-202612271755",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
    "dest": "STN",
    "city": "Londyn",
    "country": "Wielka Brytania",
-   "out_dep": "2026-12-24T15:40:00",
-   "out_arr": "2026-12-24T17:10:00",
+   "out_dep": "2026-12-23T21:25:00",
+   "out_arr": "2026-12-23T22:55:00",
    "in_dep": "2026-12-27T17:55:00",
    "in_arr": "2026-12-27T21:15:00",
    "flights": [
     "FR2435",
     "FR2432"
    ],
-   "price_flights": 410.34,
+   "price_flights": 409.92,
    "scanned_for": 2,
    "access": [
     {
      "mode": "car",
-     "fixed": 264.59,
+     "fixed": 294.59,
      "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T13:10:00",
+     "detail": "paliwo 73 zł + parking 5 dób 150 zł + autostrada 72 zł",
+     "leave_home": "2026-12-23T18:55:00",
      "back_home": "2026-12-27T23:00:00"
     },
     {
@@ -24424,14 +24284,14 @@
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T12:15:00",
+     "leave_home": "2026-12-23T18:00:00",
      "back_home": "2026-12-27T23:55:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T12:15:00",
+   "leave_home": "2026-12-23T18:00:00",
    "back_home": "2026-12-27T23:55:00",
    "transfer": {
     "pp": 222.78,
@@ -24439,9 +24299,9 @@
     "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
     "target_city": "Londyn"
    },
-   "total": 723.12,
-   "nights": 3,
-   "hours_on_site": 69.4,
+   "total": 722.7,
+   "nights": 4,
+   "hours_on_site": 87.6,
    "leave_centre": "2026-12-27T15:50:00",
    "window": {
     "from": "2026-12-24",
@@ -24453,7 +24313,7 @@
      "Boże Narodzenie (drugi dzień)"
     ]
    },
-   "check_in": "2026-12-24",
+   "check_in": "2026-12-23",
    "check_out": "2026-12-27",
    "median_flights": 524.12,
    "median_n": 43,
@@ -24793,9 +24653,9 @@
    },
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 1.06,
+   "vs_median": 1.0,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -24864,9 +24724,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 1.77,
+   "vs_median": 1.75,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25077,6 +24937,78 @@
    ]
   },
   {
+   "id": "KRK-STN-202612241540-202612271755",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-24T15:40:00",
+   "out_arr": "2026-12-24T17:10:00",
+   "in_dep": "2026-12-27T17:55:00",
+   "in_arr": "2026-12-27T21:15:00",
+   "flights": [
+    "FR2435",
+    "FR2432"
+   ],
+   "price_flights": 420.95,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 264.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T13:10:00",
+     "back_home": "2026-12-27T23:00:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T12:15:00",
+     "back_home": "2026-12-27T23:55:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T12:15:00",
+   "back_home": "2026-12-27T23:55:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 733.73,
+   "nights": 3,
+   "hours_on_site": 69.4,
+   "leave_centre": "2026-12-27T15:50:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-27",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 0.8,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KTW-ATH-202702131235-202702141120",
    "carrier": "Ryanair",
    "origin": "KTW",
@@ -25198,9 +25130,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
-   "median_flights": 699.28,
+   "median_flights": 686.02,
    "median_n": 2,
-   "vs_median": 0.85,
+   "vs_median": 0.86,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25399,6 +25331,75 @@
    "median_flights": 566.38,
    "median_n": 37,
    "vs_median": 1.26,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KTW-FCO-202612190715-202612201430",
+   "carrier": "Ryanair",
+   "origin": "KTW",
+   "origin_name": "Katowice-Pyrzowice",
+   "dest": "FCO",
+   "city": "Rzym",
+   "country": "Włochy",
+   "out_dep": "2026-12-19T07:15:00",
+   "out_arr": "2026-12-19T09:25:00",
+   "in_dep": "2026-12-20T14:30:00",
+   "in_arr": "2026-12-20T16:40:00",
+   "flights": [
+    "FR4113",
+    "FR4114"
+   ],
+   "price_flights": 609.14,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 83.16,
+     "per_person": 0.0,
+     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
+     "leave_home": "2026-12-19T05:20:00",
+     "back_home": "2026-12-20T17:50:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 14.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-19T04:40:00",
+     "back_home": "2026-12-20T18:30:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 14.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-19T04:40:00",
+   "back_home": "2026-12-20T18:30:00",
+   "transfer": {
+    "pp": 124.52,
+    "minutes": 32,
+    "how": "Pociąg Leonardo Express do stacji Termini",
+    "target_city": "Rzym"
+   },
+   "total": 747.66,
+   "nights": 1,
+   "hours_on_site": 26.3,
+   "leave_centre": "2026-12-20T12:43:00",
+   "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2026-12-19",
+   "check_out": "2026-12-20",
+   "median_flights": 591.79,
+   "median_n": 9,
+   "vs_median": 1.03,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25875,9 +25876,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 1.88,
+   "vs_median": 1.87,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -26015,9 +26016,9 @@
    },
    "check_in": "2027-01-16",
    "check_out": "2027-01-17",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 1.88,
+   "vs_median": 1.87,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -26905,70 +26906,6 @@
    ]
   },
   {
-   "id": "KRK-CAG-202612232200-202612262220",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "CAG",
-   "city": "Cagliari",
-   "country": "Włochy",
-   "out_dep": "2026-12-23T22:00:00",
-   "out_arr": "2026-12-24T00:30:00",
-   "in_dep": "2026-12-26T22:20:00",
-   "in_arr": "2026-12-27T00:50:00",
-   "flights": [
-    "FR4426",
-    "FR4425"
-   ],
-   "price_flights": 649.92,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 264.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T19:30:00",
-     "back_home": "2026-12-27T02:35:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 132.3,
-   "access_detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-   "leave_home": "2026-12-23T19:30:00",
-   "back_home": "2026-12-27T02:35:00",
-   "transfer": {
-    "pp": 11.56,
-    "minutes": 10,
-    "how": "Pociąg regionalny Elmas Aeroporto - Cagliari",
-    "target_city": "Cagliari"
-   },
-   "total": 793.78,
-   "nights": 3,
-   "hours_on_site": 67.7,
-   "leave_centre": "2026-12-26T20:55:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-23",
-   "check_out": "2026-12-26",
-   "median_flights": 736.74,
-   "median_n": 2,
-   "vs_median": 0.88,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "brak porównania"
-   ]
-  },
-  {
    "id": "KRK-CRL-202701011920-202701021525",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -27244,6 +27181,70 @@
     "za drogo",
     "za krótko na miejscu",
     "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-CAG-202612232200-202612262220",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "CAG",
+   "city": "Cagliari",
+   "country": "Włochy",
+   "out_dep": "2026-12-23T22:00:00",
+   "out_arr": "2026-12-24T00:30:00",
+   "in_dep": "2026-12-26T22:20:00",
+   "in_arr": "2026-12-27T00:50:00",
+   "flights": [
+    "FR4426",
+    "FR4425"
+   ],
+   "price_flights": 658.81,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 264.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-23T19:30:00",
+     "back_home": "2026-12-27T02:35:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 132.3,
+   "access_detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+   "leave_home": "2026-12-23T19:30:00",
+   "back_home": "2026-12-27T02:35:00",
+   "transfer": {
+    "pp": 11.56,
+    "minutes": 10,
+    "how": "Pociąg regionalny Elmas Aeroporto - Cagliari",
+    "target_city": "Cagliari"
+   },
+   "total": 802.67,
+   "nights": 3,
+   "hours_on_site": 67.7,
+   "leave_centre": "2026-12-26T20:55:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-23",
+   "check_out": "2026-12-26",
+   "median_flights": 741.18,
+   "median_n": 2,
+   "vs_median": 0.89,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "brak porównania"
    ]
   },
   {
@@ -28465,75 +28466,6 @@
    ]
   },
   {
-   "id": "KTW-MLA-202612191400-202612201030",
-   "carrier": "Ryanair",
-   "origin": "KTW",
-   "origin_name": "Katowice-Pyrzowice",
-   "dest": "MLA",
-   "city": "Malta",
-   "country": "Malta",
-   "out_dep": "2026-12-19T14:00:00",
-   "out_arr": "2026-12-19T16:50:00",
-   "in_dep": "2026-12-20T10:30:00",
-   "in_arr": "2026-12-20T13:10:00",
-   "flights": [
-    "FR1251",
-    "FR1250"
-   ],
-   "price_flights": 823.4,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 83.16,
-     "per_person": 0.0,
-     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
-     "leave_home": "2026-12-19T12:05:00",
-     "back_home": "2026-12-20T14:20:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 14.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-19T11:25:00",
-     "back_home": "2026-12-20T15:00:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 14.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-19T11:25:00",
-   "back_home": "2026-12-20T15:00:00",
-   "transfer": {
-    "pp": 17.78,
-    "minutes": 25,
-    "how": "Autobus X4 / TD4 z lotniska do Valletty",
-    "target_city": "Valletta"
-   },
-   "total": 855.18,
-   "nights": 1,
-   "hours_on_site": 15.1,
-   "leave_centre": "2026-12-20T08:50:00",
-   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-20",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2026-12-19",
-   "check_out": "2026-12-20",
-   "median_flights": 566.38,
-   "median_n": 37,
-   "vs_median": 1.45,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-LBA-202702122020-202702140935",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -28733,71 +28665,6 @@
    ]
   },
   {
-   "id": "KRK-SNN-202612261625-202612271725",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SNN",
-   "city": "Shannon",
-   "country": "Irlandia",
-   "out_dep": "2026-12-26T16:25:00",
-   "out_arr": "2026-12-26T18:40:00",
-   "in_dep": "2026-12-27T17:25:00",
-   "in_arr": "2026-12-27T21:30:00",
-   "flights": [
-    "FR3326",
-    "FR3327"
-   ],
-   "price_flights": 706.9,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T13:55:00",
-     "back_home": "2026-12-27T23:15:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T13:55:00",
-   "back_home": "2026-12-27T23:15:00",
-   "transfer": {
-    "pp": 60.48,
-    "minutes": 40,
-    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
-    "target_city": "Limerick"
-   },
-   "total": 869.68,
-   "nights": 1,
-   "hours_on_site": 19.7,
-   "leave_centre": "2026-12-27T15:30:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 388.84,
-   "median_n": 17,
-   "vs_median": 1.82,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-CPH-202701022205-202701031440",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -28869,78 +28736,6 @@
    ]
   },
   {
-   "id": "KRK-STN-202612232125-202612261500",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-23T21:25:00",
-   "out_arr": "2026-12-23T22:55:00",
-   "in_dep": "2026-12-26T15:00:00",
-   "in_arr": "2026-12-26T18:20:00",
-   "flights": [
-    "FR2435",
-    "FR2362"
-   ],
-   "price_flights": 558.49,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T18:55:00",
-     "back_home": "2026-12-26T20:05:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T18:00:00",
-     "back_home": "2026-12-26T21:00:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T18:00:00",
-   "back_home": "2026-12-26T21:00:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 871.27,
-   "nights": 3,
-   "hours_on_site": 60.7,
-   "leave_centre": "2026-12-26T12:55:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-23",
-   "check_out": "2026-12-26",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 1.07,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-STN-202702200630-202702210810",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -29002,56 +28797,56 @@
    ]
   },
   {
-   "id": "KRK-BRI-202612191120-202612200835",
+   "id": "KTW-MLA-202612191400-202612201030",
    "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "BRI",
-   "city": "Bari",
-   "country": "Włochy",
-   "out_dep": "2026-12-19T11:20:00",
-   "out_arr": "2026-12-19T13:15:00",
-   "in_dep": "2026-12-20T08:35:00",
-   "in_arr": "2026-12-20T10:30:00",
+   "origin": "KTW",
+   "origin_name": "Katowice-Pyrzowice",
+   "dest": "MLA",
+   "city": "Malta",
+   "country": "Malta",
+   "out_dep": "2026-12-19T14:00:00",
+   "out_arr": "2026-12-19T16:50:00",
+   "in_dep": "2026-12-20T10:30:00",
+   "in_arr": "2026-12-20T13:10:00",
    "flights": [
-    "FR2722",
-    "FR2723"
+    "FR1251",
+    "FR1250"
    ],
-   "price_flights": 736.75,
+   "price_flights": 841.19,
    "scanned_for": 2,
    "access": [
     {
      "mode": "car",
-     "fixed": 204.59,
+     "fixed": 83.16,
      "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-19T08:50:00",
-     "back_home": "2026-12-20T12:15:00"
+     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
+     "leave_home": "2026-12-19T12:05:00",
+     "back_home": "2026-12-20T14:20:00"
     },
     {
      "mode": "public",
      "fixed": 0.0,
-     "per_person": 90.0,
+     "per_person": 14.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-19T07:55:00",
-     "back_home": "2026-12-20T13:10:00"
+     "leave_home": "2026-12-19T11:25:00",
+     "back_home": "2026-12-20T15:00:00"
     }
    ],
    "access_mode": "public",
-   "access_cost": 90.0,
+   "access_cost": 14.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-19T07:55:00",
-   "back_home": "2026-12-20T13:10:00",
+   "leave_home": "2026-12-19T11:25:00",
+   "back_home": "2026-12-20T15:00:00",
    "transfer": {
-    "pp": 47.14,
+    "pp": 17.78,
     "minutes": 25,
-    "how": "Pociąg Ferrotramviaria z lotniska do Bari Centrale",
-    "target_city": "Bari"
+    "how": "Autobus X4 / TD4 z lotniska do Valletty",
+    "target_city": "Valletta"
    },
-   "total": 873.89,
+   "total": 872.97,
    "nights": 1,
-   "hours_on_site": 16.7,
-   "leave_centre": "2026-12-20T06:55:00",
+   "hours_on_site": 15.1,
+   "leave_centre": "2026-12-20T08:50:00",
    "window": {
     "from": "2026-12-19",
     "to": "2026-12-20",
@@ -29060,9 +28855,9 @@
    },
    "check_in": "2026-12-19",
    "check_out": "2026-12-20",
-   "median_flights": 665.28,
-   "median_n": 13,
-   "vs_median": 1.11,
+   "median_flights": 566.38,
+   "median_n": 37,
+   "vs_median": 1.49,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -29469,22 +29264,22 @@
    ]
   },
   {
-   "id": "KRK-STN-202612241540-202612261500",
+   "id": "KRK-STN-202612232125-202612261500",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
    "dest": "STN",
    "city": "Londyn",
    "country": "Wielka Brytania",
-   "out_dep": "2026-12-24T15:40:00",
-   "out_arr": "2026-12-24T17:10:00",
+   "out_dep": "2026-12-23T21:25:00",
+   "out_arr": "2026-12-23T22:55:00",
    "in_dep": "2026-12-26T15:00:00",
    "in_arr": "2026-12-26T18:20:00",
    "flights": [
     "FR2435",
     "FR2362"
    ],
-   "price_flights": 569.52,
+   "price_flights": 569.1,
    "scanned_for": 2,
    "access": [
     {
@@ -29492,7 +29287,7 @@
      "fixed": 234.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T13:10:00",
+     "leave_home": "2026-12-23T18:55:00",
      "back_home": "2026-12-26T20:05:00"
     },
     {
@@ -29500,14 +29295,14 @@
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T12:15:00",
+     "leave_home": "2026-12-23T18:00:00",
      "back_home": "2026-12-26T21:00:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T12:15:00",
+   "leave_home": "2026-12-23T18:00:00",
    "back_home": "2026-12-26T21:00:00",
    "transfer": {
     "pp": 222.78,
@@ -29515,9 +29310,9 @@
     "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
     "target_city": "Londyn"
    },
-   "total": 882.3,
-   "nights": 2,
-   "hours_on_site": 42.4,
+   "total": 881.88,
+   "nights": 3,
+   "hours_on_site": 60.7,
    "leave_centre": "2026-12-26T12:55:00",
    "window": {
     "from": "2026-12-24",
@@ -29529,7 +29324,7 @@
      "Boże Narodzenie (drugi dzień)"
     ]
    },
-   "check_in": "2026-12-24",
+   "check_in": "2026-12-23",
    "check_out": "2026-12-26",
    "median_flights": 524.12,
    "median_n": 43,
@@ -29669,6 +29464,140 @@
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-BRI-202612191120-202612200835",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "BRI",
+   "city": "Bari",
+   "country": "Włochy",
+   "out_dep": "2026-12-19T11:20:00",
+   "out_arr": "2026-12-19T13:15:00",
+   "in_dep": "2026-12-20T08:35:00",
+   "in_arr": "2026-12-20T10:30:00",
+   "flights": [
+    "FR2722",
+    "FR2723"
+   ],
+   "price_flights": 745.65,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-19T08:50:00",
+     "back_home": "2026-12-20T12:15:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-19T07:55:00",
+     "back_home": "2026-12-20T13:10:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-19T07:55:00",
+   "back_home": "2026-12-20T13:10:00",
+   "transfer": {
+    "pp": 47.14,
+    "minutes": 25,
+    "how": "Pociąg Ferrotramviaria z lotniska do Bari Centrale",
+    "target_city": "Bari"
+   },
+   "total": 882.79,
+   "nights": 1,
+   "hours_on_site": 16.7,
+   "leave_centre": "2026-12-20T06:55:00",
+   "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2026-12-19",
+   "check_out": "2026-12-20",
+   "median_flights": 665.28,
+   "median_n": 13,
+   "vs_median": 1.12,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-SNN-202612261625-202612271725",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "SNN",
+   "city": "Shannon",
+   "country": "Irlandia",
+   "out_dep": "2026-12-26T16:25:00",
+   "out_arr": "2026-12-26T18:40:00",
+   "in_dep": "2026-12-27T17:25:00",
+   "in_arr": "2026-12-27T21:30:00",
+   "flights": [
+    "FR3326",
+    "FR3327"
+   ],
+   "price_flights": 720.24,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T13:55:00",
+     "back_home": "2026-12-27T23:15:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T13:55:00",
+   "back_home": "2026-12-27T23:15:00",
+   "transfer": {
+    "pp": 60.48,
+    "minutes": 40,
+    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
+    "target_city": "Limerick"
+   },
+   "total": 883.02,
+   "nights": 1,
+   "hours_on_site": 19.7,
+   "leave_centre": "2026-12-27T15:30:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 388.84,
+   "median_n": 17,
+   "vs_median": 1.85,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -29876,6 +29805,78 @@
    ]
   },
   {
+   "id": "KRK-STN-202612241540-202612261500",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-24T15:40:00",
+   "out_arr": "2026-12-24T17:10:00",
+   "in_dep": "2026-12-26T15:00:00",
+   "in_arr": "2026-12-26T18:20:00",
+   "flights": [
+    "FR2435",
+    "FR2362"
+   ],
+   "price_flights": 580.13,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T13:10:00",
+     "back_home": "2026-12-26T20:05:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T12:15:00",
+     "back_home": "2026-12-26T21:00:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T12:15:00",
+   "back_home": "2026-12-26T21:00:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 892.91,
+   "nights": 2,
+   "hours_on_site": 42.4,
+   "leave_centre": "2026-12-26T12:55:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 1.11,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-AGP-202702192100-202702211655",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -30004,9 +30005,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
-   "median_flights": 885.96,
+   "median_flights": 894.86,
    "median_n": 2,
-   "vs_median": 0.89,
+   "vs_median": 0.88,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -30076,79 +30077,6 @@
    "median_flights": 470.68,
    "median_n": 14,
    "vs_median": 1.56,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-STN-202612261400-202612271755",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-26T14:00:00",
-   "out_arr": "2026-12-26T15:30:00",
-   "in_dep": "2026-12-27T17:55:00",
-   "in_arr": "2026-12-27T21:15:00",
-   "flights": [
-    "FR2435",
-    "FR2432"
-   ],
-   "price_flights": 581.64,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T11:30:00",
-     "back_home": "2026-12-27T23:00:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T10:35:00",
-     "back_home": "2026-12-27T23:55:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T10:35:00",
-   "back_home": "2026-12-27T23:55:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 894.42,
-   "nights": 1,
-   "hours_on_site": 23.0,
-   "leave_centre": "2026-12-27T15:50:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 1.11,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -30840,6 +30768,78 @@
    ]
   },
   {
+   "id": "KRK-MAN-202612232050-202612260815",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "MAN",
+   "city": "Manchester",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-23T20:50:00",
+   "out_arr": "2026-12-23T22:35:00",
+   "in_dep": "2026-12-26T08:15:00",
+   "in_arr": "2026-12-26T11:50:00",
+   "flights": [
+    "FR2142",
+    "FR2148"
+   ],
+   "price_flights": 779.58,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-23T18:20:00",
+     "back_home": "2026-12-26T13:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-23T17:25:00",
+     "back_home": "2026-12-26T14:30:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-23T17:25:00",
+   "back_home": "2026-12-26T14:30:00",
+   "transfer": {
+    "pp": 42.44,
+    "minutes": 20,
+    "how": "Pociąg z lotniska do Manchester Piccadilly (co ok. 10 min)",
+    "target_city": "Manchester"
+   },
+   "total": 912.02,
+   "nights": 3,
+   "hours_on_site": 55.3,
+   "leave_centre": "2026-12-26T06:40:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-23",
+   "check_out": "2026-12-26",
+   "median_flights": 686.02,
+   "median_n": 2,
+   "vs_median": 1.14,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "brak porównania"
+   ]
+  },
+  {
    "id": "KRK-AGP-202702202010-202702211655",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -30909,22 +30909,22 @@
    ]
   },
   {
-   "id": "KRK-ARN-202701090810-202701101410",
+   "id": "KRK-STN-202612261400-202612271755",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "ARN",
-   "city": "Sztokholm",
-   "country": "Szwecja",
-   "out_dep": "2027-01-09T08:10:00",
-   "out_arr": "2027-01-09T10:15:00",
-   "in_dep": "2027-01-10T14:10:00",
-   "in_arr": "2027-01-10T16:10:00",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-26T14:00:00",
+   "out_arr": "2026-12-26T15:30:00",
+   "in_dep": "2026-12-27T17:55:00",
+   "in_arr": "2026-12-27T21:15:00",
    "flights": [
-    "FR4627",
-    "FR4626"
+    "FR2435",
+    "FR2432"
    ],
-   "price_flights": 725.75,
+   "price_flights": 601.14,
    "scanned_for": 2,
    "access": [
     {
@@ -30932,44 +30932,48 @@
      "fixed": 204.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-09T05:40:00",
-     "back_home": "2027-01-10T17:55:00"
+     "leave_home": "2026-12-26T11:30:00",
+     "back_home": "2026-12-27T23:00:00"
     },
     {
      "mode": "public",
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-09T04:45:00",
-     "back_home": "2027-01-10T18:50:00"
+     "leave_home": "2026-12-26T10:35:00",
+     "back_home": "2026-12-27T23:55:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2027-01-09T04:45:00",
-   "back_home": "2027-01-10T18:50:00",
+   "leave_home": "2026-12-26T10:35:00",
+   "back_home": "2026-12-27T23:55:00",
    "transfer": {
-    "pp": 101.58,
-    "minutes": 40,
-    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
-    "target_city": "Sztokholm"
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
    },
-   "total": 917.33,
+   "total": 913.92,
    "nights": 1,
-   "hours_on_site": 24.8,
-   "leave_centre": "2027-01-10T12:15:00",
+   "hours_on_site": 23.0,
+   "leave_centre": "2026-12-27T15:50:00",
    "window": {
-    "from": "2027-01-09",
-    "to": "2027-01-10",
-    "long": false,
-    "holidays": []
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
    },
-   "check_in": "2027-01-09",
-   "check_out": "2027-01-10",
-   "median_flights": 304.8,
-   "median_n": 18,
-   "vs_median": 2.38,
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 1.15,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -31448,6 +31452,75 @@
    ]
   },
   {
+   "id": "KRK-ARN-202701090810-202701101410",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "ARN",
+   "city": "Sztokholm",
+   "country": "Szwecja",
+   "out_dep": "2027-01-09T08:10:00",
+   "out_arr": "2027-01-09T10:15:00",
+   "in_dep": "2027-01-10T14:10:00",
+   "in_arr": "2027-01-10T16:10:00",
+   "flights": [
+    "FR4627",
+    "FR4626"
+   ],
+   "price_flights": 730.2,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-09T05:40:00",
+     "back_home": "2027-01-10T17:55:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-01-09T04:45:00",
+     "back_home": "2027-01-10T18:50:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2027-01-09T04:45:00",
+   "back_home": "2027-01-10T18:50:00",
+   "transfer": {
+    "pp": 101.58,
+    "minutes": 40,
+    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
+    "target_city": "Sztokholm"
+   },
+   "total": 921.78,
+   "nights": 1,
+   "hours_on_site": 24.8,
+   "leave_centre": "2027-01-10T12:15:00",
+   "window": {
+    "from": "2027-01-09",
+    "to": "2027-01-10",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-09",
+   "check_out": "2027-01-10",
+   "median_flights": 307.02,
+   "median_n": 18,
+   "vs_median": 2.38,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-LTN-202702122130-202702140840",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -31517,79 +31590,6 @@
    ]
   },
   {
-   "id": "KTW-MLA-202612261400-202612271030",
-   "carrier": "Ryanair",
-   "origin": "KTW",
-   "origin_name": "Katowice-Pyrzowice",
-   "dest": "MLA",
-   "city": "Malta",
-   "country": "Malta",
-   "out_dep": "2026-12-26T14:00:00",
-   "out_arr": "2026-12-26T16:50:00",
-   "in_dep": "2026-12-27T10:30:00",
-   "in_arr": "2026-12-27T13:10:00",
-   "flights": [
-    "FR1251",
-    "FR1250"
-   ],
-   "price_flights": 890.43,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 83.16,
-     "per_person": 0.0,
-     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
-     "leave_home": "2026-12-26T12:05:00",
-     "back_home": "2026-12-27T14:20:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 14.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T11:25:00",
-     "back_home": "2026-12-27T15:00:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 14.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T11:25:00",
-   "back_home": "2026-12-27T15:00:00",
-   "transfer": {
-    "pp": 17.78,
-    "minutes": 25,
-    "how": "Autobus X4 / TD4 z lotniska do Valletty",
-    "target_city": "Valletta"
-   },
-   "total": 922.21,
-   "nights": 1,
-   "hours_on_site": 15.1,
-   "leave_centre": "2026-12-27T08:50:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 566.38,
-   "median_n": 37,
-   "vs_median": 1.57,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-LTN-202702132030-202702140840",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -31651,6 +31651,79 @@
    "median_flights": 518.47,
    "median_n": 26,
    "vs_median": 1.41,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-DUB-202612261015-202612271135",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "DUB",
+   "city": "Dublin",
+   "country": "Irlandia",
+   "out_dep": "2026-12-26T10:15:00",
+   "out_arr": "2026-12-26T12:20:00",
+   "in_dep": "2026-12-27T11:35:00",
+   "in_arr": "2026-12-27T15:25:00",
+   "flights": [
+    "FR2031",
+    "FR2030"
+   ],
+   "price_flights": 764.11,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T07:45:00",
+     "back_home": "2026-12-27T17:10:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T06:50:00",
+     "back_home": "2026-12-27T18:05:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T06:50:00",
+   "back_home": "2026-12-27T18:05:00",
+   "transfer": {
+    "pp": 71.16,
+    "minutes": 35,
+    "how": "Autobus Aircoach lub Airlink 747 do centrum",
+    "target_city": "Dublin"
+   },
+   "total": 925.27,
+   "nights": 1,
+   "hours_on_site": 20.3,
+   "leave_centre": "2026-12-27T09:45:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 732.03,
+   "median_n": 10,
+   "vs_median": 1.04,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -31938,79 +32011,6 @@
    ]
   },
   {
-   "id": "KRK-DUB-202612261015-202612271135",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "DUB",
-   "city": "Dublin",
-   "country": "Irlandia",
-   "out_dep": "2026-12-26T10:15:00",
-   "out_arr": "2026-12-26T12:20:00",
-   "in_dep": "2026-12-27T11:35:00",
-   "in_arr": "2026-12-27T15:25:00",
-   "flights": [
-    "FR2031",
-    "FR2030"
-   ],
-   "price_flights": 773.0,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T07:45:00",
-     "back_home": "2026-12-27T17:10:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T06:50:00",
-     "back_home": "2026-12-27T18:05:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T06:50:00",
-   "back_home": "2026-12-27T18:05:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 35,
-    "how": "Autobus Aircoach lub Airlink 747 do centrum",
-    "target_city": "Dublin"
-   },
-   "total": 934.16,
-   "nights": 1,
-   "hours_on_site": 20.3,
-   "leave_centre": "2026-12-27T09:45:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 1.06,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-CIA-202701010830-202701021710",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -32074,6 +32074,79 @@
    "median_flights": 416.23,
    "median_n": 24,
    "vs_median": 1.9,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KTW-MLA-202612261400-202612271030",
+   "carrier": "Ryanair",
+   "origin": "KTW",
+   "origin_name": "Katowice-Pyrzowice",
+   "dest": "MLA",
+   "city": "Malta",
+   "country": "Malta",
+   "out_dep": "2026-12-26T14:00:00",
+   "out_arr": "2026-12-26T16:50:00",
+   "in_dep": "2026-12-27T10:30:00",
+   "in_arr": "2026-12-27T13:10:00",
+   "flights": [
+    "FR1251",
+    "FR1250"
+   ],
+   "price_flights": 903.77,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 83.16,
+     "per_person": 0.0,
+     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
+     "leave_home": "2026-12-26T12:05:00",
+     "back_home": "2026-12-27T14:20:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 14.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T11:25:00",
+     "back_home": "2026-12-27T15:00:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 14.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T11:25:00",
+   "back_home": "2026-12-27T15:00:00",
+   "transfer": {
+    "pp": 17.78,
+    "minutes": 25,
+    "how": "Autobus X4 / TD4 z lotniska do Valletty",
+    "target_city": "Valletta"
+   },
+   "total": 935.55,
+   "nights": 1,
+   "hours_on_site": 15.1,
+   "leave_centre": "2026-12-27T08:50:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 566.38,
+   "median_n": 37,
+   "vs_median": 1.6,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -32205,81 +32278,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
-   "median_flights": 736.74,
+   "median_flights": 741.18,
    "median_n": 2,
-   "vs_median": 1.12,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "brak porównania"
-   ]
-  },
-  {
-   "id": "KRK-MAN-202612232050-202612260815",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "MAN",
-   "city": "Manchester",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-23T20:50:00",
-   "out_arr": "2026-12-23T22:35:00",
-   "in_dep": "2026-12-26T08:15:00",
-   "in_arr": "2026-12-26T11:50:00",
-   "flights": [
-    "FR2142",
-    "FR2148"
-   ],
-   "price_flights": 806.11,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T18:20:00",
-     "back_home": "2026-12-26T13:35:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T17:25:00",
-     "back_home": "2026-12-26T14:30:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T17:25:00",
-   "back_home": "2026-12-26T14:30:00",
-   "transfer": {
-    "pp": 42.44,
-    "minutes": 20,
-    "how": "Pociąg z lotniska do Manchester Piccadilly (co ok. 10 min)",
-    "target_city": "Manchester"
-   },
-   "total": 938.55,
-   "nights": 3,
-   "hours_on_site": 55.3,
-   "leave_centre": "2026-12-26T06:40:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-23",
-   "check_out": "2026-12-26",
-   "median_flights": 699.28,
-   "median_n": 2,
-   "vs_median": 1.15,
+   "vs_median": 1.11,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -33091,79 +33092,6 @@
    ]
   },
   {
-   "id": "KRK-CRL-202612261905-202612271705",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "CRL",
-   "city": "Charleroi",
-   "country": "Belgia",
-   "out_dep": "2026-12-26T19:05:00",
-   "out_arr": "2026-12-26T21:10:00",
-   "in_dep": "2026-12-27T17:05:00",
-   "in_arr": "2026-12-27T19:05:00",
-   "flights": [
-    "FR5533",
-    "FR4934"
-   ],
-   "price_flights": 730.48,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T16:35:00",
-     "back_home": "2026-12-27T20:50:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T15:40:00",
-     "back_home": "2026-12-27T21:45:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T15:40:00",
-   "back_home": "2026-12-27T21:45:00",
-   "transfer": {
-    "pp": 159.2,
-    "minutes": 60,
-    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
-    "target_city": "Bruksela"
-   },
-   "total": 979.68,
-   "nights": 1,
-   "hours_on_site": 16.1,
-   "leave_centre": "2026-12-27T14:50:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 630.81,
-   "median_n": 15,
-   "vs_median": 1.16,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-STN-202701081930-202701101755",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -33232,22 +33160,22 @@
    ]
   },
   {
-   "id": "KRK-CTA-202612261120-202612271620",
+   "id": "KRK-CRL-202612261905-202612271705",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "CTA",
-   "city": "Katania",
-   "country": "Włochy",
-   "out_dep": "2026-12-26T11:20:00",
-   "out_arr": "2026-12-26T13:50:00",
-   "in_dep": "2026-12-27T16:20:00",
-   "in_arr": "2026-12-27T18:50:00",
+   "dest": "CRL",
+   "city": "Charleroi",
+   "country": "Belgia",
+   "out_dep": "2026-12-26T19:05:00",
+   "out_arr": "2026-12-26T21:10:00",
+   "in_dep": "2026-12-27T17:05:00",
+   "in_arr": "2026-12-27T19:05:00",
    "flights": [
-    "FR2726",
-    "FR2727"
+    "FR5533",
+    "FR4934"
    ],
-   "price_flights": 858.17,
+   "price_flights": 739.37,
    "scanned_for": 2,
    "access": [
     {
@@ -33255,33 +33183,33 @@
      "fixed": 204.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T08:50:00",
-     "back_home": "2026-12-27T20:35:00"
+     "leave_home": "2026-12-26T16:35:00",
+     "back_home": "2026-12-27T20:50:00"
     },
     {
      "mode": "public",
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T07:55:00",
-     "back_home": "2026-12-27T21:30:00"
+     "leave_home": "2026-12-26T15:40:00",
+     "back_home": "2026-12-27T21:45:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T07:55:00",
-   "back_home": "2026-12-27T21:30:00",
+   "leave_home": "2026-12-26T15:40:00",
+   "back_home": "2026-12-27T21:45:00",
    "transfer": {
-    "pp": 35.58,
-    "minutes": 30,
-    "how": "Autobus Alibus z lotniska do centrum (Piazza Duomo / dworzec)",
-    "target_city": "Katania"
+    "pp": 159.2,
+    "minutes": 60,
+    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
+    "target_city": "Bruksela"
    },
-   "total": 983.75,
+   "total": 988.57,
    "nights": 1,
-   "hours_on_site": 23.8,
-   "leave_centre": "2026-12-27T14:35:00",
+   "hours_on_site": 16.1,
+   "leave_centre": "2026-12-27T14:50:00",
    "window": {
     "from": "2026-12-24",
     "to": "2026-12-27",
@@ -33294,9 +33222,9 @@
    },
    "check_in": "2026-12-26",
    "check_out": "2026-12-27",
-   "median_flights": 343.53,
-   "median_n": 33,
-   "vs_median": 2.5,
+   "median_flights": 630.81,
+   "median_n": 15,
+   "vs_median": 1.17,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -33320,7 +33248,7 @@
     "FR83",
     "FR1470"
    ],
-   "price_flights": 841.07,
+   "price_flights": 849.97,
    "scanned_for": 2,
    "access": [
     {
@@ -33351,7 +33279,7 @@
     "how": "Autobus Terravision z lotniska Ciampino do Roma Termini (tańsza opcja: autobus Cotral/Atral + pociąg ok. 3 EUR, ale dłuższa i mniej wygodna)",
     "target_city": "Rzym"
    },
-   "total": 984.43,
+   "total": 993.33,
    "nights": 3,
    "hours_on_site": 53.7,
    "leave_centre": "2027-01-03T04:25:00",
@@ -33367,7 +33295,7 @@
    "check_out": "2027-01-03",
    "median_flights": 416.23,
    "median_n": 24,
-   "vs_median": 2.02,
+   "vs_median": 2.04,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -33645,6 +33573,79 @@
    ]
   },
   {
+   "id": "KRK-CTA-202612261120-202612271620",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "CTA",
+   "city": "Katania",
+   "country": "Włochy",
+   "out_dep": "2026-12-26T11:20:00",
+   "out_arr": "2026-12-26T13:50:00",
+   "in_dep": "2026-12-27T16:20:00",
+   "in_arr": "2026-12-27T18:50:00",
+   "flights": [
+    "FR2726",
+    "FR2727"
+   ],
+   "price_flights": 871.5,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T08:50:00",
+     "back_home": "2026-12-27T20:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T07:55:00",
+     "back_home": "2026-12-27T21:30:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T07:55:00",
+   "back_home": "2026-12-27T21:30:00",
+   "transfer": {
+    "pp": 35.58,
+    "minutes": 30,
+    "how": "Autobus Alibus z lotniska do centrum (Piazza Duomo / dworzec)",
+    "target_city": "Katania"
+   },
+   "total": 997.08,
+   "nights": 1,
+   "hours_on_site": 23.8,
+   "leave_centre": "2026-12-27T14:35:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 343.53,
+   "median_n": 33,
+   "vs_median": 2.54,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-PFO-202701021735-202701030615",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -33909,9 +33910,9 @@
    },
    "check_in": "2026-12-19",
    "check_out": "2026-12-20",
-   "median_flights": 304.8,
+   "median_flights": 307.02,
    "median_n": 18,
-   "vs_median": 2.66,
+   "vs_median": 2.64,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -34779,71 +34780,66 @@
    ]
   },
   {
-   "id": "KRK-BCN-202612192050-202612200625",
+   "id": "KRK-MAD-202612240710-202612271700",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "BCN",
-   "city": "Barcelona",
+   "dest": "MAD",
+   "city": "Madryt",
    "country": "Hiszpania",
-   "out_dep": "2026-12-19T20:50:00",
-   "out_arr": "2026-12-19T23:40:00",
-   "in_dep": "2026-12-20T06:25:00",
-   "in_arr": "2026-12-20T09:20:00",
+   "out_dep": "2026-12-24T07:10:00",
+   "out_arr": "2026-12-24T10:45:00",
+   "in_dep": "2026-12-27T17:00:00",
+   "in_arr": "2026-12-27T20:25:00",
    "flights": [
-    "FR3036",
-    "FR3035"
+    "FR5515",
+    "FR5356"
    ],
-   "price_flights": 880.4,
+   "price_flights": 860.51,
    "scanned_for": 2,
    "access": [
     {
      "mode": "car",
-     "fixed": 174.59,
+     "fixed": 264.59,
      "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2026-12-19T18:20:00",
-     "back_home": "2026-12-20T11:05:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-19T17:25:00",
-     "back_home": "2026-12-20T12:00:00"
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T04:40:00",
+     "back_home": "2026-12-27T22:10:00"
     }
    ],
    "access_mode": "car",
-   "access_cost": 87.3,
-   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-   "leave_home": "2026-12-19T18:20:00",
-   "back_home": "2026-12-20T11:05:00",
+   "access_cost": 132.3,
+   "access_detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+   "leave_home": "2026-12-24T04:40:00",
+   "back_home": "2026-12-27T22:10:00",
    "transfer": {
-    "pp": 68.92,
+    "pp": 44.46,
     "minutes": 35,
-    "how": "Aerobús A1 (T1) lub A2 (T2) do Plaça Catalunya",
-    "target_city": "Barcelona"
+    "how": "Metro linii 8 z lotniska do Nuevos Ministerios, potem przesiadka",
+    "target_city": "Madryt"
    },
-   "total": 1036.62,
-   "nights": 1,
-   "hours_on_site": 3.9,
-   "leave_centre": "2026-12-20T04:35:00",
+   "total": 1037.27,
+   "nights": 3,
+   "hours_on_site": 75.3,
+   "leave_centre": "2026-12-27T15:10:00",
    "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-20",
-    "long": false,
-    "holidays": []
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
    },
-   "check_in": "2026-12-19",
-   "check_out": "2026-12-20",
-   "median_flights": 470.68,
-   "median_n": 14,
-   "vs_median": 1.87,
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-27",
+   "median_flights": 907.07,
+   "median_n": 11,
+   "vs_median": 0.95,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -35318,9 +35314,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 1.65,
+   "vs_median": 1.55,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -35389,9 +35385,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 1.65,
+   "vs_median": 1.55,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -35611,70 +35607,6 @@
    ]
   },
   {
-   "id": "KRK-MAD-202612240710-202612271700",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "MAD",
-   "city": "Madryt",
-   "country": "Hiszpania",
-   "out_dep": "2026-12-24T07:10:00",
-   "out_arr": "2026-12-24T10:45:00",
-   "in_dep": "2026-12-27T17:00:00",
-   "in_arr": "2026-12-27T20:25:00",
-   "flights": [
-    "FR5515",
-    "FR5356"
-   ],
-   "price_flights": 891.63,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 264.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T04:40:00",
-     "back_home": "2026-12-27T22:10:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 132.3,
-   "access_detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-   "leave_home": "2026-12-24T04:40:00",
-   "back_home": "2026-12-27T22:10:00",
-   "transfer": {
-    "pp": 44.46,
-    "minutes": 35,
-    "how": "Metro linii 8 z lotniska do Nuevos Ministerios, potem przesiadka",
-    "target_city": "Madryt"
-   },
-   "total": 1068.39,
-   "nights": 3,
-   "hours_on_site": 75.3,
-   "leave_centre": "2026-12-27T15:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-27",
-   "median_flights": 907.07,
-   "median_n": 11,
-   "vs_median": 0.98,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-STN-202612311945-202701021755",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -35878,6 +35810,75 @@
    "median_flights": 524.12,
    "median_n": 43,
    "vs_median": 1.61,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-BCN-202612192050-202612200625",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "BCN",
+   "city": "Barcelona",
+   "country": "Hiszpania",
+   "out_dep": "2026-12-19T20:50:00",
+   "out_arr": "2026-12-19T23:40:00",
+   "in_dep": "2026-12-20T06:25:00",
+   "in_arr": "2026-12-20T09:20:00",
+   "flights": [
+    "FR3036",
+    "FR3035"
+   ],
+   "price_flights": 929.32,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 174.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+     "leave_home": "2026-12-19T18:20:00",
+     "back_home": "2026-12-20T11:05:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-19T17:25:00",
+     "back_home": "2026-12-20T12:00:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 87.3,
+   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+   "leave_home": "2026-12-19T18:20:00",
+   "back_home": "2026-12-20T11:05:00",
+   "transfer": {
+    "pp": 68.92,
+    "minutes": 35,
+    "how": "Aerobús A1 (T1) lub A2 (T2) do Plaça Catalunya",
+    "target_city": "Barcelona"
+   },
+   "total": 1085.54,
+   "nights": 1,
+   "hours_on_site": 3.9,
+   "leave_centre": "2026-12-20T04:35:00",
+   "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2026-12-19",
+   "check_out": "2026-12-20",
+   "median_flights": 470.68,
+   "median_n": 14,
+   "vs_median": 1.97,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -36090,78 +36091,6 @@
    ]
   },
   {
-   "id": "KRK-FAO-202612231955-202612261450",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "FAO",
-   "city": "Faro",
-   "country": "Portugalia",
-   "out_dep": "2026-12-23T19:55:00",
-   "out_arr": "2026-12-23T23:00:00",
-   "in_dep": "2026-12-26T14:50:00",
-   "in_arr": "2026-12-26T19:40:00",
-   "flights": [
-    "FR2839",
-    "FR2838"
-   ],
-   "price_flights": 987.77,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 264.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T17:25:00",
-     "back_home": "2026-12-26T21:25:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T16:30:00",
-     "back_home": "2026-12-26T22:20:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T16:30:00",
-   "back_home": "2026-12-26T22:20:00",
-   "transfer": {
-    "pp": 20.02,
-    "minutes": 20,
-    "how": "Autobus miejski nr 16 z lotniska do centrum Faro",
-    "target_city": "Faro"
-   },
-   "total": 1097.79,
-   "nights": 3,
-   "hours_on_site": 61.4,
-   "leave_centre": "2026-12-26T13:15:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-23",
-   "check_out": "2026-12-26",
-   "median_flights": 885.96,
-   "median_n": 2,
-   "vs_median": 1.11,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "brak porównania"
-   ]
-  },
-  {
    "id": "KRK-BOH-202701021020-202701031315",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -36225,79 +36154,6 @@
    "median_flights": 625.2,
    "median_n": 6,
    "vs_median": 1.53,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-BCN-202612262050-202612271755",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "BCN",
-   "city": "Barcelona",
-   "country": "Hiszpania",
-   "out_dep": "2026-12-26T20:50:00",
-   "out_arr": "2026-12-26T23:40:00",
-   "in_dep": "2026-12-27T17:55:00",
-   "in_arr": "2026-12-27T20:50:00",
-   "flights": [
-    "FR3036",
-    "FR3049"
-   ],
-   "price_flights": 942.65,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T18:20:00",
-     "back_home": "2026-12-27T22:35:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T17:25:00",
-     "back_home": "2026-12-27T23:30:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T17:25:00",
-   "back_home": "2026-12-27T23:30:00",
-   "transfer": {
-    "pp": 68.92,
-    "minutes": 35,
-    "how": "Aerobús A1 (T1) lub A2 (T2) do Plaça Catalunya",
-    "target_city": "Barcelona"
-   },
-   "total": 1101.57,
-   "nights": 1,
-   "hours_on_site": 15.3,
-   "leave_centre": "2026-12-27T16:05:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 470.68,
-   "median_n": 14,
-   "vs_median": 2.0,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -36377,22 +36233,22 @@
    ]
   },
   {
-   "id": "KRK-CIA-202612311935-202701021710",
+   "id": "KRK-EMA-202612240745-202612260715",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "CIA",
-   "city": "Rzym",
-   "country": "Włochy",
-   "out_dep": "2026-12-31T19:35:00",
-   "out_arr": "2026-12-31T21:35:00",
-   "in_dep": "2027-01-02T17:10:00",
-   "in_arr": "2027-01-02T19:10:00",
+   "dest": "EMA",
+   "city": "East Midlands",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-24T07:45:00",
+   "out_arr": "2026-12-24T09:25:00",
+   "in_dep": "2026-12-26T07:15:00",
+   "in_arr": "2026-12-26T10:45:00",
    "flights": [
-    "FR83",
-    "FR82"
+    "FR1725",
+    "FR1724"
    ],
-   "price_flights": 969.33,
+   "price_flights": 934.5,
    "scanned_for": 2,
    "access": [
     {
@@ -36400,50 +36256,116 @@
      "fixed": 234.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-31T17:05:00",
-     "back_home": "2027-01-02T20:55:00"
+     "leave_home": "2026-12-24T05:15:00",
+     "back_home": "2026-12-26T12:30:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 117.3,
+   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+   "leave_home": "2026-12-24T05:15:00",
+   "back_home": "2026-12-26T12:30:00",
+   "transfer": {
+    "pp": 56.22,
+    "minutes": 40,
+    "how": "Autobus Skylink Nottingham z lotniska do centrum",
+    "target_city": "Nottingham"
+   },
+   "total": 1108.02,
+   "nights": 2,
+   "hours_on_site": 42.7,
+   "leave_centre": "2026-12-26T05:20:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 344.8,
+   "median_n": 22,
+   "vs_median": 2.71,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-FAO-202612231955-202612261450",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "FAO",
+   "city": "Faro",
+   "country": "Portugalia",
+   "out_dep": "2026-12-23T19:55:00",
+   "out_arr": "2026-12-23T23:00:00",
+   "in_dep": "2026-12-26T14:50:00",
+   "in_arr": "2026-12-26T19:40:00",
+   "flights": [
+    "FR2839",
+    "FR2838"
+   ],
+   "price_flights": 1005.56,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 264.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
+     "leave_home": "2026-12-23T17:25:00",
+     "back_home": "2026-12-26T21:25:00"
     },
     {
      "mode": "public",
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-31T16:10:00",
-     "back_home": "2027-01-02T21:50:00"
+     "leave_home": "2026-12-23T16:30:00",
+     "back_home": "2026-12-26T22:20:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-31T16:10:00",
-   "back_home": "2027-01-02T21:50:00",
+   "leave_home": "2026-12-23T16:30:00",
+   "back_home": "2026-12-26T22:20:00",
    "transfer": {
-    "pp": 53.36,
-    "minutes": 40,
-    "how": "Autobus Terravision z lotniska Ciampino do Roma Termini (tańsza opcja: autobus Cotral/Atral + pociąg ok. 3 EUR, ale dłuższa i mniej wygodna)",
-    "target_city": "Rzym"
+    "pp": 20.02,
+    "minutes": 20,
+    "how": "Autobus miejski nr 16 z lotniska do centrum Faro",
+    "target_city": "Faro"
    },
-   "total": 1112.69,
-   "nights": 2,
-   "hours_on_site": 40.5,
-   "leave_centre": "2027-01-02T15:15:00",
+   "total": 1115.58,
+   "nights": 3,
+   "hours_on_site": 61.4,
+   "leave_centre": "2026-12-26T13:15:00",
    "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-03",
+    "from": "2026-12-24",
+    "to": "2026-12-27",
     "long": true,
     "holidays": [
-     "Nowy Rok"
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
     ]
    },
-   "check_in": "2026-12-31",
-   "check_out": "2027-01-02",
-   "median_flights": 416.23,
-   "median_n": 24,
-   "vs_median": 2.33,
+   "check_in": "2026-12-23",
+   "check_out": "2026-12-26",
+   "median_flights": 894.86,
+   "median_n": 2,
+   "vs_median": 1.12,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "zwykła cena"
+    "brak porównania"
    ]
   },
   {
@@ -36518,22 +36440,22 @@
    ]
   },
   {
-   "id": "KRK-EMA-202612240745-202612260715",
+   "id": "KRK-CIA-202612311935-202701021710",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "EMA",
-   "city": "East Midlands",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-24T07:45:00",
-   "out_arr": "2026-12-24T09:25:00",
-   "in_dep": "2026-12-26T07:15:00",
-   "in_arr": "2026-12-26T10:45:00",
+   "dest": "CIA",
+   "city": "Rzym",
+   "country": "Włochy",
+   "out_dep": "2026-12-31T19:35:00",
+   "out_arr": "2026-12-31T21:35:00",
+   "in_dep": "2027-01-02T17:10:00",
+   "in_arr": "2027-01-02T19:10:00",
    "flights": [
-    "FR1725",
-    "FR1724"
+    "FR83",
+    "FR82"
    ],
-   "price_flights": 945.11,
+   "price_flights": 978.23,
    "scanned_for": 2,
    "access": [
     {
@@ -36541,40 +36463,46 @@
      "fixed": 234.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T05:15:00",
-     "back_home": "2026-12-26T12:30:00"
+     "leave_home": "2026-12-31T17:05:00",
+     "back_home": "2027-01-02T20:55:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-31T16:10:00",
+     "back_home": "2027-01-02T21:50:00"
     }
    ],
-   "access_mode": "car",
-   "access_cost": 117.3,
-   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-   "leave_home": "2026-12-24T05:15:00",
-   "back_home": "2026-12-26T12:30:00",
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-31T16:10:00",
+   "back_home": "2027-01-02T21:50:00",
    "transfer": {
-    "pp": 56.22,
+    "pp": 53.36,
     "minutes": 40,
-    "how": "Autobus Skylink Nottingham z lotniska do centrum",
-    "target_city": "Nottingham"
+    "how": "Autobus Terravision z lotniska Ciampino do Roma Termini (tańsza opcja: autobus Cotral/Atral + pociąg ok. 3 EUR, ale dłuższa i mniej wygodna)",
+    "target_city": "Rzym"
    },
-   "total": 1118.63,
+   "total": 1121.59,
    "nights": 2,
-   "hours_on_site": 42.7,
-   "leave_centre": "2026-12-26T05:20:00",
+   "hours_on_site": 40.5,
+   "leave_centre": "2027-01-02T15:15:00",
    "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
+    "from": "2027-01-01",
+    "to": "2027-01-03",
     "long": true,
     "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
+     "Nowy Rok"
     ]
    },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 344.8,
-   "median_n": 22,
-   "vs_median": 2.74,
+   "check_in": "2026-12-31",
+   "check_out": "2027-01-02",
+   "median_flights": 416.23,
+   "median_n": 24,
+   "vs_median": 2.35,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -36716,6 +36644,79 @@
    "median_flights": 518.47,
    "median_n": 26,
    "vs_median": 1.79,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-BCN-202612262050-202612271755",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "BCN",
+   "city": "Barcelona",
+   "country": "Hiszpania",
+   "out_dep": "2026-12-26T20:50:00",
+   "out_arr": "2026-12-26T23:40:00",
+   "in_dep": "2026-12-27T17:55:00",
+   "in_arr": "2026-12-27T20:50:00",
+   "flights": [
+    "FR3036",
+    "FR3049"
+   ],
+   "price_flights": 973.78,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T18:20:00",
+     "back_home": "2026-12-27T22:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T17:25:00",
+     "back_home": "2026-12-27T23:30:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T17:25:00",
+   "back_home": "2026-12-27T23:30:00",
+   "transfer": {
+    "pp": 68.92,
+    "minutes": 35,
+    "how": "Aerobús A1 (T1) lub A2 (T2) do Plaça Catalunya",
+    "target_city": "Barcelona"
+   },
+   "total": 1132.7,
+   "nights": 1,
+   "hours_on_site": 15.3,
+   "leave_centre": "2026-12-27T16:05:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 470.68,
+   "median_n": 14,
+   "vs_median": 2.07,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -37398,9 +37399,9 @@
    },
    "check_in": "2027-01-02",
    "check_out": "2027-01-03",
-   "median_flights": 555.77,
+   "median_flights": 591.79,
    "median_n": 9,
-   "vs_median": 1.86,
+   "vs_median": 1.74,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -38079,9 +38080,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
-   "median_flights": 1499.26,
+   "median_flights": 1508.15,
    "median_n": 2,
-   "vs_median": 0.76,
+   "vs_median": 0.75,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -38437,71 +38438,6 @@
    ]
   },
   {
-   "id": "KRK-EIN-202612261425-202612271930",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "EIN",
-   "city": "Eindhoven",
-   "country": "Holandia",
-   "out_dep": "2026-12-26T14:25:00",
-   "out_arr": "2026-12-26T16:25:00",
-   "in_dep": "2026-12-27T19:30:00",
-   "in_arr": "2026-12-27T21:20:00",
-   "flights": [
-    "FR42",
-    "FR5891"
-   ],
-   "price_flights": 929.77,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T11:55:00",
-     "back_home": "2026-12-27T23:05:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T11:55:00",
-   "back_home": "2026-12-27T23:05:00",
-   "transfer": {
-    "pp": 273.94,
-    "minutes": 115,
-    "how": "Autobus 400 z lotniska do Eindhoven Centraal + pociąg NS do Amsterdam Centraal (razem)",
-    "target_city": "Amsterdam"
-   },
-   "total": 1306.01,
-   "nights": 1,
-   "hours_on_site": 21.5,
-   "leave_centre": "2026-12-27T16:20:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 752.16,
-   "median_n": 7,
-   "vs_median": 1.24,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-STN-202702191930-202702210810",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -38633,6 +38569,71 @@
    "median_flights": 591.53,
    "median_n": 18,
    "vs_median": 2.01,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-EIN-202612261425-202612271930",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "EIN",
+   "city": "Eindhoven",
+   "country": "Holandia",
+   "out_dep": "2026-12-26T14:25:00",
+   "out_arr": "2026-12-26T16:25:00",
+   "in_dep": "2026-12-27T19:30:00",
+   "in_arr": "2026-12-27T21:20:00",
+   "flights": [
+    "FR42",
+    "FR5891"
+   ],
+   "price_flights": 943.11,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T11:55:00",
+     "back_home": "2026-12-27T23:05:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T11:55:00",
+   "back_home": "2026-12-27T23:05:00",
+   "transfer": {
+    "pp": 273.94,
+    "minutes": 115,
+    "how": "Autobus 400 z lotniska do Eindhoven Centraal + pociąg NS do Amsterdam Centraal (razem)",
+    "target_city": "Amsterdam"
+   },
+   "total": 1319.35,
+   "nights": 1,
+   "hours_on_site": 21.5,
+   "leave_centre": "2026-12-27T16:20:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 1.25,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -39001,7 +39002,7 @@
     "FR6216",
     "FR6217"
    ],
-   "price_flights": 1109.27,
+   "price_flights": 1113.72,
    "scanned_for": 2,
    "access": [
     {
@@ -39032,7 +39033,7 @@
     "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
     "target_city": "Oslo"
    },
-   "total": 1399.93,
+   "total": 1404.38,
    "nights": 1,
    "hours_on_site": 19.9,
    "leave_centre": "2027-01-10T11:45:00",
@@ -39046,7 +39047,7 @@
    "check_out": "2027-01-10",
    "median_flights": 339.02,
    "median_n": 15,
-   "vs_median": 3.27,
+   "vs_median": 3.29,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -39252,147 +39253,6 @@
    ]
   },
   {
-   "id": "KRK-DUB-202612191805-202612200915",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "DUB",
-   "city": "Dublin",
-   "country": "Irlandia",
-   "out_dep": "2026-12-19T18:05:00",
-   "out_arr": "2026-12-19T20:10:00",
-   "in_dep": "2026-12-20T09:15:00",
-   "in_arr": "2026-12-20T13:05:00",
-   "flights": [
-    "FR2024",
-    "FR2023"
-   ],
-   "price_flights": 1316.19,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 174.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2026-12-19T15:35:00",
-     "back_home": "2026-12-20T14:50:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-19T14:40:00",
-     "back_home": "2026-12-20T15:45:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 87.3,
-   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-   "leave_home": "2026-12-19T15:35:00",
-   "back_home": "2026-12-20T14:50:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 35,
-    "how": "Autobus Aircoach lub Airlink 747 do centrum",
-    "target_city": "Dublin"
-   },
-   "total": 1474.65,
-   "nights": 1,
-   "hours_on_site": 10.2,
-   "leave_centre": "2026-12-20T07:25:00",
-   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-20",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2026-12-19",
-   "check_out": "2026-12-20",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 1.8,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-MLA-202612241125-202612261035",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "MLA",
-   "city": "Malta",
-   "country": "Malta",
-   "out_dep": "2026-12-24T11:25:00",
-   "out_arr": "2026-12-24T14:05:00",
-   "in_dep": "2026-12-26T10:35:00",
-   "in_arr": "2026-12-26T13:10:00",
-   "flights": [
-    "FR7115",
-    "FR7142"
-   ],
-   "price_flights": 1374.0,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T08:55:00",
-     "back_home": "2026-12-26T14:55:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-24T08:00:00",
-     "back_home": "2026-12-26T15:50:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-24T08:00:00",
-   "back_home": "2026-12-26T15:50:00",
-   "transfer": {
-    "pp": 17.78,
-    "minutes": 25,
-    "how": "Autobus X4 / TD4 z lotniska do Valletty",
-    "target_city": "Valletta"
-   },
-   "total": 1481.78,
-   "nights": 2,
-   "hours_on_site": 41.9,
-   "leave_centre": "2026-12-26T08:55:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "median_flights": 566.38,
-   "median_n": 37,
-   "vs_median": 2.43,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-AGP-202612241005-202612261600",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -39526,6 +39386,75 @@
    "not_pearl_because": [
     "za drogo",
     "brak porównania"
+   ]
+  },
+  {
+   "id": "KRK-DUB-202612191805-202612200915",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "DUB",
+   "city": "Dublin",
+   "country": "Irlandia",
+   "out_dep": "2026-12-19T18:05:00",
+   "out_arr": "2026-12-19T20:10:00",
+   "in_dep": "2026-12-20T09:15:00",
+   "in_arr": "2026-12-20T13:05:00",
+   "flights": [
+    "FR2024",
+    "FR2023"
+   ],
+   "price_flights": 1356.22,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 174.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+     "leave_home": "2026-12-19T15:35:00",
+     "back_home": "2026-12-20T14:50:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-19T14:40:00",
+     "back_home": "2026-12-20T15:45:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 87.3,
+   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+   "leave_home": "2026-12-19T15:35:00",
+   "back_home": "2026-12-20T14:50:00",
+   "transfer": {
+    "pp": 71.16,
+    "minutes": 35,
+    "how": "Autobus Aircoach lub Airlink 747 do centrum",
+    "target_city": "Dublin"
+   },
+   "total": 1514.68,
+   "nights": 1,
+   "hours_on_site": 10.2,
+   "leave_centre": "2026-12-20T07:25:00",
+   "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2026-12-19",
+   "check_out": "2026-12-20",
+   "median_flights": 732.03,
+   "median_n": 10,
+   "vs_median": 1.85,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
    ]
   },
   {
@@ -39673,6 +39602,78 @@
    ]
   },
   {
+   "id": "KRK-MLA-202612241125-202612261035",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "MLA",
+   "city": "Malta",
+   "country": "Malta",
+   "out_dep": "2026-12-24T11:25:00",
+   "out_arr": "2026-12-24T14:05:00",
+   "in_dep": "2026-12-26T10:35:00",
+   "in_arr": "2026-12-26T13:10:00",
+   "flights": [
+    "FR7115",
+    "FR7142"
+   ],
+   "price_flights": 1418.47,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T08:55:00",
+     "back_home": "2026-12-26T14:55:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-24T08:00:00",
+     "back_home": "2026-12-26T15:50:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-24T08:00:00",
+   "back_home": "2026-12-26T15:50:00",
+   "transfer": {
+    "pp": 17.78,
+    "minutes": 25,
+    "how": "Autobus X4 / TD4 z lotniska do Valletty",
+    "target_city": "Valletta"
+   },
+   "total": 1526.25,
+   "nights": 2,
+   "hours_on_site": 41.9,
+   "leave_centre": "2026-12-26T08:55:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "median_flights": 566.38,
+   "median_n": 37,
+   "vs_median": 2.5,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-FMM-202612191510-202612200910",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -39734,6 +39735,79 @@
    "median_flights": 337.88,
    "median_n": 13,
    "vs_median": 4.13,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-MAD-202612261845-202612271700",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "MAD",
+   "city": "Madryt",
+   "country": "Hiszpania",
+   "out_dep": "2026-12-26T18:45:00",
+   "out_arr": "2026-12-26T22:20:00",
+   "in_dep": "2026-12-27T17:00:00",
+   "in_arr": "2026-12-27T20:25:00",
+   "flights": [
+    "FR5357",
+    "FR5356"
+   ],
+   "price_flights": 1412.45,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T16:15:00",
+     "back_home": "2026-12-27T22:10:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T15:20:00",
+     "back_home": "2026-12-27T23:05:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T15:20:00",
+   "back_home": "2026-12-27T23:05:00",
+   "transfer": {
+    "pp": 44.46,
+    "minutes": 35,
+    "how": "Metro linii 8 z lotniska do Nuevos Ministerios, potem przesiadka",
+    "target_city": "Madryt"
+   },
+   "total": 1546.91,
+   "nights": 1,
+   "hours_on_site": 15.8,
+   "leave_centre": "2026-12-27T15:10:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 907.07,
+   "median_n": 11,
+   "vs_median": 1.56,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -39810,79 +39884,6 @@
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-MAD-202612261845-202612271700",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "MAD",
-   "city": "Madryt",
-   "country": "Hiszpania",
-   "out_dep": "2026-12-26T18:45:00",
-   "out_arr": "2026-12-26T22:20:00",
-   "in_dep": "2026-12-27T17:00:00",
-   "in_arr": "2026-12-27T20:25:00",
-   "flights": [
-    "FR5357",
-    "FR5356"
-   ],
-   "price_flights": 1443.57,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T16:15:00",
-     "back_home": "2026-12-27T22:10:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T15:20:00",
-     "back_home": "2026-12-27T23:05:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T15:20:00",
-   "back_home": "2026-12-27T23:05:00",
-   "transfer": {
-    "pp": 44.46,
-    "minutes": 35,
-    "how": "Metro linii 8 z lotniska do Nuevos Ministerios, potem przesiadka",
-    "target_city": "Madryt"
-   },
-   "total": 1578.03,
-   "nights": 1,
-   "hours_on_site": 15.8,
-   "leave_centre": "2026-12-27T15:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 907.07,
-   "median_n": 11,
-   "vs_median": 1.59,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -40083,75 +40084,6 @@
    ]
   },
   {
-   "id": "KRK-CRL-202612191255-202612201705",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "CRL",
-   "city": "Charleroi",
-   "country": "Belgia",
-   "out_dep": "2026-12-19T12:55:00",
-   "out_arr": "2026-12-19T15:00:00",
-   "in_dep": "2026-12-20T17:05:00",
-   "in_arr": "2026-12-20T19:05:00",
-   "flights": [
-    "FR4935",
-    "FR4934"
-   ],
-   "price_flights": 1437.76,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-19T10:25:00",
-     "back_home": "2026-12-20T20:50:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-19T09:30:00",
-     "back_home": "2026-12-20T21:45:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-19T09:30:00",
-   "back_home": "2026-12-20T21:45:00",
-   "transfer": {
-    "pp": 159.2,
-    "minutes": 60,
-    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
-    "target_city": "Bruksela"
-   },
-   "total": 1686.96,
-   "nights": 1,
-   "hours_on_site": 22.4,
-   "leave_centre": "2026-12-20T14:50:00",
-   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-20",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2026-12-19",
-   "check_out": "2026-12-20",
-   "median_flights": 630.81,
-   "median_n": 15,
-   "vs_median": 2.28,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-BRS-202612260545-202612270900",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -40209,6 +40141,75 @@
    "median_flights": 609.53,
    "median_n": 13,
    "vs_median": 2.44,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-CRL-202612191905-202612201705",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "CRL",
+   "city": "Charleroi",
+   "country": "Belgia",
+   "out_dep": "2026-12-19T19:05:00",
+   "out_arr": "2026-12-19T21:10:00",
+   "in_dep": "2026-12-20T17:05:00",
+   "in_arr": "2026-12-20T19:05:00",
+   "flights": [
+    "FR5533",
+    "FR4934"
+   ],
+   "price_flights": 1456.7,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-19T16:35:00",
+     "back_home": "2026-12-20T20:50:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-19T15:40:00",
+     "back_home": "2026-12-20T21:45:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-19T15:40:00",
+   "back_home": "2026-12-20T21:45:00",
+   "transfer": {
+    "pp": 159.2,
+    "minutes": 60,
+    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
+    "target_city": "Bruksela"
+   },
+   "total": 1705.9,
+   "nights": 1,
+   "hours_on_site": 16.1,
+   "leave_centre": "2026-12-20T14:50:00",
+   "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2026-12-19",
+   "check_out": "2026-12-20",
+   "median_flights": 630.81,
+   "median_n": 15,
+   "vs_median": 2.31,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -40557,7 +40558,7 @@
     "FR2777",
     "FR2778"
    ],
-   "price_flights": 1860.2,
+   "price_flights": 1877.98,
    "scanned_for": 2,
    "access": [
     {
@@ -40580,7 +40581,7 @@
     "how": "Autobus X1 z lotniska do centrum",
     "target_city": "Saloniki"
    },
-   "total": 2010.28,
+   "total": 2028.06,
    "nights": 4,
    "hours_on_site": 86.3,
    "leave_centre": "2026-12-27T13:45:00",
@@ -40596,9 +40597,9 @@
    },
    "check_in": "2026-12-23",
    "check_out": "2026-12-27",
-   "median_flights": 1499.26,
+   "median_flights": 1508.15,
    "median_n": 2,
-   "vs_median": 1.24,
+   "vs_median": 1.25,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
