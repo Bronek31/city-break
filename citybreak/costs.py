@@ -111,16 +111,15 @@ def _train(tc: dict, rail, latest_arr: datetime, ready: datetime) -> list[Access
     ret = min(back, key=lambda j: (j[-1][1], len(j)))      # home as early as possible
 
     def fare(j, main):
-        # main line ticket by carrier; with a change point (KRK) plus the airport line ticket
-        return tc["fares"].get(main[2], tc["fares"]["default"]) + (tc["fare_airport_leg"] if tc.get("via") else 0)
+        # main line ticket by carrier; with a change (KRK) plus the airport line ticket
+        return tc["fares"].get(main[2], tc["fares"]["default"]) + (tc.get("fare_airport_leg", 0) if len(j) > 1 else 0)
     pp = round(fare(go, go[0]) + fare(ret, ret[-1]), 2)
 
-    def desc(j):
-        main = j[0] if j is go else j[-1]
-        return f"{j[0][0]:%H:%M} ({AGENCY.get(main[2], main[2])})"
-    change = f", przesiadka {tc['via']}" if tc.get("via") else ""
+    def desc(j, main):
+        change = f", przesiadka {tc['via']}" if len(j) > 1 else ""
+        return f"{j[0][0]:%H:%M} ({AGENCY.get(main[2], main[2])}{change})"
     return [Access("train", pp, 0.0, pp, go[0][0] - walk, ret[-1][1] + walk,
-                   f"pociąg {desc(go)} z Katowic, powrót {desc(ret)} z lotniska{change}; ceny biletów orientacyjne")]
+                   f"pociąg {desc(go, go[0])} z Katowic, powrót {desc(ret, ret[-1])} z lotniska; ceny biletów orientacyjne")]
 
 
 def _in_service(dt: datetime, first: time, last: time) -> bool:

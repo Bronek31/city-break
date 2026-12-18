@@ -107,6 +107,7 @@ def to_fare(x: dict, ref: dict, adults: int, max_stops: int = 0, max_travel_min:
         price_out=half, price_in=half,
         flights=(f"{x['airline']}{num}", ""),  # the cache has no return flight number
         stops=stops,
+        source="cache",
     )
 
 
@@ -150,7 +151,7 @@ def fares(origins, windows, cfg, s: requests.Session, errors: list[str]) -> tupl
                     errors.append(f"Aviasales {origin}-{dest} {m}: {e}")
         seen = set()
         for x in rows:
-            k = (x.get("airline"), x.get("flight_number"), x.get("departure_at"), x.get("return_at"))
+            k = (x.get("airline"), x.get("flight_number"), x.get("destination"), x.get("departure_at"), x.get("return_at"))
             if k in seen:
                 continue
             seen.add(k)

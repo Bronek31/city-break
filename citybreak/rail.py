@@ -13,6 +13,7 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+import holidays
 import requests
 
 URL = "https://mkuran.pl/gtfs/polish_trains.zip"
@@ -37,6 +38,7 @@ def _secs(hms: str) -> int:
 
 
 class Rail:
+    SPECIAL = set()  # extra reduced-timetable days could go here (e.g. 24.12 is already a holiday in PL)
     def __init__(self, zip_path: Path, stations: set[str]):
         z = zipfile.ZipFile(zip_path)
         rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
@@ -47,6 +49,7 @@ class Rail:
         for c in rd("calendar_dates.txt"):
             if c["exception_type"] == "1":
                 self.days[c["service_id"]].add(datetime.strptime(c["date"], "%Y%m%d").date())
+        self.stations = set(name.values())
         feed = next(rd("feed_info.txt"))
         self.end = datetime.strptime(feed["feed_end_date"], "%Y%m%d").date()
         stops: dict[str, list] = defaultdict(list)
@@ -59,10 +62,18 @@ class Rail:
                       for t, v in stops.items() if t in trips and len(v) > 1]
 
     def _feed_day(self, day: date) -> date:
-        """`day` itself while the feed covers it, else the same weekday in the feed's last week."""
+        """`day` itself while the feed covers it, else the same weekday from the feed's last weeks
+        that is not a public holiday (a holiday beyond the feed takes a Sunday timetable)."""
         if day <= self.end:
             return day
-        return self.end - timedelta(days=(self.end.weekday() - day.weekday()) % 7)
+        pl = holidays.PL(years=range(day.year - 1, day.year + 1))
+        weekday = 6 if day in pl else day.weekday()
+        d = self.end - timedelta(days=(self.end.weekday() - weekday) % 7)
+        for _ in range(4):
+            if d not in pl and d not in self.SPECIAL:
+                return d
+            d -= timedelta(days=7)
+        return d
 
     def legs(self, a: str, b: str, day: date) -> list[Leg]:
         """Direct trains from station a to station b whose service runs on `day` (by service date)."""

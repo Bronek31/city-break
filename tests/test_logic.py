@@ -198,7 +198,7 @@ def test_live_check_matches_exact_outbound_and_return(monkeypatch):
 def test_notification_texts():
     from citybreak.notify import messages
     t = {"id": "KRK-BGY-1", "city": "Bergamo", "out_dep": "2027-02-12T22:05:00", "in_dep": "2027-02-14T10:30:00",
-         "total": 272.0, "vs_median": 0.59, "pearl": True}
+         "total": 272.0, "vs_median": 0.59, "median_n": 6, "pearl": True}
     m = messages({"trips": [t], "new_pearls": ["KRK-BGY-1"], "scanned_for": 2})
     assert m == [{"title": "Perełka: Bergamo", "body": "12.02–14.02, 544 zł za 2 osoby od drzwi do drzwi, 41% taniej niż zwykle",
                   "url": "https://bronek31.github.io/city-break/#t=KRK-BGY-1", "tag": "KRK-BGY-1"}]
@@ -264,3 +264,28 @@ def test_train_to_krakow_airport_from_timetable():
     assert tr.leave_home == datetime(2027, 1, 22, 16, 35)
     assert tr.back_home == datetime(2027, 1, 24, 12, 30)
     assert tr.cost_per_person == 22 + 20 + 39 + 20
+
+
+def test_one_change_ryanair_from_cache_is_cache_priced():
+    from citybreak.aviasales import to_fare
+    x = {"origin": "KTW", "destination": "DTM", "destination_airport": "DTM", "airline": "FR", "flight_number": "1",
+         "departure_at": "2027-02-05T18:00:00+01:00", "return_at": "2027-02-07T16:00:00+01:00", "price": 60,
+         "transfers": 1, "return_transfers": 1, "duration_to": 240, "duration_back": 240}
+    f = to_fare(x, _ref(), 2, 1, 360)
+    assert f.source == "cache" and f.stops == 1
+
+
+def test_direct_train_has_no_airport_leg_fare():
+    cfg = load_config()
+    krk = cfg["airports"]["KRK"]
+
+    class FakeRail:
+        def journeys(self, a, b, via, day):
+            if a == "Katowice" and day == date(2027, 1, 22):
+                return [[(datetime(2027, 1, 22, 17, 0), datetime(2027, 1, 22, 18, 30), "KML")]]
+            if a == "Kraków Lotnisko" and day == date(2027, 1, 24):
+                return [[(datetime(2027, 1, 24, 10, 20), datetime(2027, 1, 24, 11, 50), "KML")]]
+            return []
+    tr = [o for o in access_options(krk, cfg, datetime(2027, 1, 22, 20, 30), datetime(2027, 1, 24, 9, 40), 2, None, FakeRail())
+          if o.mode == "train"][0]
+    assert tr.cost_per_person == 44 and "przesiadka" not in tr.detail

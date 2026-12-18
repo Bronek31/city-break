@@ -208,7 +208,8 @@ function renderList(trips) {
     </section>`;
   }).join("");
   $("list").innerHTML = html || (trips.length ? "" : `<p class="empty">Nic nie pasuje do filtrów.</p>`);
-  const hidden = state.pearlsOnly ? baseTrips().filter(t => !isPearl(t) && t.carrier && t.carrier !== "Ryanair" && cost(t).pp <= state.max).length : 0;
+  const hidden = state.pearlsOnly ? baseTrips().filter(t => !isPearl(t) && t.price_source !== "ryanair" && cost(t).pp <= state.max
+    && (!state.week || t.window.from === state.week) && (!state.city || t.dest === state.city)).length : 0;
   $("count").textContent = plural(trips.length, "wyjazd", "wyjazdy", "wyjazdów")
     + (hidden ? `, a ${hidden} lotów innych linii (Wizz Air i in.) po odznaczeniu „Tylko perełki”` : "");
 
@@ -255,7 +256,7 @@ function ryanairLink(t) {
 }
 function flightsLink(t) {
   if ((t.carrier || "Ryanair") === "Ryanair") return ryanairLink(t);
-  const q = `Flights from ${t.origin} to ${t.dest} on ${t.out_dep.slice(0, 10)} through ${t.in_dep.slice(0, 10)} nonstop ${state.people} adults`;
+  const q = `Flights from ${t.origin} to ${t.dest} on ${t.out_dep.slice(0, 10)} through ${t.in_dep.slice(0, 10)}${t.stops ? "" : " nonstop"} ${state.people} adults`;
   return `https://www.google.com/travel/flights?hl=pl&curr=PLN&q=${encodeURIComponent(q)}`;
 }
 const carrierOf = t => t.carrier || "Ryanair";

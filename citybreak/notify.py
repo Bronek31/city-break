@@ -33,7 +33,7 @@ def messages(data: dict) -> list[dict]:
     return [{"title": f"{'Perełka' if t.get('pearl') else 'Tani lot'}: {t['city']}",
              "body": f"{t['out_dep'][8:10]}.{t['out_dep'][5:7]}–{t['in_dep'][8:10]}.{t['in_dep'][5:7]}, "
                      f"{round(t['total'] * n)} zł za {n} osoby od drzwi do drzwi"
-                     f"{', ' + str(round((1 - t['vs_median']) * 100)) + '% taniej niż zwykle' if t.get('vs_median', 1) < 1 else ''}",
+                     f"{', ' + str(round((1 - t['vs_median']) * 100)) + '% taniej niż zwykle' if t.get('vs_median', 1) < 1 and t.get('median_n', 0) >= 3 else ''}",
              "url": f"{SITE}#t={t['id']}", "tag": t["id"]} for t in new]
 
 

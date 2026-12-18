@@ -104,7 +104,7 @@ def build_trip(f: ryanair.Fare, ap_cfg: dict, cfg: dict, w: Window,
     buf_h = (buf["after_arrival_min"] + buf["before_departure_min"]) / 60
     leave_centre = f.in_dep - timedelta(minutes=buf["before_departure_min"] + (tr["minutes"] if tr else 0))
     return {
-        "id": f"{f.origin}-{f.dest}-{f.out_dep:%Y%m%d%H%M}-{f.in_dep:%Y%m%d%H%M}",
+        "id": f"{f.origin}-{f.dest}-{f.out_dep:%Y%m%d%H%M}-{f.in_dep:%Y%m%d%H%M}" + (f"-s{f.stops}" if f.stops else ""),
         "carrier": f.carrier, "origin": f.origin, "origin_name": ap_cfg["name"],
         "dest": f.dest, "city": f.city, "country": f.country,
         "out_dep": f.out_dep.isoformat(), "out_arr": f.out_arr.isoformat(),
@@ -126,7 +126,7 @@ def build_trip(f: ryanair.Fare, ap_cfg: dict, cfg: dict, w: Window,
                    "long": w.is_long, "holidays": list(w.holiday_names)},
         "check_in": (f.out_arr - timedelta(hours=5)).date().isoformat() if n else None,
         "check_out": f.in_dep.date().isoformat() if n else None,
-        "price_source": "ryanair" if f.carrier == "Ryanair" else "cache",
+        "price_source": f.source,
         "stops": f.stops,
     }
 
@@ -137,8 +137,11 @@ def mark_pearls(trips: list[dict], cfg: dict) -> None:
     # and mixing that in would make KTW look cheap and KRK never a pearl.
     by_dest: dict[str, list[float]] = {}
     for t in trips:
-        by_dest.setdefault(t["dest"], []).append(t["price_flights"])
+        if not t.get("stops"):  # cheap one-change fares would pull the usual direct price down
+            by_dest.setdefault(t["dest"], []).append(t["price_flights"])
     for t in trips:
+        if t["dest"] not in by_dest:
+            by_dest[t["dest"]] = [t["price_flights"]]
         med = statistics.median(by_dest[t["dest"]])
         t["median_flights"] = round(med, 2)
         t["median_n"] = len(by_dest[t["dest"]])
@@ -167,7 +170,7 @@ def alert(t: dict, cfg: dict) -> bool:
     n = cfg["notify"]
     if t.get("pearl") and t.get("vs_median", 1) <= n["max_vs_median"]:
         return True
-    blocking = {"za krótko na miejscu", "cena niepotwierdzona", "za drogo"}
+    blocking = {"za krótko na miejscu", "cena niepotwierdzona", "za drogo", "przesiadka"}
     return t.get("price_flights", 1e9) <= n["max_flights_pp"] and not blocking & set(t.get("not_pearl_because", []))
 
 
@@ -206,6 +209,8 @@ def main() -> None:
         stations = {v for a in cfg["airports"].values() for k, v in a.get("train", {}).items()
                     if k in ("from", "to", "via")}
         trains = rail.Rail(rail.download(ROOT / ".cache" / "polish_trains.zip", s), stations)
+        if missing := stations - trains.stations:
+            raise ValueError(f"stations not in the timetable: {sorted(missing)}")
         print(f"train timetable until {trains.end}, {len(trains.trips)} trains at our stations")
     except (requests.RequestException, OSError, KeyError, ValueError) as e:
         trains = None

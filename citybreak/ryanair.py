@@ -31,6 +31,7 @@ class Fare:
     price_in: float
     flights: tuple[str, str]
     stops: int = 0            # changes per direction (0 = direct)
+    source: str = "ryanair"   # "ryanair" = live fare finder, "cache" = Aviasales users' searches
 
     @property
     def price(self) -> float:
