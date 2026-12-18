@@ -138,3 +138,51 @@ def test_hours_on_site_subtract_destination_buffers_and_transfer():
     # 30 h 50 min between flights - 2 x 25 min transfer - 30 + 75 min airport buffers = 28.2 h
     assert t["hours_on_site"] == 28.2
     assert t["leave_centre"] == "2027-01-24T04:45:00"
+
+
+def _ref():
+    return {"airports": {"DTM": {"code": "DTM", "name": "Dortmund Airport", "city_code": "DTM",
+                                 "country_code": "DE", "time_zone": "Europe/Berlin", "flightable": True,
+                                 "coordinates": {"lat": 51.5, "lon": 7.6}},
+                         "KEF": {"code": "KEF", "name": "Keflavik", "city_code": "REK", "country_code": "IS",
+                                 "time_zone": "Atlantic/Reykjavik", "flightable": True,
+                                 "coordinates": {"lat": 64.0, "lon": -22.6}}},
+            "cities": {"DTM": {"name": "Dortmund"}, "REK": {"name": "Reykjavík"}},
+            "countries": {"DE": "Niemcy", "IS": "Islandia"}, "airlines": {"W6": "Wizz Air"}}
+
+
+def test_cached_fare_local_times_and_total_price():
+    from citybreak.aviasales import to_fare
+    x = {"origin": "KTW", "destination": "REK", "destination_airport": "KEF", "airline": "W6",
+         "flight_number": "1167", "departure_at": "2027-01-16T06:00:00+01:00",
+         "return_at": "2027-01-21T20:10:00Z", "price": 339, "transfers": 0, "return_transfers": 0,
+         "duration_to": 270, "duration_back": 245}
+    f = to_fare(x, _ref(), 2)
+    assert (f.carrier, f.dest, f.city, f.flights[0]) == ("Wizz Air", "KEF", "Reykjavík", "W61167")
+    assert f.out_arr == datetime(2027, 1, 16, 9, 30)      # 06:00 CET + 4h30 = 10:30 CET = 09:30 Iceland
+    assert f.in_dep == datetime(2027, 1, 21, 20, 10)
+    assert f.in_arr == datetime(2027, 1, 22, 1, 15)       # 20:10 UTC + 4h05 = 00:15 UTC = 01:15 PL
+    assert f.price == 678                                 # one passenger price x 2 people
+    assert to_fare({**x, "airline": "FR"}, _ref(), 2) is None
+    assert to_fare({**x, "transfers": 1}, _ref(), 2) is None
+
+
+def test_live_check_matches_exact_flight(monkeypatch):
+    from citybreak import live
+    t = {"origin": "KTW", "dest": "DTM", "out_dep": "2027-02-05T18:05:00", "in_dep": "2027-02-07T20:25:00",
+         "flights": ["W61095", ""]}
+    resp = {"other_flights": [
+        {"price": 676, "flights": [{"flight_number": "W6 1091", "departure_airport": {"time": "2027-02-05 06:15"}}]},
+        {"price": 716, "flights": [{"flight_number": "W6 1095", "departure_airport": {"time": "2027-02-05 18:05"}}]}]}
+
+    class R:
+        def __init__(self, d): self.d = d
+        def raise_for_status(self): pass
+        def json(self): return self.d
+
+    class S:
+        def __init__(self, d): self.d = d
+        def get(self, *a, **k): return R(self.d)
+    monkeypatch.setenv("SERPAPI_KEY", "x")
+    assert live.check(t, 2, S(resp)) == 716
+    assert live.check({**t, "flights": ["W69999", ""]}, 2, S(resp)) is None

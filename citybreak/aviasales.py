@@ -1,0 +1,137 @@
+"""Direct flights of airlines other than Ryanair (Wizz Air, LOT, Norwegian...) from the
+Travelpayouts / Aviasales Data API.
+
+Prices come from Aviasales users' searches of the last days (a cache), so they can be stale;
+trips built from them carry price_source="cache" until `live.py` confirms them.
+Needs TRAVELPAYOUTS_TOKEN in the environment (a GitHub Actions secret); without it this is skipped.
+Reference data (airports, cities, countries, airlines) is public and needs no token.
+"""
+from __future__ import annotations
+
+import os
+import time
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+import requests
+
+from .ryanair import Fare
+
+URL = "https://api.travelpayouts.com/aviasales/v3/prices_for_dates"
+DATA = "https://api.travelpayouts.com/data/{lang}/{name}.json"
+HOME_TZ = ZoneInfo("Europe/Warsaw")
+SKIP_AIRLINES = {"FR", "RK"}  # Ryanair group is scanned live from its own API
+
+
+def token() -> str | None:
+    return os.environ.get("TRAVELPAYOUTS_TOKEN") or None
+
+
+def reference(s: requests.Session) -> dict:
+    """Airports, Polish city/country names and airline names, keyed by IATA code."""
+    def get(lang, name):
+        r = s.get(DATA.format(lang=lang, name=name), timeout=60)
+        r.raise_for_status()
+        return r.json()
+    return {
+        "airports": {a["code"]: a for a in get("en", "airports") if a.get("iata_type") == "airport"},
+        "cities": {c["code"]: c for c in get("pl", "cities")},
+        "countries": {c["code"]: c["name"] for c in get("pl", "countries")},
+        "airlines": {a["code"]: a.get("name") or a["code"] for a in get("en", "airlines")},
+    }
+
+
+def months(windows) -> list[str]:
+    out = []
+    for w in windows:
+        for d in (w.first_free - timedelta(days=1), w.last_free):
+            m = d.strftime("%Y-%m")
+            if m not in out:
+                out.append(m)
+    return out
+
+
+def fetch(origin: str, month: str, s: requests.Session) -> list[dict]:
+    r = s.get(URL, timeout=30, headers={"X-Access-Token": token(), "Accept-Encoding": "gzip"},
+              params=dict(origin=origin, departure_at=month, return_at=month, direct="true",
+                          one_way="false", sorting="price", currency="pln", limit=1000))
+    time.sleep(1)
+    r.raise_for_status()
+    return r.json().get("data", [])
+
+
+def dest_airport(x: dict, ref: dict) -> dict | None:
+    """The API gives a city code (LON, MIL); pick the airport it named, or the city's only one."""
+    code = x.get("destination_airport")
+    if code in ref["airports"]:
+        return ref["airports"][code]
+    same_city = [a for a in ref["airports"].values()
+                 if a.get("city_code") == x.get("destination") and a.get("flightable")]
+    return same_city[0] if len(same_city) == 1 else None
+
+
+def to_fare(x: dict, ref: dict, adults: int) -> Fare | None:
+    """One cached round trip -> Fare with local times at each airport, total price for `adults`."""
+    if x.get("airline") in SKIP_AIRLINES or x.get("transfers") or x.get("return_transfers"):
+        return None
+    if not (x.get("return_at") and x.get("duration_to") and x.get("duration_back")):
+        return None
+    ap = dest_airport(x, ref)
+    if not ap or not ap.get("time_zone"):
+        return None
+    tz = ZoneInfo(ap["time_zone"])
+    out_dep = datetime.fromisoformat(x["departure_at"])
+    in_dep = datetime.fromisoformat(x["return_at"])
+    out_arr = (out_dep + timedelta(minutes=x["duration_to"])).astimezone(tz)
+    in_arr = (in_dep + timedelta(minutes=x["duration_back"])).astimezone(HOME_TZ)
+    city = ref["cities"].get(ap.get("city_code"), {})
+    half = round(x["price"] * adults / 2, 2)  # the API prices one passenger, round trip
+    num = str(x.get("flight_number") or "")
+    return Fare(
+        carrier=ref["airlines"].get(x["airline"], x["airline"]),
+        origin=x.get("origin_airport") or x["origin"], dest=ap["code"],
+        city=city.get("name") or ap["name"], country=ref["countries"].get(ap.get("country_code"), ""),
+        out_dep=out_dep.astimezone(HOME_TZ).replace(tzinfo=None),
+        out_arr=out_arr.replace(tzinfo=None),
+        in_dep=in_dep.astimezone(tz).replace(tzinfo=None),
+        in_arr=in_arr.replace(tzinfo=None),
+        price_out=half, price_in=half,
+        flights=(f"{x['airline']}{num}", ""),  # the cache has no return flight number
+    )
+
+
+def fares(origins, windows, cfg, s: requests.Session, errors: list[str]) -> tuple[list[Fare], dict]:
+    """All cached direct non-Ryanair round trips from our airports in the scanned months."""
+    if not token():
+        return [], {}
+    try:
+        ref = reference(s)
+    except (requests.RequestException, ValueError, KeyError) as e:
+        errors.append(f"Aviasales reference data: {e}")
+        return [], {}
+    out: list[Fare] = []
+    for origin in origins:
+        for m in months(windows):
+            try:
+                rows = fetch(origin, m, s)
+            except (requests.RequestException, ValueError) as e:
+                errors.append(f"Aviasales {origin} {m}: {e}")
+                continue
+            for x in rows:
+                try:
+                    f = to_fare(x, ref, cfg["search"]["adults"])
+                except (KeyError, TypeError, ValueError) as e:
+                    errors.append(f"Aviasales {origin}: skipped fare ({type(e).__name__}: {e})")
+                    continue
+                if f:
+                    out.append(f)
+    return out, ref
+
+
+def airport_info(code: str, ref: dict) -> dict | None:
+    """Globe entry in the same shape as extras.airports()."""
+    a = ref.get("airports", {}).get(code)
+    if not a or not a.get("coordinates"):
+        return None
+    return {"name": a["name"], "country": ref["countries"].get(a.get("country_code"), ""),
+            "lat": a["coordinates"]["lat"], "lon": a["coordinates"]["lon"], "from": []}

@@ -14,7 +14,7 @@ from pathlib import Path
 
 import requests
 
-from . import extras, packages, ryanair
+from . import aviasales, extras, live, packages, ryanair
 from .costs import access_options, hours_on_site, nights
 from .windows import Window, free_windows
 
@@ -126,6 +126,7 @@ def build_trip(f: ryanair.Fare, ap_cfg: dict, cfg: dict, w: Window,
                    "long": w.is_long, "holidays": list(w.holiday_names)},
         "check_in": (f.out_arr - timedelta(hours=5)).date().isoformat() if n else None,
         "check_out": f.in_dep.date().isoformat() if n else None,
+        "price_source": "ryanair" if f.carrier == "Ryanair" else "cache",
     }
 
 
@@ -147,6 +148,8 @@ def mark_pearls(trips: list[dict], cfg: dict) -> None:
             reasons.append("za drogo")       # the UI re-checks this one for the chosen number of people
         if t["hours_on_site"] < p["min_hours_on_site"]:
             reasons.append("za krótko na miejscu")
+        if t.get("price_source") == "cache":
+            reasons.append("cena niepotwierdzona")  # cached search price, not checked live
         if len(by_dest[t["dest"]]) < 3:
             reasons.append("brak porównania")  # a pearl must prove it is cheaper than usual
         elif ratio > p["max_vs_median"]:
@@ -198,7 +201,24 @@ def main() -> None:
                 if t:
                     trips.append(t)
         print(f"{w.first_free}..{w.last_free}: {len(trips)} trips so far")
+    other, ref = aviasales.fares(cfg["airports"], windows, cfg, s, errors)
+    n_ryanair = len(trips)
+    for f in other:
+        if f.origin not in cfg["airports"]:
+            continue
+        for w in windows:
+            t = build_trip(f, cfg["airports"][f.origin], cfg, w, transfers)
+            if t:
+                trips.append(t)
+                if f.dest not in airports and (info := aviasales.airport_info(f.dest, ref)):
+                    airports[f.dest] = info
+                if f.origin not in airports.get(f.dest, {}).get("from", [f.origin]):
+                    airports[f.dest]["from"].append(f.origin)
+                break
+    print(f"{len(other)} cached fares of other airlines, {len(trips) - n_ryanair} fit a free window")
     trips = dedupe(trips)
+    previous = json.loads(OUT.read_text(encoding="utf-8")).get("trips", []) if OUT.exists() else []
+    trips = live.confirm(trips, previous, cfg, s, errors)
     mark_pearls(trips, cfg)
     pkgs = packages.itaka(windows, cfg, s, errors)
     if not pkgs and any(e.startswith("Itaka") for e in errors) and OUT.exists():

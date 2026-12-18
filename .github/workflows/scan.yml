@@ -30,6 +30,9 @@ jobs:
       - run: uv sync
       - run: uv run pytest -q
       - name: Scan fares (keep yesterday's data if the scan is blocked or empty)
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: |
           uv run python -m citybreak.run || echo "::warning::scan failed"
           n=$(python3 -c "import json;print(len(json.load(open('site/trips.json'))['trips']))")

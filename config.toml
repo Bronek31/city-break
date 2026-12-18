@@ -62,3 +62,10 @@ name = "Krakow-Balice"
 max_total_pln = 450       # door-to-door per person, without the hotel
 min_hours_on_site = 30    # time between landing and the return departure
 max_vs_median = 0.75      # at most 75% of the typical price for that destination
+
+[live]
+# Live check of cache-priced (non-Ryanair) trips on Google Flights via SerpApi.
+# Free plan: 250 searches/month, no card (account checked 2026-12-18). Scan runs once a day.
+daily_checks = 8          # 8 x 31 days = 248 < 250
+keep_left = 5             # never spend the last searches of the month
+reuse_days = 3            # a live price stays valid for this many days

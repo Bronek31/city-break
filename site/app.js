@@ -86,7 +86,7 @@ function ticket(t, big = false) {
     <div class="main">
       ${isPearl(t) ? `<span class="pearl-mark">Perełka</span>` : ""}
       <${tag} class="city">${esc(destName(t))}</${tag}>
-      <div class="country">${esc(t.country)}${t.transfer?.target_city && t.transfer.target_city !== t.city ? `, lotnisko ${esc(t.city)}` : ""}, lot z ${t.origin === "KTW" ? "Katowic" : "Krakowa"}</div>
+      <div class="country">${esc(t.country)}${t.transfer?.target_city && t.transfer.target_city !== t.city ? `, lotnisko ${esc(t.city)}` : ""}, ${carrierOf(t) === "Ryanair" ? "lot" : esc(carrierOf(t))} z ${t.origin === "KTW" ? "Katowic" : "Krakowa"}</div>
       <div class="legs">
         <div class="leg"><b>tam</b><span>${when(t.out_dep)}, lądowanie ${hm(t.out_arr)}</span></div>
         <div class="leg"><b>powrót</b><span>${when(t.in_dep)}, w domu ${t.in_dep.slice(0, 10) === c.accessMode.back_home.slice(0, 10) ? hm(c.accessMode.back_home) : when(c.accessMode.back_home)}</span></div>
@@ -101,7 +101,7 @@ function ticket(t, big = false) {
     <div class="stub">
       <div>
         <div class="total">${zl(c.total)} <small>zł za ${plural(state.people, "osobę", "osoby", "osób")}</small></div>
-        <div class="per">${zl(c.pp)} zł za osobę, bez hotelu</div>
+        <div class="per">${zl(c.pp)} zł za osobę, bez hotelu${t.price_source === "cache" ? ", cena z ostatnich dni" : ""}</div>
       </div>
       <span class="open-hint">Plan i koszty ${ICON.next}</span>
     </div>
@@ -250,6 +250,17 @@ function ryanairLink(t) {
     originIata: t.origin, destinationIata: t.dest });
   return `https://www.ryanair.com/pl/pl/trip/flights/select?${q}`;
 }
+function flightsLink(t) {
+  if ((t.carrier || "Ryanair") === "Ryanair") return ryanairLink(t);
+  const q = `Flights from ${t.origin} to ${t.dest} on ${t.out_dep.slice(0, 10)} through ${t.in_dep.slice(0, 10)} nonstop ${state.people} adults`;
+  return `https://www.google.com/travel/flights?hl=pl&curr=PLN&q=${encodeURIComponent(q)}`;
+}
+const carrierOf = t => t.carrier || "Ryanair";
+function priceNote(t) {
+  if (t.price_source === "cache") return "cena z wyszukiwań z ostatnich dni, jeszcze niesprawdzona";
+  if (t.price_source === "live") return `cena sprawdzona ${t.price_checked === new Date().toISOString().slice(0, 10) ? "dziś" : new Date(t.price_checked).toLocaleDateString("pl-PL", { day: "numeric", month: "long" })} w Google Flights`;
+  return "";
+}
 function bookingLink(t, g) {
   const q = new URLSearchParams({ ss: g?.target_city || t.city, checkin: t.check_in, checkout: t.check_out,
     group_adults: state.people, no_rooms: 1, order: "price", nflt: "review_score=80" });
@@ -278,7 +289,7 @@ function detailHtml(t, g, loading) {
     [a.leave_home, `Wyjście z domu, ${MODE[a.mode]} na lotnisko ${ORIGIN_NAME[t.origin] || t.origin}`],
     [t.out_dep, `Wylot ${t.flights[0] || ""}, ${t.origin} → ${t.dest} (${esc(t.city)})`],
     [t.out_arr, `Lądowanie${tr ? `, dalej ${esc(lower1(tr.how))}, ok. ${tr.minutes} min` : ""}`],
-    [t.in_dep, `Wylot powrotny ${t.flights[1] || ""}${tr && t.leave_centre ? `, z centrum wyjdźcie ok. ${hm(t.leave_centre)}${t.leave_centre.slice(11, 16) < "05:30" ? " (komunikacja może jeszcze nie kursować, policzcie taksówkę)" : ""}` : ""}`],
+    [t.in_dep, `Wylot powrotny${t.flights[1] ? ` ${t.flights[1]}` : ""}${tr && t.leave_centre ? `, z centrum wyjdźcie ok. ${hm(t.leave_centre)}${t.leave_centre.slice(11, 16) < "05:30" ? " (komunikacja może jeszcze nie kursować, policzcie taksówkę)" : ""}` : ""}`],
     [t.in_arr, `Lądowanie w ${t.origin === "KTW" ? "Katowicach" : "Krakowie"}`],
     [a.back_home, "W domu"],
   ];
@@ -295,7 +306,7 @@ function detailHtml(t, g, loading) {
     <section>
       <h3>Ile to kosztuje</h3>
       <table class="costs">
-        <tr><td>Loty w obie strony<span class="sub">${esc(t.flights.join(", "))}, Ryanair, tylko bagaż podręczny pod siedzenie</span></td><td>${zl(c.flights)} zł</td></tr>
+        <tr><td>Loty w obie strony<span class="sub">${esc([...t.flights.filter(Boolean), carrierOf(t)].join(", "))}, tylko bagaż podręczny pod siedzenie${priceNote(t) ? `; ${priceNote(t)}` : ""}</span></td><td>${zl(c.flights)} zł</td></tr>
         <tr><td>Dojazd z domu na lotnisko i z powrotem<span class="sub">${a.mode === "car" ? "autem: " : ""}${esc(a.detail)}</span></td><td>${zl(c.access)} zł</td></tr>
         ${tr ? `<tr><td>Lotnisko ↔ centrum, w obie strony<span class="sub">${esc(tr.how)}, ${tr.minutes} min</span></td><td>${zl(c.transfer)} zł</td></tr>` : ""}
         <tr class="sum"><td>Razem bez hotelu</td><td>${zl(c.total)} zł</td></tr>
@@ -310,7 +321,7 @@ function detailHtml(t, g, loading) {
     <section id="wx"></section>
     ${loading ? `<p class="small">Wczytuję plan zwiedzania…</p>` : g ? guideHtml(g) : `<p class="small">Plan zwiedzania dla tego miasta jest w przygotowaniu.</p>`}
     <section class="actions">
-      <a class="btn primary" href="${esc(ryanairLink(t))}" target="_blank" rel="noopener">Sprawdź loty na Ryanair</a>
+      <a class="btn primary" href="${esc(flightsLink(t))}" target="_blank" rel="noopener">${carrierOf(t) === "Ryanair" ? "Sprawdź loty na Ryanair" : "Sprawdź loty w Google Flights"}</a>
       ${t.nights ? `<a class="btn" href="${esc(bookingLink(t, g))}" target="_blank" rel="noopener">Hotele na Bookingu</a>` : ""}
     </section>
   </div>`;
