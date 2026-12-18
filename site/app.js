@@ -19,7 +19,7 @@ const dayRange = (a, b) => {
   if (A.getMonth() === B.getMonth()) return `${A.getDate()}–${B.getDate()} ${MONTHS[A.getMonth()]}`;
   return `${A.getDate()} ${MONTHS[A.getMonth()]} – ${B.getDate()} ${MONTHS[B.getMonth()]}`;
 };
-const MODE = { car: "autem", public: "komunikacją", bus: "autobusem" };
+const MODE = { car: "autem", public: "komunikacją", bus: "autobusem", train: "pociągiem" };
 const HOLIDAY_SHORT = { "Wigilia Bożego Narodzenia": "Wigilia", "Boże Narodzenie (pierwszy dzień)": "Święta",
   "Boże Narodzenie (drugi dzień)": "Święta", "Nowy Rok": "Nowy Rok", "Święto Trzech Króli": "Trzech Króli" };
 const ORIGIN_NAME = { KTW: "Katowice-Pyrzowice", KRK: "Kraków-Balice" };
@@ -296,7 +296,7 @@ function detailHtml(t, g, loading) {
   const onSite = b ? n * ((pln(b.entries, cur) || 0) + (pln(b.transit, cur) || 0) + (pln(b.food, cur) || 0)) : null;
   const tr = t.transfer;
   const timeline = [
-    [a.leave_home, `Wyjście z domu, ${MODE[a.mode]} na lotnisko ${ORIGIN_NAME[t.origin] || t.origin}`],
+    [a.leave_home, `Wyjście z domu, ${(a.mode === "bus" || a.mode === "train") ? esc(a.detail.split(", powrót")[0]) : MODE[a.mode]} na lotnisko ${ORIGIN_NAME[t.origin] || t.origin}`],
     [t.out_dep, `Wylot ${t.flights[0] || ""}, ${t.origin} → ${t.dest} (${esc(t.city)})${t.stops ? ", z przesiadką: sprawdźcie lotnisko i czas na przesiadkę przed zakupem" : ""}`],
     [t.out_arr, `Lądowanie${tr ? `, dalej ${esc(lower1(tr.how))}, ok. ${tr.minutes} min` : ""}`],
     [t.in_dep, `Wylot powrotny${t.stops ? " z przesiadką" : ""}${t.flights[1] ? ` ${t.flights[1]}` : ""}${tr && t.leave_centre ? `, z centrum wyjdźcie ok. ${hm(t.leave_centre)}${t.leave_centre.slice(11, 16) < "05:30" ? " (komunikacja może jeszcze nie kursować, policzcie taksówkę)" : ""}` : ""}`],
