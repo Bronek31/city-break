@@ -98,6 +98,11 @@ def build_trip(f: ryanair.Fare, ap_cfg: dict, cfg: dict, w: Window,
     tr = (transfers or {}).get(f.dest)
     tr_pp = round(2 * tr["pln"], 2) if tr else 0.0           # there and back
     tr_h = 2 * tr["minutes"] / 60 if tr else 0.0
+    # Time in the city: landing -> leaving for the return flight, minus the airport
+    # buffers at the destination and the transfer both ways.
+    buf = cfg["airport_buffer"]
+    buf_h = (buf["after_arrival_min"] + buf["before_departure_min"]) / 60
+    leave_centre = f.in_dep - timedelta(minutes=buf["before_departure_min"] + (tr["minutes"] if tr else 0))
     return {
         "id": f"{f.origin}-{f.dest}-{f.out_dep:%Y%m%d%H%M}-{f.in_dep:%Y%m%d%H%M}",
         "carrier": f.carrier, "origin": f.origin, "origin_name": ap_cfg["name"],
@@ -115,7 +120,8 @@ def build_trip(f: ryanair.Fare, ap_cfg: dict, cfg: dict, w: Window,
         "transfer": ({"pp": tr_pp, "minutes": tr["minutes"], "how": tr["how"],
                       "target_city": tr["target_city"]} if tr else None),
         "total": round(pp + acc.cost_per_person + tr_pp, 2),  # per person, for `adults` travellers
-        "nights": n, "hours_on_site": round(hours_on_site(f.out_arr, f.in_dep) - tr_h, 1),
+        "nights": n, "hours_on_site": round(hours_on_site(f.out_arr, f.in_dep) - tr_h - buf_h, 1),
+        "leave_centre": leave_centre.isoformat(),
         "window": {"from": w.first_free.isoformat(), "to": w.last_free.isoformat(),
                    "long": w.is_long, "holidays": list(w.holiday_names)},
         "check_in": (f.out_arr - timedelta(hours=5)).date().isoformat() if n else None,
@@ -195,6 +201,11 @@ def main() -> None:
     trips = dedupe(trips)
     mark_pearls(trips, cfg)
     pkgs = packages.itaka(windows, cfg, s, errors)
+    if not pkgs and any(e.startswith("Itaka") for e in errors) and OUT.exists():
+        # blocked or changed page: keep yesterday's packages that have not left yet
+        old = json.loads(OUT.read_text(encoding="utf-8")).get("packages", [])
+        pkgs = [p for p in old if p["out_date"] > date.today().isoformat()]
+        print(f"Itaka failed, kept {len(pkgs)} packages from the previous scan")
     deals = packages.deal_feeds(s, errors)
     print(f"{len(pkgs)} Itaka packages fit a free window, {len(deals)} deal posts from KTW/KRK")
     trips.sort(key=lambda t: t["total"])

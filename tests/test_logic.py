@@ -123,3 +123,18 @@ def test_package_fits_only_free_time():
     unknown_hours = dict(ok, out_dep=None, in_arr=None)
     w, sure = fits(unknown_hours, ws, ktw, cfg)
     assert w and not sure
+
+
+def test_hours_on_site_subtract_destination_buffers_and_transfer():
+    from citybreak.ryanair import Fare
+    from citybreak.run import build_trip
+    cfg = load_config()
+    w = free_windows(date(2027, 1, 18), 1, "08:00", "16:00", back_home_by="23:59")[0]  # 23-24 Jan
+    f = Fare(carrier="FR", origin="KRK", dest="NCL", city="Newcastle", country="UK",
+             out_dep=datetime(2027, 1, 22, 21, 55), out_arr=datetime(2027, 1, 22, 23, 35),
+             in_dep=datetime(2027, 1, 24, 6, 25), in_arr=datetime(2027, 1, 24, 9, 55),
+             price_out=150, price_in=157, flights=("FR451", "FR450"))
+    t = build_trip(f, cfg["airports"]["KRK"], cfg, w, {"NCL": {"pln": 26.5, "minutes": 25, "how": "metro", "target_city": "Newcastle"}})
+    # 30 h 50 min between flights - 2 x 25 min transfer - 30 + 75 min airport buffers = 28.2 h
+    assert t["hours_on_site"] == 28.2
+    assert t["leave_centre"] == "2027-01-24T04:45:00"

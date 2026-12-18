@@ -17,6 +17,7 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - `citybreak/ryanair.py` - Ryanair fare finder client (`farfnd/v4/roundTripFares`)
 - `citybreak/costs.py` - door-to-door access cost and feasibility (car vs public transport)
 - `citybreak/extras.py` - airport coordinates (Ryanair routes API) and NBP exchange rates (tables B then A)
+- `citybreak/packages.py` - travel-agency last minute: short Itaka packages (lot + hotel) that fit a free window, plus lastminuter.pl / fly4free.pl RSS posts mentioning KTW/KRK
 - `citybreak/run.py` - pipeline: windows -> fares -> trips -> transfers -> pearls -> `site/trips.json`
 - `site/index.html`, `site/style.css`, `site/app.js` - static UI (d3 globe from jsdelivr), reads `trips.json` and `guides/<IATA>.json`
 - `site/guides/<IATA>.json` - per-airport city guide written once by agents: target city, airport-to-centre transfer, 2-day plan with prices, budget. Many prices are estimates (`source: null`); the transfer price feeds the door-to-door total.
@@ -25,8 +26,9 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - Owner and fiancée work from home Mon-Fri 08:00-16:00 and cannot take leave. Leave home after 16:00 on the last workday, be back home by 23:59 on the last free day (Sunday night, not Monday morning). Public holidays (incl. Wigilia) count as free days; no Thursday departures unless Friday is free.
 - Default 2 people (`search.adults`); Ryanair prices are scanned for 2 and scaled in the UI for other counts.
 - Direct flights only.
-- "Pearl" = door-to-door total under `pearl.max_total_pln`, at least `min_hours_on_site` on site, and flights at most `max_vs_median` of the usual flight price for that destination (median of flight prices over the scan, only when the destination has 3+ trips; history comes later). The UI shows "zwykle X zł, teraz Y zł" for each pearl.
-- Last minute = anything leaving in the next 14 days, pearl or not.
+- "Pearl" = door-to-door total under `pearl.max_total_pln`, at least `min_hours_on_site` on site, and flights at most `max_vs_median` of the usual flight price for that destination (median of flight prices over the scan). A destination with fewer than 3 trips cannot be a pearl ("brak porównania"): a pearl must prove it is cheaper than usual. The price cap is re-checked in the UI for the chosen number of people.
+- `hours_on_site` = landing to return departure, minus the transfer both ways and the destination airport buffers (`airport_buffer`). `leave_centre` is when to leave the city for the return flight; the UI warns when it is before 05:30. The UI shows "zwykle X zł, teraz Y zł" for each pearl.
+- Last minute = flights leaving in the next 14 days (pearl or not) + Itaka packages that fit a free window (charters fly mid-week, so mostly holiday long weekends) + deal RSS posts.
 - Hotels: there is no free legitimate API. Do not scrape Booking and do not invent hotel prices; the site links to Booking with dates and filters.
 
 ## Conventions
@@ -44,6 +46,8 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - Headless Edge cannot make windows narrower than ~500 px; check mobile layout through a 390 px iframe. Headless rAF is throttled, so the globe intro can be caught mid-rotation in screenshots.
 - `hours_on_site` ignores DST changes (accepted).
 - Booking.com: ToS forbids scraping, the Demand API needs an affiliate contract; Genius discounts only by manual booking through the link.
+- Itaka: no API; `packages.py` reads the JSON in `<script id="__NEXT_DATA__">` of public result pages (robots.txt blocks only /api, /booking). Offer links use `?id%5B0%5D=<rateId>`. Prices are for 2 adults in a double room. If Itaka fails, the scan keeps the previous still-future packages.
+- Not integrated, decided against or pending: Wizz/easyJet/LOT need Google Flights automation (ToS risk, user's call); RegioJet trains (public API) and FlixBus help only on long weekends; Travelplanet ToS forbids bots; TUI/Merlinx need contracts.
 - The Actions scan may be blocked by Ryanair from GitHub IPs; the workflow keeps the previous `trips.json` if a scan returns fewer than 50 trips.
 
 ## Roadmap

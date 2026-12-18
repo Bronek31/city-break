@@ -278,7 +278,7 @@ function detailHtml(t, g, loading) {
     [a.leave_home, `Wyjście z domu, ${MODE[a.mode]} na lotnisko ${ORIGIN_NAME[t.origin] || t.origin}`],
     [t.out_dep, `Wylot ${t.flights[0] || ""}, ${t.origin} → ${t.dest} (${esc(t.city)})`],
     [t.out_arr, `Lądowanie${tr ? `, dalej ${esc(lower1(tr.how))}, ok. ${tr.minutes} min` : ""}`],
-    [t.in_dep, `Wylot powrotny ${t.flights[1] || ""}${tr ? `, z centrum wyjdźcie ok. ${hm(new Date(new Date(t.in_dep) - (tr.minutes + 90) * 60000))}` : ""}`],
+    [t.in_dep, `Wylot powrotny ${t.flights[1] || ""}${tr && t.leave_centre ? `, z centrum wyjdźcie ok. ${hm(t.leave_centre)}${t.leave_centre.slice(11, 16) < "05:30" ? " (komunikacja może jeszcze nie kursować, policzcie taksówkę)" : ""}` : ""}`],
     [t.in_arr, `Lądowanie w ${t.origin === "KTW" ? "Katowicach" : "Krakowie"}`],
     [a.back_home, "W domu"],
   ];
