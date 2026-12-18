@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:15",
+ "generated_at": "2026-12-18T20:22",
  "windows": [
   {
    "from": "2026-12-19",
@@ -4573,9 +4573,9 @@
    },
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.33,
+   "vs_median": 0.29,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -6810,9 +6810,9 @@
    },
    "check_in": "2027-02-06",
    "check_out": "2027-02-07",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.42,
+   "vs_median": 0.36,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -7584,9 +7584,9 @@
    },
    "check_in": "2027-01-23",
    "check_out": "2027-01-24",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.45,
+   "vs_median": 0.4,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -9234,9 +9234,9 @@
    },
    "check_in": "2027-03-06",
    "check_out": "2027-03-07",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.49,
+   "vs_median": 0.43,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -9963,9 +9963,9 @@
    },
    "check_in": "2027-01-16",
    "check_out": "2027-01-17",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.51,
+   "vs_median": 0.45,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -18464,9 +18464,9 @@
    },
    "check_in": "2027-01-30",
    "check_out": "2027-01-31",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.58,
+   "vs_median": 0.51,
    "pearl": false,
    "not_pearl_because": [
     "za drogo"
@@ -18924,14 +18924,13 @@
    },
    "check_in": "2027-01-30",
    "check_out": "2027-01-31",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.8,
+   "vs_median": 0.7,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
+    "za krótko na miejscu"
    ]
   },
   {
@@ -19055,14 +19054,13 @@
    },
    "check_in": "2026-12-26",
    "check_out": "2026-12-27",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.81,
+   "vs_median": 0.7,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
+    "za krótko na miejscu"
    ]
   },
   {
@@ -19586,9 +19584,9 @@
    },
    "check_in": "2027-03-06",
    "check_out": "2027-03-07",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.67,
+   "vs_median": 0.58,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -19783,14 +19781,13 @@
    },
    "check_in": "2027-01-09",
    "check_out": "2027-01-10",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.84,
+   "vs_median": 0.73,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
+    "za krótko na miejscu"
    ]
   },
   {
@@ -20102,9 +20099,9 @@
    },
    "check_in": "2027-01-23",
    "check_out": "2027-01-24",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.65,
+   "vs_median": 0.57,
    "pearl": false,
    "not_pearl_because": [
     "za drogo"
@@ -20295,9 +20292,9 @@
    },
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.69,
+   "vs_median": 0.6,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -20362,9 +20359,9 @@
    },
    "check_in": "2027-02-13",
    "check_out": "2027-02-14",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.87,
+   "vs_median": 0.76,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -21166,9 +21163,9 @@
    },
    "check_in": "2027-01-22",
    "check_out": "2027-01-24",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.72,
+   "vs_median": 0.63,
    "pearl": false,
    "not_pearl_because": [
     "za drogo"
@@ -21427,9 +21424,9 @@
    },
    "check_in": "2027-02-06",
    "check_out": "2027-02-07",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.74,
+   "vs_median": 0.65,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -22097,6 +22094,78 @@
    ]
   },
   {
+   "id": "KRK-CPH-202612262205-202612271440",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "CPH",
+   "city": "Copenhagen",
+   "country": "Dania",
+   "out_dep": "2026-12-26T22:05:00",
+   "out_arr": "2026-12-26T23:50:00",
+   "in_dep": "2026-12-27T14:40:00",
+   "in_arr": "2026-12-27T16:15:00",
+   "flights": [
+    "FR2763",
+    "FR2725"
+   ],
+   "price_flights": 533.91,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 174.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T19:35:00",
+     "back_home": "2026-12-27T18:00:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T18:40:00",
+     "back_home": "2026-12-27T18:55:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 87.3,
+   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T19:35:00",
+   "back_home": "2026-12-27T18:00:00",
+   "transfer": {
+    "pp": 35.7,
+    "minutes": 15,
+    "how": "Metro M2 z lotniska do Kongens Nytorv (bilet 3 strefy)",
+    "target_city": "Kopenhaga"
+   },
+   "total": 656.91,
+   "nights": 1,
+   "hours_on_site": 14.3,
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 293.41,
+   "median_n": 23,
+   "vs_median": 1.82,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-NAP-202701021120-202701031020",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -22421,13 +22490,12 @@
    },
    "check_in": "2027-03-05",
    "check_out": "2027-03-07",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.8,
+   "vs_median": 0.7,
    "pearl": false,
    "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
+    "za drogo"
    ]
   },
   {
@@ -22560,9 +22628,9 @@
    },
    "check_in": "2026-12-23",
    "check_out": "2026-12-27",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.98,
+   "vs_median": 0.85,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -23230,13 +23298,12 @@
    },
    "check_in": "2027-01-15",
    "check_out": "2027-01-17",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.85,
+   "vs_median": 0.74,
    "pearl": false,
    "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
+    "za drogo"
    ]
   },
   {
@@ -23907,19 +23974,19 @@
    ]
   },
   {
-   "id": "KRK-STN-202612231925-202612271755",
+   "id": "KRK-STN-202612232125-202612271755",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
    "dest": "STN",
    "city": "Londyn",
    "country": "Wielka Brytania",
-   "out_dep": "2026-12-23T19:25:00",
-   "out_arr": "2026-12-23T20:55:00",
+   "out_dep": "2026-12-23T21:25:00",
+   "out_arr": "2026-12-23T22:55:00",
    "in_dep": "2026-12-27T17:55:00",
    "in_arr": "2026-12-27T21:15:00",
    "flights": [
-    "FR2363",
+    "FR2435",
     "FR2432"
    ],
    "price_flights": 399.31,
@@ -23930,7 +23997,7 @@
      "fixed": 294.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 5 dób 150 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T16:55:00",
+     "leave_home": "2026-12-23T18:55:00",
      "back_home": "2026-12-27T23:00:00"
     },
     {
@@ -23938,14 +24005,14 @@
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T16:00:00",
+     "leave_home": "2026-12-23T18:00:00",
      "back_home": "2026-12-27T23:55:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T16:00:00",
+   "leave_home": "2026-12-23T18:00:00",
    "back_home": "2026-12-27T23:55:00",
    "transfer": {
     "pp": 222.78,
@@ -23955,7 +24022,7 @@
    },
    "total": 712.09,
    "nights": 4,
-   "hours_on_site": 91.3,
+   "hours_on_site": 89.3,
    "window": {
     "from": "2026-12-24",
     "to": "2026-12-27",
@@ -23968,9 +24035,9 @@
    },
    "check_in": "2026-12-23",
    "check_out": "2026-12-27",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.9,
+   "vs_median": 0.78,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -24035,9 +24102,9 @@
    },
    "check_in": "2027-02-05",
    "check_out": "2027-02-07",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.91,
+   "vs_median": 0.79,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -24308,9 +24375,9 @@
    },
    "check_in": "2026-12-24",
    "check_out": "2026-12-27",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 0.92,
+   "vs_median": 0.81,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25303,9 +25370,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.15,
+   "vs_median": 1.0,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25704,9 +25771,9 @@
    },
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.18,
+   "vs_median": 1.03,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25904,9 +25971,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.19,
+   "vs_median": 1.04,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25978,69 +26045,6 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-STN-202612260630-202612271755",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-26T06:30:00",
-   "out_arr": "2026-12-26T08:00:00",
-   "in_dep": "2026-12-27T17:55:00",
-   "in_arr": "2026-12-27T21:15:00",
-   "flights": [
-    "FR2498",
-    "FR2432"
-   ],
-   "price_flights": 443.78,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T04:00:00",
-     "back_home": "2026-12-27T23:00:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T04:00:00",
-   "back_home": "2026-12-27T23:00:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 768.86,
-   "nights": 1,
-   "hours_on_site": 32.2,
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 443.78,
-   "median_n": 43,
-   "vs_median": 1.0,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
     "zwykła cena"
    ]
   },
@@ -27655,78 +27659,6 @@
    ]
   },
   {
-   "id": "KRK-CPH-202612261035-202612271440",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "CPH",
-   "city": "Copenhagen",
-   "country": "Dania",
-   "out_dep": "2026-12-26T10:35:00",
-   "out_arr": "2026-12-26T12:20:00",
-   "in_dep": "2026-12-27T14:40:00",
-   "in_arr": "2026-12-27T16:15:00",
-   "flights": [
-    "FR2724",
-    "FR2725"
-   ],
-   "price_flights": 707.34,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T08:05:00",
-     "back_home": "2026-12-27T18:00:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T07:10:00",
-     "back_home": "2026-12-27T18:55:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T07:10:00",
-   "back_home": "2026-12-27T18:55:00",
-   "transfer": {
-    "pp": 35.7,
-    "minutes": 15,
-    "how": "Metro M2 z lotniska do Kongens Nytorv (bilet 3 strefy)",
-    "target_city": "Kopenhaga"
-   },
-   "total": 833.04,
-   "nights": 1,
-   "hours_on_site": 25.8,
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "median_flights": 293.41,
-   "median_n": 23,
-   "vs_median": 2.41,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-AGP-202702262100-202702281655",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -28243,9 +28175,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.18,
+   "vs_median": 1.03,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -28378,9 +28310,9 @@
    },
    "check_in": "2027-02-13",
    "check_out": "2027-02-14",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.22,
+   "vs_median": 1.06,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -28575,9 +28507,9 @@
    },
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.18,
+   "vs_median": 1.03,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -28642,9 +28574,9 @@
    },
    "check_in": "2027-01-16",
    "check_out": "2027-01-17",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.25,
+   "vs_median": 1.09,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -28848,9 +28780,9 @@
    },
    "check_in": "2026-12-23",
    "check_out": "2026-12-26",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.26,
+   "vs_median": 1.1,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -28907,9 +28839,9 @@
    },
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.23,
+   "vs_median": 1.07,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -29378,9 +29310,9 @@
    },
    "check_in": "2026-12-24",
    "check_out": "2026-12-26",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.28,
+   "vs_median": 1.12,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -29859,6 +29791,78 @@
    ]
   },
   {
+   "id": "KRK-STN-202612261400-202612271755",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-26T14:00:00",
+   "out_arr": "2026-12-26T15:30:00",
+   "in_dep": "2026-12-27T17:55:00",
+   "in_arr": "2026-12-27T21:15:00",
+   "flights": [
+    "FR2435",
+    "FR2432"
+   ],
+   "price_flights": 581.64,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T11:30:00",
+     "back_home": "2026-12-27T23:00:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T10:35:00",
+     "back_home": "2026-12-27T23:55:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T10:35:00",
+   "back_home": "2026-12-27T23:55:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 894.42,
+   "nights": 1,
+   "hours_on_site": 24.7,
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "median_flights": 509.16,
+   "median_n": 43,
+   "vs_median": 1.14,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-STN-202702121930-202702141755",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -29916,9 +29920,9 @@
    },
    "check_in": "2027-02-12",
    "check_out": "2027-02-14",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.32,
+   "vs_median": 1.15,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -32794,74 +32798,13 @@
    },
    "check_in": "2027-01-05",
    "check_out": "2027-01-06",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.66,
+   "vs_median": 1.45,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-MAD-202701010545-202701031700",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "MAD",
-   "city": "Madryt",
-   "country": "Hiszpania",
-   "out_dep": "2027-01-01T05:45:00",
-   "out_arr": "2027-01-01T09:20:00",
-   "in_dep": "2027-01-03T17:00:00",
-   "in_arr": "2027-01-03T20:25:00",
-   "flights": [
-    "FR5515",
-    "FR5356"
-   ],
-   "price_flights": 815.03,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2027-01-01T03:15:00",
-     "back_home": "2027-01-03T22:10:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 117.3,
-   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-   "leave_home": "2027-01-01T03:15:00",
-   "back_home": "2027-01-03T22:10:00",
-   "transfer": {
-    "pp": 44.46,
-    "minutes": 35,
-    "how": "Metro linii 8 z lotniska do Nuevos Ministerios, potem przesiadka",
-    "target_city": "Madryt"
-   },
-   "total": 976.79,
-   "nights": 2,
-   "hours_on_site": 54.5,
-   "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-03",
-    "long": true,
-    "holidays": [
-     "Nowy Rok"
-    ]
-   },
-   "check_in": "2027-01-01",
-   "check_out": "2027-01-03",
-   "median_flights": 899.35,
-   "median_n": 12,
-   "vs_median": 0.91,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
     "zwykła cena"
    ]
   },
@@ -32995,9 +32938,9 @@
    },
    "check_in": "2027-01-08",
    "check_out": "2027-01-10",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.51,
+   "vs_median": 1.32,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -33865,9 +33808,9 @@
    },
    "check_in": "2026-12-23",
    "check_out": "2026-12-26",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.73,
+   "vs_median": 1.51,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -34192,6 +34135,67 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-MAD-202701010545-202701031700",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "MAD",
+   "city": "Madryt",
+   "country": "Hiszpania",
+   "out_dep": "2027-01-01T05:45:00",
+   "out_arr": "2027-01-01T09:20:00",
+   "in_dep": "2027-01-03T17:00:00",
+   "in_arr": "2027-01-03T20:25:00",
+   "flights": [
+    "FR5515",
+    "FR5356"
+   ],
+   "price_flights": 857.72,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2027-01-01T03:15:00",
+     "back_home": "2027-01-03T22:10:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 117.3,
+   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+   "leave_home": "2027-01-01T03:15:00",
+   "back_home": "2027-01-03T22:10:00",
+   "transfer": {
+    "pp": 44.46,
+    "minutes": 35,
+    "how": "Metro linii 8 z lotniska do Nuevos Ministerios, potem przesiadka",
+    "target_city": "Madryt"
+   },
+   "total": 1019.48,
+   "nights": 2,
+   "hours_on_site": 54.5,
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03",
+    "long": true,
+    "holidays": [
+     "Nowy Rok"
+    ]
+   },
+   "check_in": "2027-01-01",
+   "check_out": "2027-01-03",
+   "median_flights": 899.35,
+   "median_n": 12,
+   "vs_median": 0.95,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -34720,9 +34724,9 @@
    },
    "check_in": "2027-01-09",
    "check_out": "2027-01-10",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.64,
+   "vs_median": 1.43,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -35409,9 +35413,9 @@
    },
    "check_in": "2026-12-31",
    "check_out": "2027-01-02",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.72,
+   "vs_median": 1.5,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -35478,9 +35482,9 @@
    },
    "check_in": "2026-12-31",
    "check_out": "2027-01-03",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.72,
+   "vs_median": 1.5,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -35547,9 +35551,9 @@
    },
    "check_in": "2027-01-02",
    "check_out": "2027-01-03",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 1.9,
+   "vs_median": 1.65,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -38261,9 +38265,9 @@
    },
    "check_in": "2027-02-19",
    "check_out": "2027-02-21",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 2.25,
+   "vs_median": 1.96,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -38600,9 +38604,9 @@
    },
    "check_in": "2027-01-02",
    "check_out": "2027-01-03",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 2.34,
+   "vs_median": 2.04,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -40004,9 +40008,9 @@
    },
    "check_in": "2026-12-19",
    "check_out": "2026-12-20",
-   "median_flights": 443.78,
+   "median_flights": 509.16,
    "median_n": 43,
-   "vs_median": 3.36,
+   "vs_median": 2.93,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -40593,6 +40597,397 @@
     "za drogo",
     "zwykła cena"
    ]
+  }
+ ],
+ "packages": [
+  {
+   "supplier": "Itaka",
+   "title": "Art City Inn Vilnius",
+   "dest": "Vilnius",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2027-01-01",
+   "out_dep": "2027-01-01T06:15",
+   "in_date": "2027-01-03",
+   "in_arr": "2027-01-03T09:50",
+   "price_pp": 1415.0,
+   "catalog_pp": 1415.0,
+   "lowest_30d_pp": null,
+   "meal": "Śniadania",
+   "photo": "https://s.content4travel.com/pim-itk/hbx56805_0_259fc41ed2.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Hotel Neringa",
+   "dest": "Vilnius",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2027-01-01",
+   "out_dep": "2027-01-01T06:15",
+   "in_date": "2027-01-03",
+   "in_arr": "2027-01-03T09:50",
+   "price_pp": 1435.0,
+   "catalog_pp": 1435.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx123360_0_c27f08883b.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Ratonda Centrum Hotels",
+   "dest": "Vilnius",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2027-01-01",
+   "out_dep": "2027-01-01T06:15",
+   "in_date": "2027-01-03",
+   "in_arr": "2027-01-03T09:50",
+   "price_pp": 1525.0,
+   "catalog_pp": 1525.0,
+   "lowest_30d_pp": null,
+   "meal": "Śniadania",
+   "photo": "https://s.content4travel.com/pim-itk/hbx65520_0_c5d091aff3.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Napoli's Gold Hotel",
+   "dest": "Neapol",
+   "kind": "holidays",
+   "nights": 3,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T08:30",
+   "in_date": "2026-12-27",
+   "in_arr": "2026-12-27T11:20",
+   "price_pp": 1899.0,
+   "catalog_pp": 1899.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/AITNAPKAKC_0_efe863d3e8.webp",
+   "url": "https://www.itaka.pl/last-minute/z-katowic/?durationMin=1&durationMax=4",
+   "origin": "KTW",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Point A Hotel London Canary Wharf",
+   "dest": "London Stansted",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T11:05",
+   "in_date": "2026-12-26",
+   "in_arr": "2026-12-26T21:15",
+   "price_pp": 1949.0,
+   "catalog_pp": 1949.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx593083_0_aa2c651137.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Hotel Ten Hill Place",
+   "dest": "Edinburgh",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T10:25",
+   "in_date": "2026-12-27",
+   "in_arr": "2026-12-27T00:40",
+   "price_pp": 1979.0,
+   "catalog_pp": 1979.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx69219_0_bc321c389d.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Napoli's Gold Hotel",
+   "dest": "Neapol",
+   "kind": "holidays",
+   "nights": 3,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T07:10",
+   "in_date": "2026-12-27",
+   "in_arr": "2026-12-27T19:00",
+   "price_pp": 2019.0,
+   "catalog_pp": 2019.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/AITNAPKAKC_0_efe863d3e8.webp",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Point A Hotel Edinburgh Haymarket",
+   "dest": "Edinburgh",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T10:25",
+   "in_date": "2026-12-27",
+   "in_arr": "2026-12-27T00:40",
+   "price_pp": 2079.0,
+   "catalog_pp": 2079.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx665499_0_1b1b79deec.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Eden Locke Aparthotel",
+   "dest": "Edinburgh",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T10:25",
+   "in_date": "2026-12-27",
+   "in_arr": "2026-12-27T00:40",
+   "price_pp": 2219.0,
+   "catalog_pp": 2219.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx629505_0_8c2e8e81dc.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "The Tower Hotel",
+   "dest": "London Stansted",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T11:05",
+   "in_date": "2026-12-26",
+   "in_arr": "2026-12-26T21:15",
+   "price_pp": 2289.0,
+   "catalog_pp": 2289.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx7544_0_fbf5cba3b7.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Hotel Flora",
+   "dest": "Milan / Bergamo",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2027-01-01",
+   "out_dep": "2027-01-01T13:10",
+   "in_date": "2027-01-03",
+   "in_arr": "2027-01-03T16:55",
+   "price_pp": 2389.0,
+   "catalog_pp": 2389.0,
+   "lowest_30d_pp": null,
+   "meal": "Śniadania",
+   "photo": "https://s.content4travel.com/pim-itk/HBX53918_01_93cd7008c1.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-katowic/?durationMin=1&durationMax=4",
+   "origin": "KTW",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Hotel Assembly Leicester Square",
+   "dest": "London Luton",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T06:05",
+   "in_date": "2026-12-26",
+   "in_arr": "2026-12-26T11:45",
+   "price_pp": 2469.0,
+   "catalog_pp": 2469.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx636991_0_2d92041a49.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-katowic/?durationMin=1&durationMax=4",
+   "origin": "KTW",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Hotel Norge by Scandic ",
+   "dest": "Bergen Flesland",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-25",
+   "out_dep": "2026-12-25T09:15",
+   "in_date": "2026-12-27",
+   "in_arr": "2026-12-27T18:10",
+   "price_pp": 3969.0,
+   "catalog_pp": 3969.0,
+   "lowest_30d_pp": null,
+   "meal": "Breakfast",
+   "photo": "https://s.content4travel.com/pim-itk/WBB263077_02_4dd0160f10.jpg",
+   "url": "https://www.itaka.pl/last-minute/z-krakowa/?durationMin=1&durationMax=4",
+   "origin": "KRK",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  }
+ ],
+ "deals": [
+  {
+   "source": "lastminuter.pl",
+   "title": "Maroko w wydaniu all inclusive: Agadir, tydzień w 3* hotelu nad oceanem od 1669 zł",
+   "url": "https://www.lastminuter.pl/okazje/174751,maroko-w-wydaniu-all-inclusive-agadir-tydzien-w-3-hotelu-nad-oceanem-od-1669-zl",
+   "published": "Fri, 18 Dec 2026 17:23:57 +0000",
+   "weekend": false,
+   "long": true
+  },
+  {
+   "source": "lastminuter.pl",
+   "title": "Zarezerwuj z wyprzedzeniem: Bułgaria, 4* hotel z all inclusive tuż przy tętniącej życiem promenadzie od 1289 zł",
+   "url": "https://www.lastminuter.pl/okazje/174742,zarezerwuj-z-wyprzedzeniem-bulgaria-4-hotel-z-all-inclusive-tuz-przy-tetniacej-zyciem-promenadzie-od-1289-zl",
+   "published": "Fri, 18 Dec 2026 13:47:08 +0000",
+   "weekend": false,
+   "long": true
+  },
+  {
+   "source": "lastminuter.pl",
+   "title": "Wyspy Zielonego Przylądka: 4* hotel z all inclusive przy pięknej plaży od 3299 zł",
+   "url": "https://www.lastminuter.pl/okazje/174740,wyspy-zielonego-przyladka-4-hotel-z-all-inclusive-przy-pieknej-plazy-od-3299-zl",
+   "published": "Fri, 18 Dec 2026 13:08:26 +0000",
+   "weekend": false,
+   "long": true
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Wiosna na Sycylii za 779 PLN  Loty do Katanii i 4* hotel ze śniadaniami",
+   "url": "https://www.fly4free.pl/city-break-w-katanii-za-779-pln/",
+   "published": "Fri, 18 Dec 2026 19:00:16 +0000",
+   "weekend": true,
+   "long": false
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Majówka na Zakintos od 2115 PLN Loty z 5 miast (z dużym bagażem) + hotel z all inclusive",
+   "url": "https://www.fly4free.pl/majowka-na-zakintos-all-inclusive-za-2115-pln/",
+   "published": "Fri, 18 Dec 2026 16:20:00 +0000",
+   "weekend": false,
+   "long": false
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Riwiera Albańska wiosną od 1921 PLN All inclusive w 4* hotelu Empire",
+   "url": "https://www.fly4free.pl/wypoczynek-w-durres-od-1921-pln/",
+   "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+   "weekend": false,
+   "long": false
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Fajerwerki nad Nyhavn zamiast domówki Zbiór lotów na sylwestra do Kopenhagi od 286 PLN",
+   "url": "https://www.fly4free.pl/kopenhaga-zbior-lotow-na-sylwestra-od-286pln/",
+   "published": "Fri, 18 Dec 2026 14:36:01 +0000",
+   "weekend": true,
+   "long": false
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Złota wyspa na luksusowe all inclusive za 3799 PLN 5* hotel The Navigator Colombus na Porto Santo",
+   "url": "https://www.fly4free.pl/all-inclusive-na-porto-santo-za-3799pln/",
+   "published": "Fri, 18 Dec 2026 13:08:12 +0000",
+   "weekend": false,
+   "long": false
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Nowa trasa Ryanaira z Polski do Hiszpanii! To debiut – do tego miasta nie było dotąd bezpośrednich lotów",
+   "url": "https://www.fly4free.pl/nowa-trasa-ryanaira-z-polski-do-hiszpanii-to-debiut-do-tego-miasta-nie-bylo-dotad-bezposrednich-lotow/",
+   "published": "Fri, 18 Dec 2026 11:25:00 +0000",
+   "weekend": false,
+   "long": false
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Wiosenny rejs Barcelona-Tunezja-Sycylia + loty z Polski za 1511 PLN",
+   "url": "https://www.fly4free.pl/wiosenny-rejs-za-1511-pln/",
+   "published": "Fri, 18 Dec 2026 11:04:00 +0000",
+   "weekend": false,
+   "long": false
+  },
+  {
+   "source": "fly4free.pl",
+   "title": "Wyspy Kanaryjskie all inclusive od 2162 PLN Tygodniowy wypoczynek na Fuerteventurze",
+   "url": "https://www.fly4free.pl/all-inclusive-na-fuerteventurze-za-2162-pln/",
+   "published": "Fri, 18 Dec 2026 10:34:23 +0000",
+   "weekend": false,
+   "long": true
   }
  ]
 }

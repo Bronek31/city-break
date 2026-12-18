@@ -14,7 +14,7 @@ from pathlib import Path
 
 import requests
 
-from . import extras, ryanair
+from . import extras, packages, ryanair
 from .costs import access_options, hours_on_site, nights
 from .windows import Window, free_windows
 
@@ -191,6 +191,9 @@ def main() -> None:
         print(f"{w.first_free}..{w.last_free}: {len(trips)} trips so far")
     trips = dedupe(trips)
     mark_pearls(trips, cfg)
+    pkgs = packages.itaka(windows, cfg, s, errors)
+    deals = packages.deal_feeds(s, errors)
+    print(f"{len(pkgs)} Itaka packages fit a free window, {len(deals)} deal posts from KTW/KRK")
     trips.sort(key=lambda t: t["total"])
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({
@@ -204,6 +207,8 @@ def main() -> None:
         "origins": extras.origin_coords(),
         "airports": airports,
         "trips": trips,
+        "packages": pkgs,
+        "deals": deals,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     pearls = [t for t in trips if t["pearl"]]
     print(f"\n{len(trips)} trips, {len(pearls)} pearls, {len(errors)} errors -> {OUT}")

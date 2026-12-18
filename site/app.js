@@ -22,6 +22,7 @@ const dayRange = (a, b) => {
 const MODE = { car: "autem", public: "komunikacją" };
 const ICON = {
   x: `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>`,
+  ext: `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>`,
   next: `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>`,
 };
 /* Pearl proof: the flight price now against the usual (median) price of this route in the scan */
@@ -125,8 +126,21 @@ function renderWeeks() {
   }).join("");
 }
 
-/* Last minute: whatever leaves in the next 14 days, cheapest first, pearl or not */
+/* Last minute: flights leaving in the next 14 days, agency packages that fit a free window, deal posts */
 const LAST_MINUTE_DAYS = 14;
+function packageCard(p) {
+  const n = state.people;
+  const off = p.catalog_pp > p.price_pp * 1.01 ? Math.round((1 - p.price_pp / p.catalog_pp) * 100) : 0;
+  const dates = p.out_dep ? `${when(p.out_dep)} → ${when(p.in_arr)}` : `${p.out_date} → ${p.in_date}`;
+  return `<a class="pkg" href="${esc(p.url)}" target="_blank" rel="noopener">
+    <span class="pkg-src">${esc(p.supplier)}, lot z ${p.origin === "KTW" ? "Katowic" : "Krakowa"}</span>
+    <span class="pkg-dest">${esc(p.dest)}</span>
+    <span class="pkg-hotel">${esc(p.title)}${p.meal ? `, ${esc(p.meal.toLowerCase())}` : ""}</span>
+    <span class="pkg-dates">${dates}, ${plural(p.nights, "noc", "noce", "nocy")}${p.hours_confirmed ? "" : ", godziny lotów do potwierdzenia"}</span>
+    <span class="pkg-price"><b>${zl(p.price_pp * n)} zł</b> za ${plural(n, "osobę", "osoby", "osób")}, lot + hotel${off ? `<span class="pkg-off">katalogowo ${zl(p.catalog_pp * n)} zł, ${off}% taniej</span>` : ""}</span>
+    <span class="open-hint">Zobacz ofertę ${ICON.ext}</span>
+  </a>`;
+}
 function renderLastMinute() {
   const now = Date.now();
   const soon = baseTrips()
@@ -134,11 +148,29 @@ function renderLastMinute() {
     .sort((a, b) => cost(a).pp - cost(b).pp);
   const seen = new Set(), pick = [];
   for (const t of soon) { if (!seen.has(t.dest)) { seen.add(t.dest); pick.push(t); } if (pick.length === 3) break; }
+  const pkgs = (DATA.packages || []).filter(p => state.airport === "ALL" || p.origin === state.airport)
+    .filter(p => !p.out_dep || new Date(p.out_dep) > now);
+  const pSeen = new Set(), pPick = [];
+  for (const p of pkgs) { const k = p.dest + p.out_date; if (!pSeen.has(k)) { pSeen.add(k); pPick.push(p); } if (pPick.length === 6) break; }
+  const deals = (DATA.deals || []).slice().sort((a, b) => (b.weekend - a.weekend) || (a.long - b.long));
   const box = $("lastMinute");
   box.hidden = false;
-  box.innerHTML = `<h2>Last minute, najbliższe ${LAST_MINUTE_DAYS} dni <span class="tag">${pick.length ? "najtańsze wyjazdy, także te, które nie są perełkami" : ""}</span></h2>
-    ${pick.length ? `<div class="grid">${pick.map(t => ticket(t)).join("")}</div>`
-      : `<p class="empty">W najbliższych ${LAST_MINUTE_DAYS} dniach nie ma lotów bezpośrednich, które mieszczą się w wolnym czasie.</p>`}`;
+  box.innerHTML = `<h2>Last minute</h2>
+    <div class="lm-block">
+      <h3>Same loty, wylot w ciągu ${LAST_MINUTE_DAYS} dni <span class="tag">najtańsze, także te, które nie są perełkami</span></h3>
+      ${pick.length ? `<div class="grid">${pick.map(t => ticket(t)).join("")}</div>`
+        : `<p class="empty">W najbliższych ${LAST_MINUTE_DAYS} dniach nie ma lotów bezpośrednich, które mieszczą się w wolnym czasie.</p>`}
+    </div>
+    <div class="lm-block">
+      <h3>Biura podróży: lot + hotel w wolne dni <span class="tag">krótkie pakiety last minute, które mieszczą się w weekendzie albo w długim weekendzie, cena za ${plural(state.people, "osobę", "osoby", "osób")}</span></h3>
+      ${pPick.length ? `<div class="pkgs">${pPick.map(packageCard).join("")}</div>`
+        : `<p class="empty">Żaden krótki pakiet last minute nie mieści się teraz w wolnych dniach. Biura latają czarterami głównie w środku tygodnia, więc pasują zwykle tylko długie weekendy.</p>`}
+    </div>
+    ${deals.length ? `<div class="lm-block">
+      <h3>Okazje z blogów z wylotem z Katowic lub Krakowa <span class="tag">lastminuter.pl i fly4free.pl, sprawdź daty: część to tygodniowe wyjazdy</span></h3>
+      <ul class="deals">${deals.slice(0, 8).map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>
+        <span class="deal-meta">${esc(d.source)}${d.weekend ? ", weekendowo" : d.long ? ", tydzień, wymaga urlopu" : ""}</span></li>`).join("")}</ul>
+    </div>` : ""}`;
 }
 
 function renderList(trips) {

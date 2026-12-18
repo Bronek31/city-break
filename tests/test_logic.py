@@ -104,3 +104,22 @@ def test_pairs_skip_combinations_too_short_for_a_pearl():
     earliest = datetime(2027, 1, 15, 17, 55)
     assert pair_days(earliest, w) == [date(2027, 1, 15), date(2027, 1, 16)]
     assert pair_days(earliest, w, after=date(2027, 1, 15)) == [date(2027, 1, 16), date(2027, 1, 17)]
+
+
+def test_package_fits_only_free_time():
+    from citybreak.packages import fits
+    from citybreak.run import load_config
+    cfg = load_config()
+    ws = free_windows(date(2026, 12, 28), 2, "08:00", "16:00", back_home_by="23:59")  # 1-3 Jan: Fri holiday + weekend
+    ktw = cfg["airports"]["KTW"]
+    ok = {"out_date": "2027-01-01", "in_date": "2027-01-03",
+          "out_dep": datetime(2027, 1, 1, 13, 10), "in_arr": datetime(2027, 1, 3, 16, 55)}
+    w, sure = fits(ok, ws, ktw, cfg)
+    assert w and w.first_free == date(2027, 1, 1) and sure
+    monday = dict(ok, in_date="2027-01-04", in_arr=datetime(2027, 1, 4, 10, 0))
+    assert fits(monday, ws, ktw, cfg)[0] is None
+    thursday_morning = dict(ok, out_date="2026-12-31", out_dep=datetime(2026, 12, 31, 9, 0))
+    assert fits(thursday_morning, ws, ktw, cfg)[0] is None
+    unknown_hours = dict(ok, out_dep=None, in_arr=None)
+    w, sure = fits(unknown_hours, ws, ktw, cfg)
+    assert w and not sure
