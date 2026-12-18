@@ -53,8 +53,9 @@ def months(windows) -> list[tuple[str, str]]:
     return sorted(out)
 
 
-def fetch(origin: str, month: tuple[str, str], s: requests.Session, dest: str | None = None) -> list[dict]:
-    p = dict(origin=origin, departure_at=month[0], return_at=month[1], direct="true",
+def fetch(origin: str, month: tuple[str, str], s: requests.Session, dest: str | None = None,
+          direct: bool = True) -> list[dict]:
+    p = dict(origin=origin, departure_at=month[0], return_at=month[1], direct="true" if direct else "false",
              one_way="false", sorting="price", currency="pln", limit=1000)
     if dest:
         p["destination"] = dest
@@ -74,9 +75,13 @@ def dest_airport(x: dict, ref: dict) -> dict | None:
     return same_city[0] if len(same_city) == 1 else None
 
 
-def to_fare(x: dict, ref: dict, adults: int) -> Fare | None:
-    """One cached round trip -> Fare with local times at each airport, total price for `adults`."""
-    if x.get("airline") in SKIP_AIRLINES or x.get("transfers") or x.get("return_transfers"):
+def to_fare(x: dict, ref: dict, adults: int, max_stops: int = 0, max_travel_min: int = 0) -> Fare | None:
+    """One cached round trip -> Fare with local times at each airport, total price for `adults`.
+    Flights with changes pass only within `max_stops` and `max_travel_min` each way."""
+    stops = max(x.get("transfers") or 0, x.get("return_transfers") or 0)
+    if x.get("airline") in SKIP_AIRLINES and not stops:
+        return None
+    if stops > max_stops or (stops and max(x.get("duration_to") or 0, x.get("duration_back") or 0) > max_travel_min):
         return None
     if not (x.get("return_at") and x.get("duration_to") and x.get("duration_back")):
         return None
@@ -101,6 +106,7 @@ def to_fare(x: dict, ref: dict, adults: int) -> Fare | None:
         in_arr=in_arr.replace(tzinfo=None),
         price_out=half, price_in=half,
         flights=(f"{x['airline']}{num}", ""),  # the cache has no return flight number
+        stops=stops,
     )
 
 
@@ -125,6 +131,14 @@ def fares(origins, windows, cfg, s: requests.Session, errors: list[str]) -> tupl
                 errors.append(f"Aviasales {origin} {m}: {e}")
                 continue
             routes |= {x["destination"] for x in sample if x.get("airline") not in SKIP_AIRLINES}
+        tc = cfg.get("transfers", {})
+        if tc.get("max_stops"):
+            # flights with a change: only the cheapest sample per month (they must be cheap to matter)
+            for m in months(windows):
+                try:
+                    rows += [x for x in fetch(origin, m, s, direct=False) if x.get("transfers") or x.get("return_transfers")]
+                except (requests.RequestException, ValueError) as e:
+                    errors.append(f"Aviasales {origin} {m} with changes: {e}")
         for dest in sorted(routes):
             for m in months(windows):
                 try:
@@ -138,7 +152,7 @@ def fares(origins, windows, cfg, s: requests.Session, errors: list[str]) -> tupl
                 continue
             seen.add(k)
             try:
-                f = to_fare(x, ref, cfg["search"]["adults"])
+                f = to_fare(x, ref, cfg["search"]["adults"], tc.get("max_stops", 0), 60 * tc.get("max_travel_h", 0))
             except (KeyError, TypeError, ValueError) as e:
                 errors.append(f"Aviasales {origin}: skipped fare ({type(e).__name__}: {e})")
                 continue

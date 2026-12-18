@@ -30,6 +30,7 @@ class Fare:
     price_out: float
     price_in: float
     flights: tuple[str, str]
+    stops: int = 0            # changes per direction (0 = direct)
 
     @property
     def price(self) -> float:

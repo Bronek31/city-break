@@ -9,7 +9,7 @@ from datetime import date, datetime, time, timedelta
 
 @dataclass(frozen=True)
 class Access:
-    mode: str                 # "car", "public" or "bus" (timetabled coach to the airport)
+    mode: str                 # "car", "public" (assumed times), "bus" or "train" (real timetables)
     cost_per_person: float    # for the scanned number of travellers
     fixed: float              # cost that does not depend on the group size (car)
     per_person: float         # cost per traveller (tickets)
@@ -29,8 +29,8 @@ def parking_cost(days: int, per_day: float, per_week: float, tiers: list | None 
 
 
 def access_options(airport_cfg: dict, cfg: dict, out_dep: datetime, in_arr: datetime,
-                   adults: int, bus=None) -> list[Access]:
-    """`bus`: a flixbus.Timetable for this airport, or None."""
+                   adults: int, bus=None, rail=None) -> list[Access]:
+    """`bus`: a flixbus.Timetable for this airport, `rail`: a rail.Rail with the train timetable."""
     buf = cfg["airport_buffer"]
     before = timedelta(minutes=buf["before_departure_min"])
     after = timedelta(minutes=buf["after_arrival_min"])
@@ -55,7 +55,12 @@ def access_options(airport_cfg: dict, cfg: dict, out_dep: datetime, in_arr: date
                            f"paliwo {fuel:.0f} zł + parking {days} {'doba' if days == 1 else 'doby' if days < 5 else 'dób'} {park:.0f} zł"
                            + (f" + autostrada {toll:.0f} zł" if toll else "")))
 
+    tc = airport_cfg.get("train")
     pub = airport_cfg.get("public")
+    if tc and rail is not None and tc.get("replaces_public"):
+        pub = None  # the real train timetable replaces the assumed train times
+    if tc and rail is not None:
+        opts += _train(tc, rail, out_dep - before, in_arr + after)
     if pub:
         leave = out_dep - before - timedelta(minutes=pub["minutes"])
         back = in_arr + after + timedelta(minutes=pub["minutes"])
@@ -83,6 +88,38 @@ def access_options(airport_cfg: dict, cfg: dict, out_dep: datetime, in_arr: date
                 opts.append(Access("bus", pp, 0.0, pp, go[0] - walk, ret[1] + walk,
                                    f"{bc['name']} {go[0]:%H:%M} z Katowic, powrót {ret[0]:%H:%M} z lotniska"))
     return opts
+
+
+AGENCY = {"IC": "Intercity", "PR": "Polregio", "KS": "Koleje Śląskie", "KML": "Koleje Małopolskie"}
+
+
+def _train(tc: dict, rail, latest_arr: datetime, ready: datetime) -> list[Access]:
+    """Latest train journey reaching the airport station by `latest_arr` (not hours early) and
+    the earliest one back after `ready`; fares per carrier from config (GTFS has none)."""
+    walk = timedelta(minutes=tc["to_station_minutes"])
+    wait = timedelta(hours=tc.get("max_wait_h", 3))
+    longest = timedelta(hours=tc.get("max_ride_h", 2.5))   # no night waits at a change station
+    there = [j for d in (latest_arr.date() - timedelta(days=1), latest_arr.date())
+             for j in rail.journeys(tc["from"], tc["to"], tc.get("via"), d)
+             if latest_arr - wait <= j[-1][1] <= latest_arr and j[-1][1] - j[0][0] <= longest]
+    back = [j for d in (ready.date(), ready.date() + timedelta(days=1))
+            for j in rail.journeys(tc["to"], tc["from"], tc.get("via"), d)
+            if ready <= j[0][0] <= ready + wait and j[-1][1] - j[0][0] <= longest]
+    if not there or not back:
+        return []
+    go = max(there, key=lambda j: (j[0][0], -len(j)))      # leave home as late as possible
+    ret = min(back, key=lambda j: (j[-1][1], len(j)))      # home as early as possible
+
+    def fare(j, main):
+        # main line ticket by carrier; with a change point (KRK) plus the airport line ticket
+        return tc["fares"].get(main[2], tc["fares"]["default"]) + (tc["fare_airport_leg"] if tc.get("via") else 0)
+    pp = round(fare(go, go[0]) + fare(ret, ret[-1]), 2)
+
+    def desc(j, start):
+        names = ", ".join(dict.fromkeys(AGENCY.get(leg[2], leg[2]) for leg in j))
+        return f"{j[0][0]:%H:%M} z {start} ({names}{', przesiadka ' + tc['via'] if len(j) > 1 else ''})"
+    return [Access("train", pp, 0.0, pp, go[0][0] - walk, ret[-1][1] + walk,
+                   f"pociąg {desc(go, 'Katowic')}, powrót {desc(ret, 'lotniska')}; ceny biletów orientacyjne")]
 
 
 def _in_service(dt: datetime, first: time, last: time) -> bool:

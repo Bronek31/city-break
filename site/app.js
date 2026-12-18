@@ -93,6 +93,7 @@ function ticket(t, big = false) {
       </div>
       <div class="facts">
         <span>${Math.round(t.hours_on_site)} h w mieście</span>
+        ${t.stops ? `<span>z przesiadką</span>` : ""}
         <span>${t.nights ? plural(t.nights, "noc", "noce", "nocy") : "bez noclegu"}</span>
         <span>${MODE[c.accessMode.mode]} na lotnisko</span>
       </div>
@@ -296,9 +297,9 @@ function detailHtml(t, g, loading) {
   const tr = t.transfer;
   const timeline = [
     [a.leave_home, `Wyjście z domu, ${MODE[a.mode]} na lotnisko ${ORIGIN_NAME[t.origin] || t.origin}`],
-    [t.out_dep, `Wylot ${t.flights[0] || ""}, ${t.origin} → ${t.dest} (${esc(t.city)})`],
+    [t.out_dep, `Wylot ${t.flights[0] || ""}, ${t.origin} → ${t.dest} (${esc(t.city)})${t.stops ? ", z przesiadką: sprawdźcie lotnisko i czas na przesiadkę przed zakupem" : ""}`],
     [t.out_arr, `Lądowanie${tr ? `, dalej ${esc(lower1(tr.how))}, ok. ${tr.minutes} min` : ""}`],
-    [t.in_dep, `Wylot powrotny${t.flights[1] ? ` ${t.flights[1]}` : ""}${tr && t.leave_centre ? `, z centrum wyjdźcie ok. ${hm(t.leave_centre)}${t.leave_centre.slice(11, 16) < "05:30" ? " (komunikacja może jeszcze nie kursować, policzcie taksówkę)" : ""}` : ""}`],
+    [t.in_dep, `Wylot powrotny${t.stops ? " z przesiadką" : ""}${t.flights[1] ? ` ${t.flights[1]}` : ""}${tr && t.leave_centre ? `, z centrum wyjdźcie ok. ${hm(t.leave_centre)}${t.leave_centre.slice(11, 16) < "05:30" ? " (komunikacja może jeszcze nie kursować, policzcie taksówkę)" : ""}` : ""}`],
     [t.in_arr, `Lądowanie w ${t.origin === "KTW" ? "Katowicach" : "Krakowie"}`],
     [a.back_home, "W domu"],
   ];

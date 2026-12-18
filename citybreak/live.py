@@ -113,7 +113,8 @@ def confirm(trips: list[dict], prev: dict, cfg: dict, s: requests.Session,
             errors.append(f"SerpApi account: {e}")
             budget = 0
         # closest to a pearl first: enough time on site, then cheapest
-        todo = sorted((t for t in trips if t.get("price_source") == "cache" and t["id"] not in gone),
+        todo = sorted((t for t in trips if t.get("price_source") == "cache" and t["id"] not in gone
+                       and not t.get("stops")),  # the check matches nonstop flights only
                       key=lambda t: (t["hours_on_site"] < cfg["pearl"]["min_hours_on_site"], t["total"]))
         adults, spent, checked = cfg["search"]["adults"], 0, 0
         for t in todo:

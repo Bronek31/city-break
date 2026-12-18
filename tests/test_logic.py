@@ -242,3 +242,25 @@ def test_alert_for_big_drops_and_sale_fares():
     sale = {"pearl": False, "vs_median": 0.9, "price_flights": 138, "not_pearl_because": ["brak porównania"]}
     assert alert(sale, cfg)
     assert not alert({**sale, "not_pearl_because": ["za krótko na miejscu"]}, cfg)
+
+
+def test_train_to_krakow_airport_from_timetable():
+    cfg = load_config()
+    krk = cfg["airports"]["KRK"]
+
+    class FakeRail:
+        def journeys(self, a, b, via, day):
+            if a == "Katowice" and day == date(2027, 1, 22):
+                return [[(datetime(2027, 1, 22, 17, 0), datetime(2027, 1, 22, 18, 10), "PR"),
+                         (datetime(2027, 1, 22, 18, 25), datetime(2027, 1, 22, 18, 43), "KML")]]
+            if a == "Kraków Lotnisko" and day == date(2027, 1, 24):
+                return [[(datetime(2027, 1, 24, 10, 20), datetime(2027, 1, 24, 10, 38), "KML"),
+                         (datetime(2027, 1, 24, 10, 50), datetime(2027, 1, 24, 12, 5), "IC")]]
+            return []
+    opts = access_options(krk, cfg, datetime(2027, 1, 22, 20, 30), datetime(2027, 1, 24, 9, 40), 2, None, FakeRail())
+    modes = [o.mode for o in opts]
+    assert "public" not in modes                       # replaced by the real timetable
+    tr = [o for o in opts if o.mode == "train"][0]
+    assert tr.leave_home == datetime(2027, 1, 22, 16, 35)
+    assert tr.back_home == datetime(2027, 1, 24, 12, 30)
+    assert tr.cost_per_person == 22 + 20 + 39 + 20

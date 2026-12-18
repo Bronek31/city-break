@@ -34,6 +34,14 @@ name = "Katowice-Pyrzowice"
   # billing assumed per started 24 h from entry to exit
   toll_return = 0
 
+  [airports.KTW.train]
+  # Real timetable from the open GTFS of Polish trains (mkuran.pl/gtfs/polish_trains.zip)
+  from = "Katowice"
+  to = "Pyrzowice Lotnisko"
+  to_station_minutes = 25  # assumed: home -> Katowice station incl. margin
+  max_wait_h = 3
+  fares = { IC = 25.0, default = 25.0 }  # assumed: only a few Intercity trains a day stop at Pyrzowice Lotnisko
+
   [airports.KTW.public]
   minutes = 80            # assumed: home -> Katowice Dworzec + bus AP (40-60 min)
   cost_one_way = 7.0      # ZTM ticket, approx. 6.60-7 zl (twojslask.pl, 2026)
@@ -57,6 +65,17 @@ name = "Krakow-Balice"
   service_from = "04:30"  # assumed: first/last useful train
   service_to = "22:30"
 
+  [airports.KRK.train]
+  from = "Katowice"
+  to = "Kraków Lotnisko"
+  via = "Kraków Główny"
+  to_station_minutes = 25  # assumed: home -> Katowice station incl. margin
+  max_wait_h = 3
+  replaces_public = true   # with the real timetable the assumed train+SKA1 times are not used
+  # Katowice - Krakow Glowny; GTFS has no fares. Intercity is dynamic (assumed typical price).
+  fares = { IC = 39.0, PR = 22.0, KS = 22.0, KML = 22.0, default = 25.0 }  # assumed, Dec 2026
+  fare_airport_leg = 20.0  # SKA1 Krakow Glowny - Lotnisko (Koleje Malopolskie tariff, 2026)
+
   [airports.KRK.bus]
   # Direct coach Katowice -> Port Lotniczy Krakow, real timetable and prices from FlixBus
   # (about 16 rides a day, 50-60 min, 35 zl; checked 18.12.2026).
@@ -71,6 +90,12 @@ name = "Krakow-Balice"
 max_total_pln = 450       # door-to-door per person, without the hotel
 min_hours_on_site = 30    # time between landing and the return departure
 max_vs_median = 0.75      # at most 75% of the typical price for that destination
+
+[transfers]
+# Flights with one change (other airlines, from the Aviasales cache): shown only when they make sense
+max_stops = 1             # per direction
+max_travel_h = 6          # door of plane to door of plane, each way, incl. the change
+# and only when door to door is within pearl.max_total_pln and time on site >= pearl.min_hours_on_site
 
 [notify]
 # Phone push only for big drops: a NEW pearl whose flights cost at most this share of the usual price
