@@ -133,12 +133,15 @@ def fares(origins, windows, cfg, s: requests.Session, errors: list[str]) -> tupl
             routes |= {x["destination"] for x in sample if x.get("airline") not in SKIP_AIRLINES}
         tc = cfg.get("transfers", {})
         if tc.get("max_stops"):
-            # flights with a change: only the cheapest sample per month (they must be cheap to matter)
-            for m in months(windows):
-                try:
-                    rows += [x for x in fetch(origin, m, s, direct=False) if x.get("transfers") or x.get("return_transfers")]
-                except (requests.RequestException, ValueError) as e:
-                    errors.append(f"Aviasales {origin} {m} with changes: {e}")
+            # flights with a change: asked per window with exact dates (a month query returns one
+            # mid-week sample per destination, which never fits a weekend)
+            for w in windows:
+                for out_d in (w.first_free - timedelta(days=1), w.first_free):
+                    try:
+                        rows += [x for x in fetch(origin, (out_d.isoformat(), w.last_free.isoformat()), s, direct=False)
+                                 if x.get("transfers") or x.get("return_transfers")]
+                    except (requests.RequestException, ValueError) as e:
+                        errors.append(f"Aviasales {origin} {out_d} with changes: {e}")
         for dest in sorted(routes):
             for m in months(windows):
                 try:

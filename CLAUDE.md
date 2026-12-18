@@ -35,7 +35,7 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - "Pearl" = door-to-door total under `pearl.max_total_pln`, at least `min_hours_on_site` on site, and flights at most `max_vs_median` of the usual flight price for that destination (median of flight prices over the scan). A destination with fewer than 3 trips cannot be a pearl ("brak porównania"): a pearl must prove it is cheaper than usual. The price cap is re-checked in the UI for the chosen number of people.
 - `hours_on_site` = landing to return departure, minus the transfer both ways and the destination airport buffers (`airport_buffer`). `leave_centre` is when to leave the city for the return flight; the UI warns when it is before 05:30. The UI shows "zwykle X zł, teraz Y zł" for each pearl.
 - Access modes per airport: car (fuel, parking, A4 toll to KRK), public (assumed AP bus to KTW), train (GTFS timetable: Katowice -> Pyrzowice Lotnisko, Katowice -> Kraków Główny -> Kraków Lotnisko; replaces the assumed KRK train), bus (FlixBus timetable to KRK). Waits at the airport and rides are capped (`max_wait_h`, `max_ride_h`). Each trip takes the cheapest mode that fits leave-home/back-home times.
-- Flights with one change (Aviasales cache, `[transfers]`): kept only when each way is within `max_travel_h`, door to door within `pearl.max_total_pln` and time on site OK; never a pearl ("przesiadka"), not live-checked.
+- Flights with one change (Aviasales cache, exact-date query per window, `[transfers]`): kept only when each way is within `max_travel_h`, door to door within `pearl.max_total_pln` and time on site OK; never a pearl ("przesiadka"), not live-checked.
 - Phone alerts (`alert()` in run.py): a new pearl at <= `notify.max_vs_median`, or any checked fare <= `notify.max_flights_pp` per person return with enough time on site.
 - Non-Ryanair prices are a cache of other users' searches: `price_source` = `cache` until confirmed (`live`). A cache price cannot make a pearl ("cena niepotwierdzona").
 - Last minute = flights leaving in the next 14 days (pearl or not) + Itaka packages that fit a free window (charters fly mid-week, so mostly holiday long weekends) + deal RSS posts.
@@ -43,14 +43,14 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 
 ## Conventions
 - New cost or time assumptions go into `config.toml` with a source and date, never as constants in code.
-- Keep the request volume to unofficial APIs low (1 s pause between calls). The scan is ~50 requests.
+- Keep the request volume to unofficial APIs low (1 s pause between calls). The full scan takes ~10 min on Actions: Ryanair ~50 calls, FlixBus one call per needed day and direction, Aviasales several hundred cheap calls (0.3 s pause), GTFS download ~30 MB.
 - Design direction (after an `unslop` pass): night departure board. Ink neutral ramp in `style.css`, Archivo (narrow width for city names), weights 400-600, 4px spacing grid. Gold and the red/blue airmail stripe mark pearls only; nothing else gets the accent. Line icons inline (lucide shapes), no emoji.
 
 ## Gotchas
 - Ryanair and Google Flights APIs are unofficial: no key, no SLA, can change or block any time.
 - `roundTripFares` returns only the cheapest round trip per destination for the given filters, so the scan queries the Friday evening (with a departure-time filter) separately from the free days.
 - Ryanair times are local at each airport. Home-side checks use KTW/KRK local time, which is Polish time.
-- Wizz Air's own API answers 403. Google Flights (`fast-flights==3.1.0`, needs `typing_extensions` installed explicitly) works with the EU consent cookie `SOCS`; an empty result raises an exception instead of returning [] (unverified on GitHub Actions IPs).
+- Wizz Air's own API answers 403; Wizz comes from the Aviasales cache. Google Flights only through SerpApi (no scraping).
 - A4 Katowice-Krakow toll (72 zl return) ends after 15.03.2027 - handled by `toll_free_from`.
 - The repo may become public (GitHub Pages): never commit the home address or anything more precise than travel times.
 - Headless Edge cannot make windows narrower than ~500 px; check mobile layout through a 390 px iframe. Headless rAF is throttled, so the globe intro can be caught mid-rotation in screenshots.

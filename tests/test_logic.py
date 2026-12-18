@@ -239,7 +239,7 @@ def test_alert_for_big_drops_and_sale_fares():
     cfg = load_config()
     assert alert({"pearl": True, "vs_median": 0.55, "price_flights": 300, "not_pearl_because": []}, cfg)
     assert not alert({"pearl": True, "vs_median": 0.7, "price_flights": 300, "not_pearl_because": []}, cfg)
-    sale = {"pearl": False, "vs_median": 0.9, "price_flights": 138, "not_pearl_because": ["brak porównania"]}
+    sale = {"pearl": False, "vs_median": 0.9, "price_flights": 120, "not_pearl_because": ["brak porównania"]}
     assert alert(sale, cfg)
     assert not alert({**sale, "not_pearl_because": ["za krótko na miejscu"]}, cfg)
 

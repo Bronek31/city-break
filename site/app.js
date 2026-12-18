@@ -208,7 +208,9 @@ function renderList(trips) {
     </section>`;
   }).join("");
   $("list").innerHTML = html || (trips.length ? "" : `<p class="empty">Nic nie pasuje do filtrów.</p>`);
-  $("count").textContent = plural(trips.length, "wyjazd", "wyjazdy", "wyjazdów");
+  const hidden = state.pearlsOnly ? baseTrips().filter(t => !isPearl(t) && t.carrier && t.carrier !== "Ryanair" && cost(t).pp <= state.max).length : 0;
+  $("count").textContent = plural(trips.length, "wyjazd", "wyjazdy", "wyjazdów")
+    + (hidden ? `, a ${hidden} lotów innych linii (Wizz Air i in.) po odznaczeniu „Tylko perełki”` : "");
 
   const f = [];
   if (state.week) { const w = DATA.windows.find(x => x.from === state.week); f.push(dayRange(w.from, w.to)); }
