@@ -86,7 +86,7 @@ function ticket(t, big = false) {
     <div class="main">
       ${isPearl(t) ? `<span class="pearl-mark">Perełka</span>` : ""}
       <${tag} class="city">${esc(destName(t))}</${tag}>
-      <div class="country">${esc(t.country)}${t.transfer?.target_city && t.transfer.target_city !== t.city ? `, lotnisko ${esc(t.city)}` : ""}, ${carrierOf(t) === "Ryanair" ? "lot" : esc(carrierOf(t))} z ${t.origin === "KTW" ? "Katowic" : "Krakowa"}</div>
+      <div class="country">${esc(t.country)}${t.transfer?.target_city && t.transfer.target_city !== t.city ? `, lotnisko ${esc(t.city)}` : ""}, ${airlineMark(t)} ${esc(carrierOf(t))} z ${t.origin === "KTW" ? "Katowic" : "Krakowa"}</div>
       <div class="legs">
         <div class="leg"><b>tam</b><span>${when(t.out_dep)}, lądowanie ${hm(t.out_arr)}</span></div>
         <div class="leg"><b>powrót</b><span>${when(t.in_dep)}, w domu ${t.in_dep.slice(0, 10) === c.accessMode.back_home.slice(0, 10) ? hm(c.accessMode.back_home) : when(c.accessMode.back_home)}</span></div>
@@ -256,6 +256,15 @@ function flightsLink(t) {
   return `https://www.google.com/travel/flights?hl=pl&curr=PLN&q=${encodeURIComponent(q)}`;
 }
 const carrierOf = t => t.carrier || "Ryanair";
+/* Airline mark: IATA code in the airline's colours (not its logo) */
+const AIRLINE_COLORS = { FR: ["#073590", "#f1c933"], RK: ["#073590", "#f1c933"], W6: ["#c6007e", "#fff"], W4: ["#c6007e", "#fff"],
+  LO: ["#0b3d91", "#fff"], D8: ["#d81939", "#fff"], DY: ["#d81939", "#fff"], KL: ["#00a1de", "#fff"], LH: ["#05164d", "#f9b000"],
+  U2: ["#ff6600", "#fff"], EW: ["#a9005f", "#fff"], G9: ["#e4002b", "#fff"], FZ: ["#00377a", "#f37321"], TK: ["#c70a0c", "#fff"] };
+const airlineCode = t => ((t.flights?.[0] || "").match(/^[A-Z0-9]{2}/) || ["FR"])[0];
+function airlineMark(t) {
+  const code = airlineCode(t), [bg, fg] = AIRLINE_COLORS[code] || ["#2a2f3b", "#eef0f5"];
+  return `<span class="al" style="--al-bg:${bg};--al-fg:${fg}" title="${esc(carrierOf(t))}">${code}</span>`;
+}
 function priceNote(t) {
   if (t.price_source === "cache") return "cena z wyszukiwań z ostatnich dni, jeszcze niesprawdzona";
   if (t.price_source === "live") return `cena sprawdzona ${t.price_checked === new Date().toISOString().slice(0, 10) ? "dziś" : new Date(t.price_checked).toLocaleDateString("pl-PL", { day: "numeric", month: "long" })} w Google Flights`;
@@ -298,7 +307,7 @@ function detailHtml(t, g, loading) {
     <button class="d-close" data-close aria-label="Zamknij">${ICON.x}</button>
     ${isPearl(t) ? `<span class="pearl-mark">Perełka</span>` : ""}
     <h2 class="city" id="dTitle">${esc(destName(t))}</h2>
-    <div class="country">${esc(t.country)}, ${dayRange(t.window.from, t.window.to)}, ${plural(n, "osoba", "osoby", "osób")}</div>
+    <div class="country">${esc(t.country)}, ${dayRange(t.out_dep.slice(0, 10), t.in_dep.slice(0, 10))}, ${plural(n, "osoba", "osoby", "osób")}</div>
     ${vsHtml(t)}
     ${g?.intro ? `<p class="d-intro">${esc(g.intro)}</p>` : ""}
   </div>
@@ -306,7 +315,7 @@ function detailHtml(t, g, loading) {
     <section>
       <h3>Ile to kosztuje</h3>
       <table class="costs">
-        <tr><td>Loty w obie strony<span class="sub">${esc([...t.flights.filter(Boolean), carrierOf(t)].join(", "))}, tylko bagaż podręczny pod siedzenie${priceNote(t) ? `; ${priceNote(t)}` : ""}</span></td><td>${zl(c.flights)} zł</td></tr>
+        <tr><td>${airlineMark(t)} Loty w obie strony<span class="sub">${esc([...t.flights.filter(Boolean), carrierOf(t)].join(", "))}, tylko bagaż podręczny pod siedzenie${priceNote(t) ? `; ${priceNote(t)}` : ""}</span></td><td>${zl(c.flights)} zł</td></tr>
         <tr><td>Dojazd z domu na lotnisko i z powrotem<span class="sub">${a.mode === "car" ? "autem: " : ""}${esc(a.detail)}</span></td><td>${zl(c.access)} zł</td></tr>
         ${tr ? `<tr><td>Lotnisko ↔ centrum, w obie strony<span class="sub">${esc(tr.how)}, ${tr.minutes} min</span></td><td>${zl(c.transfer)} zł</td></tr>` : ""}
         <tr class="sum"><td>Razem bez hotelu</td><td>${zl(c.total)} zł</td></tr>

@@ -1,7 +1,7 @@
 /* Service worker: installable app, works offline with the last scan, shows push notifications.
    Network first for everything of our own (a new scan or fix shows up at once), cache as a fallback.
    Bump VERSION when the shell list changes. */
-const VERSION = "city-break-v2";
+const VERSION = "city-break-v3";
 const SHELL = ["./", "./index.html", "./style.css", "./app.js", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
