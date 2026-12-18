@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:51",
+ "generated_at": "2026-12-18T23:02",
  "windows": [
   {
    "from": "2026-12-19",
@@ -865,7 +865,8 @@
    "lat": 51.8747,
    "lon": -0.368333,
    "from": [
-    "KRK"
+    "KRK",
+    "KTW"
    ]
   },
   "MAD": {
@@ -1206,6 +1207,15 @@
    "country": "GB",
    "lat": 51.156807,
    "lon": -0.161863,
+   "from": [
+    "KRK"
+   ]
+  },
+  "CDG": {
+   "name": "Charles de Gaulle Airport",
+   "country": "Francja",
+   "lat": 49.003197,
+   "lon": 2.567023,
    "from": [
     "KRK"
    ]
@@ -2601,9 +2611,9 @@
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 0.41,
+   "vs_median": 0.42,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -3209,64 +3219,6 @@
    ]
   },
   {
-   "id": "KTW-NAP-202701151820-202701170915",
-   "carrier": "Ryanair",
-   "origin": "KTW",
-   "origin_name": "Katowice-Pyrzowice",
-   "dest": "NAP",
-   "city": "Neapol",
-   "country": "Włochy",
-   "out_dep": "2027-01-15T18:20:00",
-   "out_arr": "2027-01-15T20:25:00",
-   "in_dep": "2027-01-17T09:15:00",
-   "in_arr": "2027-01-17T11:20:00",
-   "flights": [
-    "FR3148",
-    "FR3149"
-   ],
-   "price_flights": 226.7,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 83.16,
-     "per_person": 0.0,
-     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
-     "leave_home": "2027-01-15T16:25:00",
-     "back_home": "2027-01-17T12:30:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 41.58,
-   "access_detail": "paliwo 34 zł + parking 2 doby 49 zł",
-   "leave_home": "2027-01-15T16:25:00",
-   "back_home": "2027-01-17T12:30:00",
-   "transfer": {
-    "pp": 44.46,
-    "minutes": 20,
-    "how": "Autobus Alibus z lotniska na Piazza Garibaldi i do portu",
-    "target_city": "Neapol"
-   },
-   "total": 312.74,
-   "nights": 2,
-   "hours_on_site": 34.4,
-   "leave_centre": "2027-01-17T07:40:00",
-   "window": {
-    "from": "2027-01-16",
-    "to": "2027-01-17",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-15",
-   "check_out": "2027-01-17",
-   "price_source": "ryanair",
-   "median_flights": 369.02,
-   "median_n": 14,
-   "vs_median": 0.61,
-   "pearl": true,
-   "not_pearl_because": []
-  },
-  {
    "id": "KRK-GOT-202702061755-202702071935",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -3333,6 +3285,64 @@
    "not_pearl_because": [
     "za krótko na miejscu"
    ]
+  },
+  {
+   "id": "KTW-NAP-202701151820-202701170915",
+   "carrier": "Ryanair",
+   "origin": "KTW",
+   "origin_name": "Katowice-Pyrzowice",
+   "dest": "NAP",
+   "city": "Neapol",
+   "country": "Włochy",
+   "out_dep": "2027-01-15T18:20:00",
+   "out_arr": "2027-01-15T20:25:00",
+   "in_dep": "2027-01-17T09:15:00",
+   "in_arr": "2027-01-17T11:20:00",
+   "flights": [
+    "FR3148",
+    "FR3149"
+   ],
+   "price_flights": 231.15,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 83.16,
+     "per_person": 0.0,
+     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
+     "leave_home": "2027-01-15T16:25:00",
+     "back_home": "2027-01-17T12:30:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 41.58,
+   "access_detail": "paliwo 34 zł + parking 2 doby 49 zł",
+   "leave_home": "2027-01-15T16:25:00",
+   "back_home": "2027-01-17T12:30:00",
+   "transfer": {
+    "pp": 44.46,
+    "minutes": 20,
+    "how": "Autobus Alibus z lotniska na Piazza Garibaldi i do portu",
+    "target_city": "Neapol"
+   },
+   "total": 317.19,
+   "nights": 2,
+   "hours_on_site": 34.4,
+   "leave_centre": "2027-01-17T07:40:00",
+   "window": {
+    "from": "2027-01-16",
+    "to": "2027-01-17",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-15",
+   "check_out": "2027-01-17",
+   "price_source": "ryanair",
+   "median_flights": 369.02,
+   "median_n": 14,
+   "vs_median": 0.63,
+   "pearl": true,
+   "not_pearl_because": []
   },
   {
    "id": "KRK-BGY-202703062010-202703070820",
@@ -4036,9 +4046,9 @@
    "check_in": "2027-02-26",
    "check_out": "2027-02-28",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.61,
+   "vs_median": 0.6,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -4104,9 +4114,9 @@
    "check_in": "2027-01-16",
    "check_out": "2027-01-17",
    "price_source": "ryanair",
-   "median_flights": 544.83,
+   "median_flights": 549.28,
    "median_n": 5,
-   "vs_median": 0.42,
+   "vs_median": 0.41,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -5565,9 +5575,9 @@
    "check_in": "2027-01-22",
    "check_out": "2027-01-24",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.7,
+   "vs_median": 0.69,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -6073,9 +6083,9 @@
    "check_in": "2027-02-06",
    "check_out": "2027-02-07",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.71,
+   "vs_median": 0.7,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -6371,9 +6381,9 @@
    "check_in": "2027-01-29",
    "check_out": "2027-01-31",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.72,
+   "vs_median": 0.71,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -6660,9 +6670,9 @@
    "check_in": "2027-03-06",
    "check_out": "2027-03-07",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 0.6,
+   "vs_median": 0.61,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu"
@@ -6736,13 +6746,12 @@
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
    "vs_median": 0.75,
    "pearl": false,
    "not_pearl_because": [
-    "za krótko na miejscu",
-    "zwykła cena"
+    "za krótko na miejscu"
    ]
   },
   {
@@ -6881,13 +6890,12 @@
    "check_in": "2027-03-05",
    "check_out": "2027-03-07",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.76,
+   "vs_median": 0.75,
    "pearl": false,
    "not_pearl_because": [
-    "za krótko na miejscu",
-    "zwykła cena"
+    "za krótko na miejscu"
    ]
   },
   {
@@ -7094,9 +7102,9 @@
    "check_in": "2027-01-15",
    "check_out": "2027-01-17",
    "price_source": "ryanair",
-   "median_flights": 544.83,
+   "median_flights": 549.28,
    "median_n": 5,
-   "vs_median": 0.51,
+   "vs_median": 0.5,
    "pearl": true,
    "not_pearl_because": []
   },
@@ -7808,9 +7816,9 @@
    "check_in": "2027-01-23",
    "check_out": "2027-01-24",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.8,
+   "vs_median": 0.79,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu",
@@ -8077,9 +8085,9 @@
    "check_out": "2027-02-07",
    "price_source": "live",
    "price_checked": "2026-12-18",
-   "median_flights": 458.0,
-   "median_n": 3,
-   "vs_median": 0.78,
+   "median_flights": 453.0,
+   "median_n": 4,
+   "vs_median": 0.79,
    "pearl": false,
    "not_pearl_because": [
     "zwykła cena"
@@ -8153,7 +8161,7 @@
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
    "price_source": "ryanair",
-   "median_flights": 625.2,
+   "median_flights": 627.42,
    "median_n": 6,
    "vs_median": 0.46,
    "pearl": false,
@@ -8856,9 +8864,9 @@
    "check_in": "2027-03-06",
    "check_out": "2027-03-07",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.84,
+   "vs_median": 0.83,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu",
@@ -9419,9 +9427,9 @@
    "check_in": "2027-01-30",
    "check_out": "2027-01-31",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.87,
+   "vs_median": 0.86,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu",
@@ -9789,9 +9797,9 @@
    "check_in": "2027-02-05",
    "check_out": "2027-02-07",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 0.88,
+   "vs_median": 0.87,
    "pearl": false,
    "not_pearl_because": [
     "za krótko na miejscu",
@@ -10603,7 +10611,7 @@
    "check_in": "2027-02-06",
    "check_out": "2027-02-07",
    "price_source": "ryanair",
-   "median_flights": 625.2,
+   "median_flights": 627.42,
    "median_n": 6,
    "vs_median": 0.51,
    "pearl": false,
@@ -11416,13 +11424,14 @@
    "check_in": "2027-02-06",
    "check_out": "2027-02-07",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 0.74,
+   "vs_median": 0.75,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "za krótko na miejscu"
+    "za krótko na miejscu",
+    "zwykła cena"
    ]
   },
   {
@@ -11554,9 +11563,9 @@
    "check_in": "2027-02-27",
    "check_out": "2027-02-28",
    "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 0.42,
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 0.41,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -11692,7 +11701,7 @@
    "check_in": "2027-01-09",
    "check_out": "2027-01-10",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
    "vs_median": 0.71,
    "pearl": false,
@@ -11992,83 +12001,6 @@
    "median_flights": 431.26,
    "median_n": 16,
    "vs_median": 0.77,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-CPH-202701152310-202701171440",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "CPH",
-   "city": "Copenhagen",
-   "country": "Dania",
-   "out_dep": "2027-01-15T23:10:00",
-   "out_arr": "2027-01-16T00:55:00",
-   "in_dep": "2027-01-17T14:40:00",
-   "in_arr": "2027-01-17T16:15:00",
-   "flights": [
-    "FR2763",
-    "FR2725"
-   ],
-   "price_flights": 351.02,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-15T20:40:00",
-     "back_home": "2027-01-17T18:00:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-15T19:45:00",
-     "back_home": "2027-01-17T18:55:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 73.98,
-     "detail": "autobus FlixBus 20:55 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2027-01-15T20:25:00",
-     "back_home": "2027-01-17T20:10:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 73.98,
-   "access_detail": "autobus FlixBus 20:55 z Katowic, powrót 18:40 z lotniska",
-   "leave_home": "2027-01-15T20:25:00",
-   "back_home": "2027-01-17T20:10:00",
-   "transfer": {
-    "pp": 35.7,
-    "minutes": 15,
-    "how": "Metro M2 z lotniska do Kongens Nytorv (bilet 3 strefy)",
-    "target_city": "Kopenhaga"
-   },
-   "total": 460.7,
-   "nights": 2,
-   "hours_on_site": 35.5,
-   "leave_centre": "2027-01-17T13:10:00",
-   "window": {
-    "from": "2027-01-16",
-    "to": "2027-01-17",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-15",
-   "check_out": "2027-01-17",
-   "price_source": "ryanair",
-   "median_flights": 308.98,
-   "median_n": 24,
-   "vs_median": 1.14,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -12816,6 +12748,83 @@
    ]
   },
   {
+   "id": "KRK-CPH-202701152310-202701171440",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "CPH",
+   "city": "Copenhagen",
+   "country": "Dania",
+   "out_dep": "2027-01-15T23:10:00",
+   "out_arr": "2027-01-16T00:55:00",
+   "in_dep": "2027-01-17T14:40:00",
+   "in_arr": "2027-01-17T16:15:00",
+   "flights": [
+    "FR2763",
+    "FR2725"
+   ],
+   "price_flights": 359.92,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-15T20:40:00",
+     "back_home": "2027-01-17T18:00:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-01-15T19:45:00",
+     "back_home": "2027-01-17T18:55:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 73.98,
+     "detail": "autobus FlixBus 20:55 z Katowic, powrót 18:40 z lotniska",
+     "leave_home": "2027-01-15T20:25:00",
+     "back_home": "2027-01-17T20:10:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 73.98,
+   "access_detail": "autobus FlixBus 20:55 z Katowic, powrót 18:40 z lotniska",
+   "leave_home": "2027-01-15T20:25:00",
+   "back_home": "2027-01-17T20:10:00",
+   "transfer": {
+    "pp": 35.7,
+    "minutes": 15,
+    "how": "Metro M2 z lotniska do Kongens Nytorv (bilet 3 strefy)",
+    "target_city": "Kopenhaga"
+   },
+   "total": 469.6,
+   "nights": 2,
+   "hours_on_site": 35.5,
+   "leave_centre": "2027-01-17T13:10:00",
+   "window": {
+    "from": "2027-01-16",
+    "to": "2027-01-17",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-15",
+   "check_out": "2027-01-17",
+   "price_source": "ryanair",
+   "median_flights": 308.98,
+   "median_n": 24,
+   "vs_median": 1.16,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-FMM-202702131510-202702141415",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -13165,9 +13174,9 @@
    "check_out": "2026-12-26",
    "price_source": "live",
    "price_checked": "2026-12-18",
-   "median_flights": 458.0,
-   "median_n": 3,
-   "vs_median": 1.0,
+   "median_flights": 453.0,
+   "median_n": 4,
+   "vs_median": 1.01,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -13527,9 +13536,9 @@
    "check_in": "2027-01-16",
    "check_out": "2027-01-17",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 1.0,
+   "vs_median": 0.99,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -14212,76 +14221,6 @@
    ]
   },
   {
-   "id": "KRK-SNN-202702061625-202702071725",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SNN",
-   "city": "Shannon",
-   "country": "Irlandia",
-   "out_dep": "2027-02-06T16:25:00",
-   "out_arr": "2027-02-06T18:40:00",
-   "in_dep": "2027-02-07T17:25:00",
-   "in_arr": "2027-02-07T21:30:00",
-   "flights": [
-    "FR3326",
-    "FR3327"
-   ],
-   "price_flights": 351.22,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-02-06T13:55:00",
-     "back_home": "2027-02-07T23:15:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 69.98,
-     "detail": "autobus FlixBus 12:40 z Katowic, powrót 22:25 z lotniska",
-     "leave_home": "2027-02-06T12:10:00",
-     "back_home": "2027-02-07T23:45:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 12:40 z Katowic, powrót 22:25 z lotniska",
-   "leave_home": "2027-02-06T12:10:00",
-   "back_home": "2027-02-07T23:45:00",
-   "transfer": {
-    "pp": 60.48,
-    "minutes": 40,
-    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
-    "target_city": "Limerick"
-   },
-   "total": 481.68,
-   "nights": 1,
-   "hours_on_site": 19.7,
-   "leave_centre": "2027-02-07T15:30:00",
-   "window": {
-    "from": "2027-02-06",
-    "to": "2027-02-07",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-02-06",
-   "check_out": "2027-02-07",
-   "price_source": "ryanair",
-   "median_flights": 387.8,
-   "median_n": 18,
-   "vs_median": 0.91,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-LPL-202701231005-202701241205",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -14349,7 +14288,7 @@
    "check_in": "2027-01-23",
    "check_out": "2027-01-24",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
    "vs_median": 0.81,
    "pearl": false,
@@ -15468,6 +15407,76 @@
    ]
   },
   {
+   "id": "KRK-SNN-202702061625-202702071725",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "SNN",
+   "city": "Shannon",
+   "country": "Irlandia",
+   "out_dep": "2027-02-06T16:25:00",
+   "out_arr": "2027-02-06T18:40:00",
+   "in_dep": "2027-02-07T17:25:00",
+   "in_arr": "2027-02-07T21:30:00",
+   "flights": [
+    "FR3326",
+    "FR3327"
+   ],
+   "price_flights": 364.56,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-02-06T13:55:00",
+     "back_home": "2027-02-07T23:15:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 69.98,
+     "detail": "autobus FlixBus 12:40 z Katowic, powrót 22:25 z lotniska",
+     "leave_home": "2027-02-06T12:10:00",
+     "back_home": "2027-02-07T23:45:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 69.98,
+   "access_detail": "autobus FlixBus 12:40 z Katowic, powrót 22:25 z lotniska",
+   "leave_home": "2027-02-06T12:10:00",
+   "back_home": "2027-02-07T23:45:00",
+   "transfer": {
+    "pp": 60.48,
+    "minutes": 40,
+    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
+    "target_city": "Limerick"
+   },
+   "total": 495.02,
+   "nights": 1,
+   "hours_on_site": 19.7,
+   "leave_centre": "2027-02-07T15:30:00",
+   "window": {
+    "from": "2027-02-06",
+    "to": "2027-02-07",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-02-06",
+   "check_out": "2027-02-07",
+   "price_source": "ryanair",
+   "median_flights": 387.8,
+   "median_n": 18,
+   "vs_median": 0.94,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-CIA-202702121915-202702140620",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -15606,84 +15615,6 @@
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-EMA-202701091110-202701100700",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "EMA",
-   "city": "East Midlands",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-01-09T11:10:00",
-   "out_arr": "2027-01-09T12:50:00",
-   "in_dep": "2027-01-10T07:00:00",
-   "in_arr": "2027-01-10T10:30:00",
-   "flights": [
-    "FR1725",
-    "FR1724"
-   ],
-   "price_flights": 350.45,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-09T08:40:00",
-     "back_home": "2027-01-10T12:15:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-09T07:45:00",
-     "back_home": "2027-01-10T13:10:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 113.98,
-     "detail": "autobus FlixBus 08:45 z Katowic, powrót 11:55 z lotniska",
-     "leave_home": "2027-01-09T08:15:00",
-     "back_home": "2027-01-10T13:20:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2027-01-09T07:45:00",
-   "back_home": "2027-01-10T13:10:00",
-   "transfer": {
-    "pp": 56.22,
-    "minutes": 40,
-    "how": "Autobus Skylink Nottingham z lotniska do centrum",
-    "target_city": "Nottingham"
-   },
-   "total": 496.67,
-   "nights": 1,
-   "hours_on_site": 15.1,
-   "leave_centre": "2027-01-10T05:05:00",
-   "window": {
-    "from": "2027-01-09",
-    "to": "2027-01-10",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-09",
-   "check_out": "2027-01-10",
-   "price_source": "ryanair",
-   "median_flights": 350.11,
-   "median_n": 22,
-   "vs_median": 1.0,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -16076,6 +16007,65 @@
    ]
   },
   {
+   "id": "KTW-DTM-202612311805-202701022025",
+   "carrier": "Wizz Air",
+   "origin": "KTW",
+   "origin_name": "Katowice-Pyrzowice",
+   "dest": "DTM",
+   "city": "Dortmund",
+   "country": "Niemcy",
+   "out_dep": "2026-12-31T18:05:00",
+   "out_arr": "2026-12-31T19:50:00",
+   "in_dep": "2027-01-02T20:25:00",
+   "in_arr": "2027-01-02T22:00:00",
+   "flights": [
+    "W61095",
+    "W61096"
+   ],
+   "price_flights": 448.0,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 103.16,
+     "per_person": 0.0,
+     "detail": "paliwo 34 zł + parking 3 doby 69 zł",
+     "leave_home": "2026-12-31T16:10:00",
+     "back_home": "2027-01-02T23:10:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 51.58,
+   "access_detail": "paliwo 34 zł + parking 3 doby 69 zł",
+   "leave_home": "2026-12-31T16:10:00",
+   "back_home": "2027-01-02T23:10:00",
+   "transfer": null,
+   "total": 499.58,
+   "nights": 2,
+   "hours_on_site": 46.9,
+   "leave_centre": "2027-01-02T19:10:00",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03",
+    "long": true,
+    "holidays": [
+     "Nowy Rok"
+    ]
+   },
+   "check_in": "2026-12-31",
+   "check_out": "2027-01-02",
+   "price_source": "live",
+   "price_checked": "2026-12-18",
+   "median_flights": 453.0,
+   "median_n": 4,
+   "vs_median": 0.99,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-CIA-202702271935-202702280620",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -16151,6 +16141,83 @@
     "za drogo",
     "za krótko na miejscu",
     "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-LTN-202701292130-202701310840",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "LTN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-01-29T21:30:00",
+   "out_arr": "2027-01-29T23:05:00",
+   "in_dep": "2027-01-31T08:40:00",
+   "in_arr": "2027-01-31T12:05:00",
+   "flights": [
+    "FR1812",
+    "FR1813"
+   ],
+   "price_flights": 323.83,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-29T19:00:00",
+     "back_home": "2027-01-31T13:50:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-01-29T18:05:00",
+     "back_home": "2027-01-31T14:45:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 73.98,
+     "detail": "autobus FlixBus 19:15 z Katowic, powrót 15:20 z lotniska",
+     "leave_home": "2027-01-29T18:45:00",
+     "back_home": "2027-01-31T16:45:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 73.98,
+   "access_detail": "autobus FlixBus 19:15 z Katowic, powrót 15:20 z lotniska",
+   "leave_home": "2027-01-29T18:45:00",
+   "back_home": "2027-01-31T16:45:00",
+   "transfer": {
+    "pp": 106.1,
+    "minutes": 70,
+    "how": "Autobus Easybus/National Express/Green Line z Luton do centrum (pociąg: ok. 40 min, ale ok. £19-20)",
+    "target_city": "Londyn"
+   },
+   "total": 503.91,
+   "nights": 2,
+   "hours_on_site": 29.5,
+   "leave_centre": "2027-01-31T06:15:00",
+   "window": {
+    "from": "2027-01-30",
+    "to": "2027-01-31",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-29",
+   "check_out": "2027-01-31",
+   "price_source": "ryanair",
+   "median_flights": 518.47,
+   "median_n": 26,
+   "vs_median": 0.62,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu"
    ]
   },
   {
@@ -16379,6 +16446,84 @@
    "median_flights": 364.9,
    "median_n": 16,
    "vs_median": 1.12,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-EMA-202701091110-202701100700",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "EMA",
+   "city": "East Midlands",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-01-09T11:10:00",
+   "out_arr": "2027-01-09T12:50:00",
+   "in_dep": "2027-01-10T07:00:00",
+   "in_arr": "2027-01-10T10:30:00",
+   "flights": [
+    "FR1725",
+    "FR1724"
+   ],
+   "price_flights": 359.35,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-09T08:40:00",
+     "back_home": "2027-01-10T12:15:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-01-09T07:45:00",
+     "back_home": "2027-01-10T13:10:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 113.98,
+     "detail": "autobus FlixBus 08:45 z Katowic, powrót 11:55 z lotniska",
+     "leave_home": "2027-01-09T08:15:00",
+     "back_home": "2027-01-10T13:20:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2027-01-09T07:45:00",
+   "back_home": "2027-01-10T13:10:00",
+   "transfer": {
+    "pp": 56.22,
+    "minutes": 40,
+    "how": "Autobus Skylink Nottingham z lotniska do centrum",
+    "target_city": "Nottingham"
+   },
+   "total": 505.57,
+   "nights": 1,
+   "hours_on_site": 15.1,
+   "leave_centre": "2027-01-10T05:05:00",
+   "window": {
+    "from": "2027-01-09",
+    "to": "2027-01-10",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-09",
+   "check_out": "2027-01-10",
+   "price_source": "ryanair",
+   "median_flights": 354.56,
+   "median_n": 22,
+   "vs_median": 1.01,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -16699,83 +16844,6 @@
    "not_pearl_because": [
     "za drogo",
     "brak porównania"
-   ]
-  },
-  {
-   "id": "KRK-LTN-202701292130-202701310840",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "LTN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-01-29T21:30:00",
-   "out_arr": "2027-01-29T23:05:00",
-   "in_dep": "2027-01-31T08:40:00",
-   "in_arr": "2027-01-31T12:05:00",
-   "flights": [
-    "FR1812",
-    "FR1813"
-   ],
-   "price_flights": 328.3,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-29T19:00:00",
-     "back_home": "2027-01-31T13:50:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-29T18:05:00",
-     "back_home": "2027-01-31T14:45:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 73.98,
-     "detail": "autobus FlixBus 19:15 z Katowic, powrót 15:20 z lotniska",
-     "leave_home": "2027-01-29T18:45:00",
-     "back_home": "2027-01-31T16:45:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 73.98,
-   "access_detail": "autobus FlixBus 19:15 z Katowic, powrót 15:20 z lotniska",
-   "leave_home": "2027-01-29T18:45:00",
-   "back_home": "2027-01-31T16:45:00",
-   "transfer": {
-    "pp": 106.1,
-    "minutes": 70,
-    "how": "Autobus Easybus/National Express/Green Line z Luton do centrum (pociąg: ok. 40 min, ale ok. £19-20)",
-    "target_city": "Londyn"
-   },
-   "total": 508.38,
-   "nights": 2,
-   "hours_on_site": 29.5,
-   "leave_centre": "2027-01-31T06:15:00",
-   "window": {
-    "from": "2027-01-30",
-    "to": "2027-01-31",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-29",
-   "check_out": "2027-01-31",
-   "price_source": "ryanair",
-   "median_flights": 518.47,
-   "median_n": 26,
-   "vs_median": 0.63,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu"
    ]
   },
   {
@@ -17537,9 +17605,9 @@
    "check_in": "2027-01-08",
    "check_out": "2027-01-10",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 1.06,
+   "vs_median": 1.05,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -18449,9 +18517,9 @@
    "check_out": "2026-12-27",
    "price_source": "live",
    "price_checked": "2026-12-18",
-   "median_flights": 458.0,
-   "median_n": 3,
-   "vs_median": 1.13,
+   "median_flights": 453.0,
+   "median_n": 4,
+   "vs_median": 1.14,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -18754,84 +18822,6 @@
    ]
   },
   {
-   "id": "KRK-BCN-202701300915-202701310625",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "BCN",
-   "city": "Barcelona",
-   "country": "Hiszpania",
-   "out_dep": "2027-01-30T09:15:00",
-   "out_arr": "2027-01-30T12:05:00",
-   "in_dep": "2027-01-31T06:25:00",
-   "in_arr": "2027-01-31T09:20:00",
-   "flights": [
-    "FR3050",
-    "FR3035"
-   ],
-   "price_flights": 401.99,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-30T06:45:00",
-     "back_home": "2027-01-31T11:05:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-30T05:50:00",
-     "back_home": "2027-01-31T12:00:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 69.98,
-     "detail": "autobus FlixBus 06:30 z Katowic, powrót 11:55 z lotniska",
-     "leave_home": "2027-01-30T06:00:00",
-     "back_home": "2027-01-31T13:20:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 06:30 z Katowic, powrót 11:55 z lotniska",
-   "leave_home": "2027-01-30T06:00:00",
-   "back_home": "2027-01-31T13:20:00",
-   "transfer": {
-    "pp": 68.92,
-    "minutes": 35,
-    "how": "Aerobús A1 (T1) lub A2 (T2) do Plaça Catalunya",
-    "target_city": "Barcelona"
-   },
-   "total": 540.89,
-   "nights": 1,
-   "hours_on_site": 15.4,
-   "leave_centre": "2027-01-31T04:35:00",
-   "window": {
-    "from": "2027-01-30",
-    "to": "2027-01-31",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-30",
-   "check_out": "2027-01-31",
-   "price_source": "ryanair",
-   "median_flights": 507.74,
-   "median_n": 22,
-   "vs_median": 0.79,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-CIA-202702130630-202702140620",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -19040,9 +19030,9 @@
    "check_in": "2027-02-26",
    "check_out": "2027-02-28",
    "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 0.55,
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 0.53,
    "pearl": false,
    "not_pearl_because": [
     "za drogo"
@@ -19795,9 +19785,9 @@
    "check_in": "2027-01-16",
    "check_out": "2027-01-17",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 0.94,
+   "vs_median": 0.95,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -20940,6 +20930,84 @@
    ]
   },
   {
+   "id": "KRK-LPL-202701301005-202701311205",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "LPL",
+   "city": "Liverpool",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-01-30T10:05:00",
+   "out_arr": "2027-01-30T11:50:00",
+   "in_dep": "2027-01-31T12:05:00",
+   "in_arr": "2027-01-31T15:40:00",
+   "flights": [
+    "FR6363",
+    "FR6360"
+   ],
+   "price_flights": 480.13,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-30T07:35:00",
+     "back_home": "2027-01-31T17:25:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-01-30T06:40:00",
+     "back_home": "2027-01-31T18:20:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 69.98,
+     "detail": "autobus FlixBus 07:40 z Katowic, powrót 18:40 z lotniska",
+     "leave_home": "2027-01-30T07:10:00",
+     "back_home": "2027-01-31T20:10:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 69.98,
+   "access_detail": "autobus FlixBus 07:40 z Katowic, powrót 18:40 z lotniska",
+   "leave_home": "2027-01-30T07:10:00",
+   "back_home": "2027-01-31T20:10:00",
+   "transfer": {
+    "pp": 21.22,
+    "minutes": 35,
+    "how": "Autobus Arriva 86A z lotniska do Liverpool ONE",
+    "target_city": "Liverpool"
+   },
+   "total": 571.33,
+   "nights": 1,
+   "hours_on_site": 21.3,
+   "leave_centre": "2027-01-31T10:15:00",
+   "window": {
+    "from": "2027-01-30",
+    "to": "2027-01-31",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-30",
+   "check_out": "2027-01-31",
+   "price_source": "ryanair",
+   "median_flights": 480.13,
+   "median_n": 13,
+   "vs_median": 1.0,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-TRF-202703060615-202703071445",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -21074,84 +21142,6 @@
    "median_flights": 341.41,
    "median_n": 30,
    "vs_median": 1.54,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-LPL-202701301005-202701311205",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "LPL",
-   "city": "Liverpool",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-01-30T10:05:00",
-   "out_arr": "2027-01-30T11:50:00",
-   "in_dep": "2027-01-31T12:05:00",
-   "in_arr": "2027-01-31T15:40:00",
-   "flights": [
-    "FR6363",
-    "FR6360"
-   ],
-   "price_flights": 484.6,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-30T07:35:00",
-     "back_home": "2027-01-31T17:25:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-30T06:40:00",
-     "back_home": "2027-01-31T18:20:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 69.98,
-     "detail": "autobus FlixBus 07:40 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2027-01-30T07:10:00",
-     "back_home": "2027-01-31T20:10:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 07:40 z Katowic, powrót 18:40 z lotniska",
-   "leave_home": "2027-01-30T07:10:00",
-   "back_home": "2027-01-31T20:10:00",
-   "transfer": {
-    "pp": 21.22,
-    "minutes": 35,
-    "how": "Autobus Arriva 86A z lotniska do Liverpool ONE",
-    "target_city": "Liverpool"
-   },
-   "total": 575.8,
-   "nights": 1,
-   "hours_on_site": 21.3,
-   "leave_centre": "2027-01-31T10:15:00",
-   "window": {
-    "from": "2027-01-30",
-    "to": "2027-01-31",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-30",
-   "check_out": "2027-01-31",
-   "price_source": "ryanair",
-   "median_flights": 484.6,
-   "median_n": 13,
-   "vs_median": 1.0,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -21447,6 +21437,80 @@
    ]
   },
   {
+   "id": "KRK-GOT-202612261755-202612271935",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "GOT",
+   "city": "Gothenburg",
+   "country": "Szwecja",
+   "out_dep": "2026-12-26T17:55:00",
+   "out_arr": "2026-12-26T19:50:00",
+   "in_dep": "2026-12-27T19:35:00",
+   "in_arr": "2026-12-27T21:20:00",
+   "flights": [
+    "FR4010",
+    "FR4011"
+   ],
+   "price_flights": 387.6,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T15:25:00",
+     "back_home": "2026-12-27T23:05:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 127.98,
+     "detail": "autobus FlixBus 12:40 z Katowic, powrót 21:55 z lotniska",
+     "leave_home": "2026-12-26T12:10:00",
+     "back_home": "2026-12-27T23:25:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T15:25:00",
+   "back_home": "2026-12-27T23:05:00",
+   "transfer": {
+    "pp": 93.7,
+    "minutes": 30,
+    "how": "Autobus Flygbussarna do centrum (Korsvägen / dworzec)",
+    "target_city": "Göteborg"
+   },
+   "total": 583.6,
+   "nights": 1,
+   "hours_on_site": 21.1,
+   "leave_centre": "2026-12-27T17:50:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "price_source": "ryanair",
+   "median_flights": 240.66,
+   "median_n": 12,
+   "vs_median": 1.61,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KTW-STN-202612260735-202612270615",
    "carrier": "Ryanair",
    "origin": "KTW",
@@ -21590,80 +21654,6 @@
    "median_flights": 341.41,
    "median_n": 30,
    "vs_median": 1.41,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-GOT-202612261755-202612271935",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "GOT",
-   "city": "Gothenburg",
-   "country": "Szwecja",
-   "out_dep": "2026-12-26T17:55:00",
-   "out_arr": "2026-12-26T19:50:00",
-   "in_dep": "2026-12-27T19:35:00",
-   "in_arr": "2026-12-27T21:20:00",
-   "flights": [
-    "FR4010",
-    "FR4011"
-   ],
-   "price_flights": 392.07,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T15:25:00",
-     "back_home": "2026-12-27T23:05:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 127.98,
-     "detail": "autobus FlixBus 12:40 z Katowic, powrót 21:55 z lotniska",
-     "leave_home": "2026-12-26T12:10:00",
-     "back_home": "2026-12-27T23:25:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T15:25:00",
-   "back_home": "2026-12-27T23:05:00",
-   "transfer": {
-    "pp": 93.7,
-    "minutes": 30,
-    "how": "Autobus Flygbussarna do centrum (Korsvägen / dworzec)",
-    "target_city": "Göteborg"
-   },
-   "total": 588.07,
-   "nights": 1,
-   "hours_on_site": 21.1,
-   "leave_centre": "2026-12-27T17:50:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "price_source": "ryanair",
-   "median_flights": 240.66,
-   "median_n": 12,
-   "vs_median": 1.63,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -22407,88 +22397,6 @@
    ]
   },
   {
-   "id": "KRK-ARN-202612260810-202612271410",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "ARN",
-   "city": "Sztokholm",
-   "country": "Szwecja",
-   "out_dep": "2026-12-26T08:10:00",
-   "out_arr": "2026-12-26T10:15:00",
-   "in_dep": "2026-12-27T14:10:00",
-   "in_arr": "2026-12-27T16:10:00",
-   "flights": [
-    "FR4627",
-    "FR4626"
-   ],
-   "price_flights": 404.58,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T05:40:00",
-     "back_home": "2026-12-27T17:55:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T04:45:00",
-     "back_home": "2026-12-27T18:50:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 142.98,
-     "detail": "autobus FlixBus 05:15 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2026-12-26T04:45:00",
-     "back_home": "2026-12-27T20:10:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T04:45:00",
-   "back_home": "2026-12-27T18:50:00",
-   "transfer": {
-    "pp": 101.58,
-    "minutes": 40,
-    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
-    "target_city": "Sztokholm"
-   },
-   "total": 596.16,
-   "nights": 1,
-   "hours_on_site": 24.8,
-   "leave_centre": "2026-12-27T12:15:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "price_source": "ryanair",
-   "median_flights": 326.48,
-   "median_n": 19,
-   "vs_median": 1.24,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-NAP-202612240710-202612260940",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -23142,9 +23050,9 @@
    "check_in": "2027-02-13",
    "check_out": "2027-02-14",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 1.06,
+   "vs_median": 1.07,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -23448,6 +23356,84 @@
    ]
   },
   {
+   "id": "KRK-LTN-202701300955-202701310840",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "LTN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-01-30T09:55:00",
+   "out_arr": "2027-01-30T11:30:00",
+   "in_dep": "2027-01-31T08:40:00",
+   "in_arr": "2027-01-31T12:05:00",
+   "flights": [
+    "FR2350",
+    "FR1813"
+   ],
+   "price_flights": 435.01,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-30T07:25:00",
+     "back_home": "2027-01-31T13:50:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-01-30T06:30:00",
+     "back_home": "2027-01-31T14:45:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 73.98,
+     "detail": "autobus FlixBus 07:40 z Katowic, powrót 15:20 z lotniska",
+     "leave_home": "2027-01-30T07:10:00",
+     "back_home": "2027-01-31T16:45:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 73.98,
+   "access_detail": "autobus FlixBus 07:40 z Katowic, powrót 15:20 z lotniska",
+   "leave_home": "2027-01-30T07:10:00",
+   "back_home": "2027-01-31T16:45:00",
+   "transfer": {
+    "pp": 106.1,
+    "minutes": 70,
+    "how": "Autobus Easybus/National Express/Green Line z Luton do centrum (pociąg: ok. 40 min, ale ok. £19-20)",
+    "target_city": "Londyn"
+   },
+   "total": 615.09,
+   "nights": 1,
+   "hours_on_site": 17.1,
+   "leave_centre": "2027-01-31T06:15:00",
+   "window": {
+    "from": "2027-01-30",
+    "to": "2027-01-31",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-30",
+   "check_out": "2027-01-31",
+   "price_source": "ryanair",
+   "median_flights": 518.47,
+   "median_n": 26,
+   "vs_median": 0.84,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-LTN-202703051830-202703070840",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -23724,84 +23710,6 @@
    "median_flights": 618.21,
    "median_n": 18,
    "vs_median": 0.82,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-LTN-202701300955-202701310840",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "LTN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-01-30T09:55:00",
-   "out_arr": "2027-01-30T11:30:00",
-   "in_dep": "2027-01-31T08:40:00",
-   "in_arr": "2027-01-31T12:05:00",
-   "flights": [
-    "FR2350",
-    "FR1813"
-   ],
-   "price_flights": 439.48,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-30T07:25:00",
-     "back_home": "2027-01-31T13:50:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-30T06:30:00",
-     "back_home": "2027-01-31T14:45:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 73.98,
-     "detail": "autobus FlixBus 07:40 z Katowic, powrót 15:20 z lotniska",
-     "leave_home": "2027-01-30T07:10:00",
-     "back_home": "2027-01-31T16:45:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 73.98,
-   "access_detail": "autobus FlixBus 07:40 z Katowic, powrót 15:20 z lotniska",
-   "leave_home": "2027-01-30T07:10:00",
-   "back_home": "2027-01-31T16:45:00",
-   "transfer": {
-    "pp": 106.1,
-    "minutes": 70,
-    "how": "Autobus Easybus/National Express/Green Line z Luton do centrum (pociąg: ok. 40 min, ale ok. £19-20)",
-    "target_city": "Londyn"
-   },
-   "total": 619.56,
-   "nights": 1,
-   "hours_on_site": 17.1,
-   "leave_centre": "2027-01-31T06:15:00",
-   "window": {
-    "from": "2027-01-30",
-    "to": "2027-01-31",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-30",
-   "check_out": "2027-01-31",
-   "price_source": "ryanair",
-   "median_flights": 518.47,
-   "median_n": 26,
-   "vs_median": 0.85,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -24614,22 +24522,22 @@
    ]
   },
   {
-   "id": "KRK-BOH-202612261420-202612271315",
+   "id": "KRK-BCN-202701300915-202701311755",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "BOH",
-   "city": "Bournemouth",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-26T14:20:00",
-   "out_arr": "2026-12-26T16:00:00",
-   "in_dep": "2026-12-27T13:15:00",
-   "in_arr": "2026-12-27T16:45:00",
+   "dest": "BCN",
+   "city": "Barcelona",
+   "country": "Hiszpania",
+   "out_dep": "2027-01-30T09:15:00",
+   "out_arr": "2027-01-30T12:05:00",
+   "in_dep": "2027-01-31T17:55:00",
+   "in_arr": "2027-01-31T20:50:00",
    "flights": [
-    "FR5724",
-    "FR5523"
+    "FR3050",
+    "FR3049"
    ],
-   "price_flights": 489.31,
+   "price_flights": 494.52,
    "scanned_for": 2,
    "access": [
     {
@@ -24637,57 +24545,53 @@
      "fixed": 204.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T11:50:00",
-     "back_home": "2026-12-27T18:30:00"
+     "leave_home": "2027-01-30T06:45:00",
+     "back_home": "2027-01-31T22:35:00"
     },
     {
      "mode": "public",
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T10:55:00",
-     "back_home": "2026-12-27T19:25:00"
+     "leave_home": "2027-01-30T05:50:00",
+     "back_home": "2027-01-31T23:30:00"
     },
     {
      "mode": "bus",
      "fixed": 0.0,
-     "per_person": 142.98,
-     "detail": "autobus FlixBus 09:20 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2026-12-26T08:50:00",
-     "back_home": "2026-12-27T20:10:00"
+     "per_person": 69.98,
+     "detail": "autobus FlixBus 06:30 z Katowic, powrót 21:55 z lotniska",
+     "leave_home": "2027-01-30T06:00:00",
+     "back_home": "2027-01-31T23:25:00"
     }
    ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T10:55:00",
-   "back_home": "2026-12-27T19:25:00",
+   "access_mode": "bus",
+   "access_cost": 69.98,
+   "access_detail": "autobus FlixBus 06:30 z Katowic, powrót 21:55 z lotniska",
+   "leave_home": "2027-01-30T06:00:00",
+   "back_home": "2027-01-31T23:25:00",
    "transfer": {
-    "pp": 53.04,
+    "pp": 68.92,
     "minutes": 35,
-    "how": "Autobus z lotniska w Christchurch do centrum Bournemouth (szacunek)",
-    "target_city": "Bournemouth"
+    "how": "Aerobús A1 (T1) lub A2 (T2) do Plaça Catalunya",
+    "target_city": "Barcelona"
    },
-   "total": 632.35,
+   "total": 633.42,
    "nights": 1,
-   "hours_on_site": 18.3,
-   "leave_centre": "2026-12-27T11:25:00",
+   "hours_on_site": 26.9,
+   "leave_centre": "2027-01-31T16:05:00",
    "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
+    "from": "2027-01-30",
+    "to": "2027-01-31",
+    "long": false,
+    "holidays": []
    },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
+   "check_in": "2027-01-30",
+   "check_out": "2027-01-31",
    "price_source": "ryanair",
-   "median_flights": 625.2,
-   "median_n": 6,
-   "vs_median": 0.78,
+   "median_flights": 507.74,
+   "median_n": 22,
+   "vs_median": 0.97,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -24928,6 +24832,88 @@
    ]
   },
   {
+   "id": "KRK-BOH-202612261420-202612271315",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "BOH",
+   "city": "Bournemouth",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-26T14:20:00",
+   "out_arr": "2026-12-26T16:00:00",
+   "in_dep": "2026-12-27T13:15:00",
+   "in_arr": "2026-12-27T16:45:00",
+   "flights": [
+    "FR5724",
+    "FR5523"
+   ],
+   "price_flights": 493.76,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T11:50:00",
+     "back_home": "2026-12-27T18:30:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T10:55:00",
+     "back_home": "2026-12-27T19:25:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 142.98,
+     "detail": "autobus FlixBus 09:20 z Katowic, powrót 18:40 z lotniska",
+     "leave_home": "2026-12-26T08:50:00",
+     "back_home": "2026-12-27T20:10:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T10:55:00",
+   "back_home": "2026-12-27T19:25:00",
+   "transfer": {
+    "pp": 53.04,
+    "minutes": 35,
+    "how": "Autobus z lotniska w Christchurch do centrum Bournemouth (szacunek)",
+    "target_city": "Bournemouth"
+   },
+   "total": 636.8,
+   "nights": 1,
+   "hours_on_site": 18.3,
+   "leave_centre": "2026-12-27T11:25:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "price_source": "ryanair",
+   "median_flights": 627.42,
+   "median_n": 6,
+   "vs_median": 0.79,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-EDI-202703061835-202703071610",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -24998,6 +24984,170 @@
    "median_flights": 488.42,
    "median_n": 3,
    "vs_median": 1.04,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-TRF-202612261120-202612271445",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "TRF",
+   "city": "Sandefjord",
+   "country": "Norwegia",
+   "out_dep": "2026-12-26T11:20:00",
+   "out_arr": "2026-12-26T13:30:00",
+   "in_dep": "2026-12-27T14:45:00",
+   "in_arr": "2026-12-27T16:50:00",
+   "flights": [
+    "FR6216",
+    "FR6217"
+   ],
+   "price_flights": 349.76,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T08:50:00",
+     "back_home": "2026-12-27T18:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T07:55:00",
+     "back_home": "2026-12-27T19:30:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 142.98,
+     "detail": "autobus FlixBus 08:45 z Katowic, powrót 18:40 z lotniska",
+     "leave_home": "2026-12-26T08:15:00",
+     "back_home": "2026-12-27T20:10:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T07:55:00",
+   "back_home": "2026-12-27T19:30:00",
+   "transfer": {
+    "pp": 200.66,
+    "minutes": 105,
+    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
+    "target_city": "Oslo"
+   },
+   "total": 640.42,
+   "nights": 1,
+   "hours_on_site": 19.9,
+   "leave_centre": "2026-12-27T11:45:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "price_source": "ryanair",
+   "median_flights": 320.17,
+   "median_n": 14,
+   "vs_median": 1.09,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-ARN-202612260810-202612271410",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "ARN",
+   "city": "Sztokholm",
+   "country": "Szwecja",
+   "out_dep": "2026-12-26T08:10:00",
+   "out_arr": "2026-12-26T10:15:00",
+   "in_dep": "2026-12-27T14:10:00",
+   "in_arr": "2026-12-27T16:10:00",
+   "flights": [
+    "FR4627",
+    "FR4626"
+   ],
+   "price_flights": 449.05,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T05:40:00",
+     "back_home": "2026-12-27T17:55:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T04:45:00",
+     "back_home": "2026-12-27T18:50:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 142.98,
+     "detail": "autobus FlixBus 05:15 z Katowic, powrót 18:40 z lotniska",
+     "leave_home": "2026-12-26T04:45:00",
+     "back_home": "2026-12-27T20:10:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-26T04:45:00",
+   "back_home": "2026-12-27T18:50:00",
+   "transfer": {
+    "pp": 101.58,
+    "minutes": 40,
+    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
+    "target_city": "Sztokholm"
+   },
+   "total": 640.63,
+   "nights": 1,
+   "hours_on_site": 24.8,
+   "leave_centre": "2026-12-27T12:15:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "price_source": "ryanair",
+   "median_flights": 326.48,
+   "median_n": 19,
+   "vs_median": 1.38,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25150,88 +25300,6 @@
    "median_flights": 416.23,
    "median_n": 24,
    "vs_median": 1.25,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-TRF-202612261120-202612271445",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "TRF",
-   "city": "Sandefjord",
-   "country": "Norwegia",
-   "out_dep": "2026-12-26T11:20:00",
-   "out_arr": "2026-12-26T13:30:00",
-   "in_dep": "2026-12-27T14:45:00",
-   "in_arr": "2026-12-27T16:50:00",
-   "flights": [
-    "FR6216",
-    "FR6217"
-   ],
-   "price_flights": 354.23,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T08:50:00",
-     "back_home": "2026-12-27T18:35:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T07:55:00",
-     "back_home": "2026-12-27T19:30:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 142.98,
-     "detail": "autobus FlixBus 08:45 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2026-12-26T08:15:00",
-     "back_home": "2026-12-27T20:10:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-26T07:55:00",
-   "back_home": "2026-12-27T19:30:00",
-   "transfer": {
-    "pp": 200.66,
-    "minutes": 105,
-    "how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)",
-    "target_city": "Oslo"
-   },
-   "total": 644.89,
-   "nights": 1,
-   "hours_on_site": 19.9,
-   "leave_centre": "2026-12-27T11:45:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "price_source": "ryanair",
-   "median_flights": 320.17,
-   "median_n": 14,
-   "vs_median": 1.11,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -25452,75 +25520,6 @@
    "median_flights": 251.83,
    "median_n": 25,
    "vs_median": 1.65,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-SNN-202702052025-202702071725",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SNN",
-   "city": "Shannon",
-   "country": "Irlandia",
-   "out_dep": "2027-02-05T20:25:00",
-   "out_arr": "2027-02-05T22:40:00",
-   "in_dep": "2027-02-07T17:25:00",
-   "in_arr": "2027-02-07T21:30:00",
-   "flights": [
-    "FR3326",
-    "FR3327"
-   ],
-   "price_flights": 522.07,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2027-02-05T17:55:00",
-     "back_home": "2027-02-07T23:15:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 69.98,
-     "detail": "autobus FlixBus 17:50 z Katowic, powrót 22:25 z lotniska",
-     "leave_home": "2027-02-05T17:20:00",
-     "back_home": "2027-02-07T23:45:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 17:50 z Katowic, powrót 22:25 z lotniska",
-   "leave_home": "2027-02-05T17:20:00",
-   "back_home": "2027-02-07T23:45:00",
-   "transfer": {
-    "pp": 60.48,
-    "minutes": 40,
-    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
-    "target_city": "Limerick"
-   },
-   "total": 652.53,
-   "nights": 2,
-   "hours_on_site": 39.7,
-   "leave_centre": "2027-02-07T15:30:00",
-   "window": {
-    "from": "2027-02-06",
-    "to": "2027-02-07",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-02-05",
-   "check_out": "2027-02-07",
-   "price_source": "ryanair",
-   "median_flights": 387.8,
-   "median_n": 18,
-   "vs_median": 1.35,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -26053,76 +26052,68 @@
    ]
   },
   {
-   "id": "KRK-BHX-202702192050-202702210900",
+   "id": "KRK-SNN-202702052025-202702071725",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "BHX",
-   "city": "Birmingham",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-02-19T20:50:00",
-   "out_arr": "2027-02-19T22:30:00",
-   "in_dep": "2027-02-21T09:00:00",
-   "in_arr": "2027-02-21T12:30:00",
+   "dest": "SNN",
+   "city": "Shannon",
+   "country": "Irlandia",
+   "out_dep": "2027-02-05T20:25:00",
+   "out_arr": "2027-02-05T22:40:00",
+   "in_dep": "2027-02-07T17:25:00",
+   "in_arr": "2027-02-07T21:30:00",
    "flights": [
-    "FR1466",
-    "FR5756"
+    "FR3326",
+    "FR3327"
    ],
-   "price_flights": 544.83,
+   "price_flights": 535.41,
    "scanned_for": 2,
    "access": [
     {
      "mode": "car",
-     "fixed": 204.59,
+     "fixed": 234.59,
      "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-02-19T18:20:00",
-     "back_home": "2027-02-21T14:15:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-02-19T17:25:00",
-     "back_home": "2027-02-21T15:10:00"
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2027-02-05T17:55:00",
+     "back_home": "2027-02-07T23:15:00"
     },
     {
      "mode": "bus",
      "fixed": 0.0,
      "per_person": 69.98,
-     "detail": "autobus FlixBus 17:50 z Katowic, powrót 15:20 z lotniska",
-     "leave_home": "2027-02-19T17:20:00",
-     "back_home": "2027-02-21T16:45:00"
+     "detail": "autobus FlixBus 17:50 z Katowic, powrót 22:25 z lotniska",
+     "leave_home": "2027-02-05T17:20:00",
+     "back_home": "2027-02-07T23:45:00"
     }
    ],
    "access_mode": "bus",
    "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 17:50 z Katowic, powrót 15:20 z lotniska",
-   "leave_home": "2027-02-19T17:20:00",
-   "back_home": "2027-02-21T16:45:00",
+   "access_detail": "autobus FlixBus 17:50 z Katowic, powrót 22:25 z lotniska",
+   "leave_home": "2027-02-05T17:20:00",
+   "back_home": "2027-02-07T23:45:00",
    "transfer": {
-    "pp": 47.74,
-    "minutes": 20,
-    "how": "Darmowy shuttle AirRail do stacji Birmingham International, potem pociąg do New Street",
-    "target_city": "Birmingham"
+    "pp": 60.48,
+    "minutes": 40,
+    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
+    "target_city": "Limerick"
    },
-   "total": 662.55,
+   "total": 665.87,
    "nights": 2,
-   "hours_on_site": 32.1,
-   "leave_centre": "2027-02-21T07:25:00",
+   "hours_on_site": 39.7,
+   "leave_centre": "2027-02-07T15:30:00",
    "window": {
-    "from": "2027-02-20",
-    "to": "2027-02-21",
+    "from": "2027-02-06",
+    "to": "2027-02-07",
     "long": false,
     "holidays": []
    },
-   "check_in": "2027-02-19",
-   "check_out": "2027-02-21",
+   "check_in": "2027-02-05",
+   "check_out": "2027-02-07",
    "price_source": "ryanair",
-   "median_flights": 544.83,
-   "median_n": 5,
-   "vs_median": 1.0,
+   "median_flights": 387.8,
+   "median_n": 18,
+   "vs_median": 1.38,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -26196,6 +26187,83 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-BHX-202702192050-202702210900",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "BHX",
+   "city": "Birmingham",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-02-19T20:50:00",
+   "out_arr": "2027-02-19T22:30:00",
+   "in_dep": "2027-02-21T09:00:00",
+   "in_arr": "2027-02-21T12:30:00",
+   "flights": [
+    "FR1466",
+    "FR5756"
+   ],
+   "price_flights": 549.28,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-02-19T18:20:00",
+     "back_home": "2027-02-21T14:15:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-02-19T17:25:00",
+     "back_home": "2027-02-21T15:10:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 69.98,
+     "detail": "autobus FlixBus 17:50 z Katowic, powrót 15:20 z lotniska",
+     "leave_home": "2027-02-19T17:20:00",
+     "back_home": "2027-02-21T16:45:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 69.98,
+   "access_detail": "autobus FlixBus 17:50 z Katowic, powrót 15:20 z lotniska",
+   "leave_home": "2027-02-19T17:20:00",
+   "back_home": "2027-02-21T16:45:00",
+   "transfer": {
+    "pp": 47.74,
+    "minutes": 20,
+    "how": "Darmowy shuttle AirRail do stacji Birmingham International, potem pociąg do New Street",
+    "target_city": "Birmingham"
+   },
+   "total": 667.0,
+   "nights": 2,
+   "hours_on_site": 32.1,
+   "leave_centre": "2027-02-21T07:25:00",
+   "window": {
+    "from": "2027-02-20",
+    "to": "2027-02-21",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-02-19",
+   "check_out": "2027-02-21",
+   "price_source": "ryanair",
+   "median_flights": 549.28,
+   "median_n": 5,
+   "vs_median": 1.0,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -26653,7 +26721,7 @@
    ]
   },
   {
-   "id": "KRK-LPL-202702201005-202702210840",
+   "id": "KRK-LPL-202702201005-202702211205",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
@@ -26662,11 +26730,11 @@
    "country": "Wielka Brytania",
    "out_dep": "2027-02-20T10:05:00",
    "out_arr": "2027-02-20T11:50:00",
-   "in_dep": "2027-02-21T08:40:00",
-   "in_arr": "2027-02-21T12:15:00",
+   "in_dep": "2027-02-21T12:05:00",
+   "in_arr": "2027-02-21T15:40:00",
    "flights": [
     "FR6363",
-    "FR6364"
+    "FR6360"
    ],
    "price_flights": 591.41,
    "scanned_for": 2,
@@ -26677,7 +26745,7 @@
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
      "leave_home": "2027-02-20T07:35:00",
-     "back_home": "2027-02-21T14:00:00"
+     "back_home": "2027-02-21T17:25:00"
     },
     {
      "mode": "public",
@@ -26685,22 +26753,22 @@
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
      "leave_home": "2027-02-20T06:40:00",
-     "back_home": "2027-02-21T14:55:00"
+     "back_home": "2027-02-21T18:20:00"
     },
     {
      "mode": "bus",
      "fixed": 0.0,
      "per_person": 69.98,
-     "detail": "autobus FlixBus 07:40 z Katowic, powrót 15:20 z lotniska",
+     "detail": "autobus FlixBus 07:40 z Katowic, powrót 18:40 z lotniska",
      "leave_home": "2027-02-20T07:10:00",
-     "back_home": "2027-02-21T16:45:00"
+     "back_home": "2027-02-21T20:10:00"
     }
    ],
    "access_mode": "bus",
    "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 07:40 z Katowic, powrót 15:20 z lotniska",
+   "access_detail": "autobus FlixBus 07:40 z Katowic, powrót 18:40 z lotniska",
    "leave_home": "2027-02-20T07:10:00",
-   "back_home": "2027-02-21T16:45:00",
+   "back_home": "2027-02-21T20:10:00",
    "transfer": {
     "pp": 21.22,
     "minutes": 35,
@@ -26709,8 +26777,8 @@
    },
    "total": 682.61,
    "nights": 1,
-   "hours_on_site": 17.9,
-   "leave_centre": "2027-02-21T06:50:00",
+   "hours_on_site": 21.3,
+   "leave_centre": "2027-02-21T10:15:00",
    "window": {
     "from": "2027-02-20",
     "to": "2027-02-21",
@@ -26720,9 +26788,9 @@
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 1.22,
+   "vs_median": 1.23,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -27539,9 +27607,9 @@
    "check_in": "2027-01-16",
    "check_out": "2027-01-17",
    "price_source": "ryanair",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 0.52,
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 0.48,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -28258,19 +28326,19 @@
    ]
   },
   {
-   "id": "KRK-STN-202612231925-202612271755",
+   "id": "KRK-STN-202612232125-202612271755",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
    "dest": "STN",
    "city": "Londyn",
    "country": "Wielka Brytania",
-   "out_dep": "2026-12-23T19:25:00",
-   "out_arr": "2026-12-23T20:55:00",
+   "out_dep": "2026-12-23T21:25:00",
+   "out_arr": "2026-12-23T22:55:00",
    "in_dep": "2026-12-27T17:55:00",
    "in_arr": "2026-12-27T21:15:00",
    "flights": [
-    "FR2363",
+    "FR2435",
     "FR2432"
    ],
    "price_flights": 409.92,
@@ -28281,7 +28349,7 @@
      "fixed": 294.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 5 dób 150 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T16:55:00",
+     "leave_home": "2026-12-23T18:55:00",
      "back_home": "2026-12-27T23:00:00"
     },
     {
@@ -28289,22 +28357,22 @@
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T16:00:00",
+     "leave_home": "2026-12-23T18:00:00",
      "back_home": "2026-12-27T23:55:00"
     },
     {
      "mode": "bus",
      "fixed": 0.0,
-     "per_person": 129.98,
-     "detail": "autobus FlixBus 16:55 z Katowic, powrót 21:55 z lotniska",
-     "leave_home": "2026-12-23T16:25:00",
+     "per_person": 120.98,
+     "detail": "autobus FlixBus 17:50 z Katowic, powrót 21:55 z lotniska",
+     "leave_home": "2026-12-23T17:20:00",
      "back_home": "2026-12-27T23:25:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T16:00:00",
+   "leave_home": "2026-12-23T18:00:00",
    "back_home": "2026-12-27T23:55:00",
    "transfer": {
     "pp": 222.78,
@@ -28314,7 +28382,7 @@
    },
    "total": 722.7,
    "nights": 4,
-   "hours_on_site": 89.6,
+   "hours_on_site": 87.6,
    "leave_centre": "2026-12-27T15:50:00",
    "window": {
     "from": "2026-12-24",
@@ -28410,78 +28478,6 @@
    ]
   },
   {
-   "id": "KRK-DUB-202612241000-202612262100",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "DUB",
-   "city": "Dublin",
-   "country": "Irlandia",
-   "out_dep": "2026-12-24T10:00:00",
-   "out_arr": "2026-12-24T12:05:00",
-   "in_dep": "2026-12-26T21:00:00",
-   "in_arr": "2026-12-27T00:50:00",
-   "flights": [
-    "FR2024",
-    "FR1901"
-   ],
-   "price_flights": 536.35,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-24T07:30:00",
-     "back_home": "2026-12-27T02:35:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 135.98,
-     "detail": "autobus FlixBus 07:40 z Katowic, powrót 02:10 z lotniska",
-     "leave_home": "2026-12-24T07:10:00",
-     "back_home": "2026-12-27T03:45:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 117.3,
-   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-   "leave_home": "2026-12-24T07:30:00",
-   "back_home": "2026-12-27T02:35:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 35,
-    "how": "Autobus Aircoach lub Airlink 747 do centrum",
-    "target_city": "Dublin"
-   },
-   "total": 724.81,
-   "nights": 2,
-   "hours_on_site": 54.0,
-   "leave_centre": "2026-12-26T19:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-24",
-   "check_out": "2026-12-26",
-   "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 0.73,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo"
-   ]
-  },
-  {
    "id": "KRK-CRL-202612232020-202612271705",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -28556,6 +28552,78 @@
    "median_flights": 670.22,
    "median_n": 15,
    "vs_median": 0.71,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo"
+   ]
+  },
+  {
+   "id": "KRK-DUB-202612241000-202612262100",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "DUB",
+   "city": "Dublin",
+   "country": "Irlandia",
+   "out_dep": "2026-12-24T10:00:00",
+   "out_arr": "2026-12-24T12:05:00",
+   "in_dep": "2026-12-26T21:00:00",
+   "in_arr": "2026-12-27T00:50:00",
+   "flights": [
+    "FR2024",
+    "FR1901"
+   ],
+   "price_flights": 540.8,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-24T07:30:00",
+     "back_home": "2026-12-27T02:35:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 135.98,
+     "detail": "autobus FlixBus 07:40 z Katowic, powrót 02:10 z lotniska",
+     "leave_home": "2026-12-24T07:10:00",
+     "back_home": "2026-12-27T03:45:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 117.3,
+   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+   "leave_home": "2026-12-24T07:30:00",
+   "back_home": "2026-12-27T02:35:00",
+   "transfer": {
+    "pp": 71.16,
+    "minutes": 35,
+    "how": "Autobus Aircoach lub Airlink 747 do centrum",
+    "target_city": "Dublin"
+   },
+   "total": 729.26,
+   "nights": 2,
+   "hours_on_site": 54.0,
+   "leave_centre": "2026-12-26T19:10:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-24",
+   "check_out": "2026-12-26",
+   "price_source": "ryanair",
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 0.72,
    "pearl": false,
    "not_pearl_because": [
     "za drogo"
@@ -29150,7 +29218,7 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
    "price_source": "ryanair",
-   "median_flights": 715.2,
+   "median_flights": 712.96,
    "median_n": 2,
    "vs_median": 0.83,
    "pearl": false,
@@ -29158,6 +29226,76 @@
     "za drogo",
     "za krótko na miejscu",
     "brak porównania"
+   ]
+  },
+  {
+   "id": "KTW-MLA-202701301400-202701311030",
+   "carrier": "Ryanair",
+   "origin": "KTW",
+   "origin_name": "Katowice-Pyrzowice",
+   "dest": "MLA",
+   "city": "Malta",
+   "country": "Malta",
+   "out_dep": "2027-01-30T14:00:00",
+   "out_arr": "2027-01-30T16:50:00",
+   "in_dep": "2027-01-31T10:30:00",
+   "in_arr": "2027-01-31T13:10:00",
+   "flights": [
+    "FR1251",
+    "FR1250"
+   ],
+   "price_flights": 707.72,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 83.16,
+     "per_person": 0.0,
+     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
+     "leave_home": "2027-01-30T12:05:00",
+     "back_home": "2027-01-31T14:20:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 14.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-01-30T11:25:00",
+     "back_home": "2027-01-31T15:00:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 14.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2027-01-30T11:25:00",
+   "back_home": "2027-01-31T15:00:00",
+   "transfer": {
+    "pp": 17.78,
+    "minutes": 25,
+    "how": "Autobus X4 / TD4 z lotniska do Valletty",
+    "target_city": "Valletta"
+   },
+   "total": 739.5,
+   "nights": 1,
+   "hours_on_site": 15.1,
+   "leave_centre": "2027-01-31T08:50:00",
+   "window": {
+    "from": "2027-01-30",
+    "to": "2027-01-31",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-01-30",
+   "check_out": "2027-01-31",
+   "price_source": "ryanair",
+   "median_flights": 477.03,
+   "median_n": 36,
+   "vs_median": 1.48,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
    ]
   },
   {
@@ -29304,76 +29442,6 @@
    "median_flights": 518.47,
    "median_n": 26,
    "vs_median": 1.06,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KTW-MLA-202701301400-202701311030",
-   "carrier": "Ryanair",
-   "origin": "KTW",
-   "origin_name": "Katowice-Pyrzowice",
-   "dest": "MLA",
-   "city": "Malta",
-   "country": "Malta",
-   "out_dep": "2027-01-30T14:00:00",
-   "out_arr": "2027-01-30T16:50:00",
-   "in_dep": "2027-01-31T10:30:00",
-   "in_arr": "2027-01-31T13:10:00",
-   "flights": [
-    "FR1251",
-    "FR1250"
-   ],
-   "price_flights": 712.19,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 83.16,
-     "per_person": 0.0,
-     "detail": "paliwo 34 zł + parking 2 doby 49 zł",
-     "leave_home": "2027-01-30T12:05:00",
-     "back_home": "2027-01-31T14:20:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 14.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-30T11:25:00",
-     "back_home": "2027-01-31T15:00:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 14.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2027-01-30T11:25:00",
-   "back_home": "2027-01-31T15:00:00",
-   "transfer": {
-    "pp": 17.78,
-    "minutes": 25,
-    "how": "Autobus X4 / TD4 z lotniska do Valletty",
-    "target_city": "Valletta"
-   },
-   "total": 743.97,
-   "nights": 1,
-   "hours_on_site": 15.1,
-   "leave_centre": "2027-01-31T08:50:00",
-   "window": {
-    "from": "2027-01-30",
-    "to": "2027-01-31",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-30",
-   "check_out": "2027-01-31",
-   "price_source": "ryanair",
-   "median_flights": 477.03,
-   "median_n": 36,
-   "vs_median": 1.49,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -29824,76 +29892,6 @@
    ]
   },
   {
-   "id": "KRK-BRS-202702200545-202702210900",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "BRS",
-   "city": "Bristol",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-02-20T05:45:00",
-   "out_arr": "2027-02-20T07:25:00",
-   "in_dep": "2027-02-21T09:00:00",
-   "in_arr": "2027-02-21T12:35:00",
-   "flights": [
-    "FR5518",
-    "FR5516"
-   ],
-   "price_flights": 580.96,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-02-20T03:15:00",
-     "back_home": "2027-02-21T14:20:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 71.98,
-     "detail": "autobus FlixBus 02:35 z Katowic, powrót 15:20 z lotniska",
-     "leave_home": "2027-02-20T02:05:00",
-     "back_home": "2027-02-21T16:45:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 71.98,
-   "access_detail": "autobus FlixBus 02:35 z Katowic, powrót 15:20 z lotniska",
-   "leave_home": "2027-02-20T02:05:00",
-   "back_home": "2027-02-21T16:45:00",
-   "transfer": {
-    "pp": 100.78,
-    "minutes": 35,
-    "how": "Autobus Airport Flyer A1 do centrum (Bus Station / Temple Meads)",
-    "target_city": "Bristol"
-   },
-   "total": 753.72,
-   "nights": 1,
-   "hours_on_site": 22.7,
-   "leave_centre": "2027-02-21T07:10:00",
-   "window": {
-    "from": "2027-02-20",
-    "to": "2027-02-21",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-02-20",
-   "check_out": "2027-02-21",
-   "price_source": "ryanair",
-   "median_flights": 609.53,
-   "median_n": 13,
-   "vs_median": 0.95,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KTW-STN-202612231955-202612270615",
    "carrier": "Ryanair",
    "origin": "KTW",
@@ -29967,6 +29965,76 @@
    ]
   },
   {
+   "id": "KRK-BRS-202702200545-202702210900",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "BRS",
+   "city": "Bristol",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-02-20T05:45:00",
+   "out_arr": "2027-02-20T07:25:00",
+   "in_dep": "2027-02-21T09:00:00",
+   "in_arr": "2027-02-21T12:35:00",
+   "flights": [
+    "FR5518",
+    "FR5516"
+   ],
+   "price_flights": 585.41,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-02-20T03:15:00",
+     "back_home": "2027-02-21T14:20:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 71.98,
+     "detail": "autobus FlixBus 02:35 z Katowic, powrót 15:20 z lotniska",
+     "leave_home": "2027-02-20T02:05:00",
+     "back_home": "2027-02-21T16:45:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 71.98,
+   "access_detail": "autobus FlixBus 02:35 z Katowic, powrót 15:20 z lotniska",
+   "leave_home": "2027-02-20T02:05:00",
+   "back_home": "2027-02-21T16:45:00",
+   "transfer": {
+    "pp": 100.78,
+    "minutes": 35,
+    "how": "Autobus Airport Flyer A1 do centrum (Bus Station / Temple Meads)",
+    "target_city": "Bristol"
+   },
+   "total": 758.17,
+   "nights": 1,
+   "hours_on_site": 22.7,
+   "leave_centre": "2027-02-21T07:10:00",
+   "window": {
+    "from": "2027-02-20",
+    "to": "2027-02-21",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-02-20",
+   "check_out": "2027-02-21",
+   "price_source": "ryanair",
+   "median_flights": 609.53,
+   "median_n": 13,
+   "vs_median": 0.96,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-EIN-202701231425-202701241930",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -30026,9 +30094,9 @@
    "check_in": "2027-01-23",
    "check_out": "2027-01-24",
    "price_source": "ryanair",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 0.59,
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 0.55,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -30793,88 +30861,6 @@
    ]
   },
   {
-   "id": "KRK-NCL-202612261700-202612270625",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "NCL",
-   "city": "Newcastle",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-26T17:00:00",
-   "out_arr": "2026-12-26T18:40:00",
-   "in_dep": "2026-12-27T06:25:00",
-   "in_arr": "2026-12-27T09:55:00",
-   "flights": [
-    "FR9954",
-    "FR450"
-   ],
-   "price_flights": 668.29,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 174.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T14:30:00",
-     "back_home": "2026-12-27T11:40:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-26T13:35:00",
-     "back_home": "2026-12-27T12:35:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 142.98,
-     "detail": "autobus FlixBus 12:40 z Katowic, powrót 11:55 z lotniska",
-     "leave_home": "2026-12-26T12:10:00",
-     "back_home": "2026-12-27T13:20:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 87.3,
-   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T14:30:00",
-   "back_home": "2026-12-27T11:40:00",
-   "transfer": {
-    "pp": 26.52,
-    "minutes": 25,
-    "how": "Metro Tyne and Wear z lotniska do Monument",
-    "target_city": "Newcastle upon Tyne"
-   },
-   "total": 782.11,
-   "nights": 1,
-   "hours_on_site": 9.2,
-   "leave_centre": "2026-12-27T04:45:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "price_source": "ryanair",
-   "median_flights": 364.9,
-   "median_n": 16,
-   "vs_median": 1.83,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-BRI-202703061120-202703071915",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -30945,6 +30931,88 @@
    "median_flights": 665.28,
    "median_n": 13,
    "vs_median": 1.0,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-NCL-202612261700-202612270625",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "NCL",
+   "city": "Newcastle",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-26T17:00:00",
+   "out_arr": "2026-12-26T18:40:00",
+   "in_dep": "2026-12-27T06:25:00",
+   "in_arr": "2026-12-27T09:55:00",
+   "flights": [
+    "FR9954",
+    "FR450"
+   ],
+   "price_flights": 672.74,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 174.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T14:30:00",
+     "back_home": "2026-12-27T11:40:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-26T13:35:00",
+     "back_home": "2026-12-27T12:35:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 142.98,
+     "detail": "autobus FlixBus 12:40 z Katowic, powrót 11:55 z lotniska",
+     "leave_home": "2026-12-26T12:10:00",
+     "back_home": "2026-12-27T13:20:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 87.3,
+   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T14:30:00",
+   "back_home": "2026-12-27T11:40:00",
+   "transfer": {
+    "pp": 26.52,
+    "minutes": 25,
+    "how": "Metro Tyne and Wear z lotniska do Monument",
+    "target_city": "Newcastle upon Tyne"
+   },
+   "total": 786.56,
+   "nights": 1,
+   "hours_on_site": 9.2,
+   "leave_centre": "2026-12-27T04:45:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "price_source": "ryanair",
+   "median_flights": 364.9,
+   "median_n": 16,
+   "vs_median": 1.84,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -31024,9 +31092,9 @@
    "check_in": "2026-12-24",
    "check_out": "2026-12-26",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 1.4,
+   "vs_median": 1.41,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -31484,164 +31552,6 @@
     "za drogo",
     "za krótko na miejscu",
     "cena niepotwierdzona",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-CRL-202701011920-202701021525",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "CRL",
-   "city": "Charleroi",
-   "country": "Belgia",
-   "out_dep": "2027-01-01T19:20:00",
-   "out_arr": "2027-01-01T21:25:00",
-   "in_dep": "2027-01-02T15:25:00",
-   "in_arr": "2027-01-02T17:25:00",
-   "flights": [
-    "FR5533",
-    "FR4934"
-   ],
-   "price_flights": 560.71,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 174.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2027-01-01T16:50:00",
-     "back_home": "2027-01-02T19:10:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-01T15:55:00",
-     "back_home": "2027-01-02T20:05:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 142.98,
-     "detail": "autobus FlixBus 16:55 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2027-01-01T16:25:00",
-     "back_home": "2027-01-02T20:10:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 87.3,
-   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-   "leave_home": "2027-01-01T16:50:00",
-   "back_home": "2027-01-02T19:10:00",
-   "transfer": {
-    "pp": 159.2,
-    "minutes": 60,
-    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
-    "target_city": "Bruksela"
-   },
-   "total": 807.21,
-   "nights": 1,
-   "hours_on_site": 14.2,
-   "leave_centre": "2027-01-02T13:10:00",
-   "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-03",
-    "long": true,
-    "holidays": [
-     "Nowy Rok"
-    ]
-   },
-   "check_in": "2027-01-01",
-   "check_out": "2027-01-02",
-   "price_source": "ryanair",
-   "median_flights": 670.22,
-   "median_n": 15,
-   "vs_median": 0.84,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-DUB-202701092245-202701101135",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "DUB",
-   "city": "Dublin",
-   "country": "Irlandia",
-   "out_dep": "2027-01-09T22:45:00",
-   "out_arr": "2027-01-10T00:50:00",
-   "in_dep": "2027-01-10T11:35:00",
-   "in_arr": "2027-01-10T15:25:00",
-   "flights": [
-    "FR8699",
-    "FR2030"
-   ],
-   "price_flights": 649.16,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 174.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2027-01-09T20:15:00",
-     "back_home": "2027-01-10T17:10:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-09T19:20:00",
-     "back_home": "2027-01-10T18:05:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 135.98,
-     "detail": "autobus FlixBus 19:15 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2027-01-09T18:45:00",
-     "back_home": "2027-01-10T20:10:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 87.3,
-   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-   "leave_home": "2027-01-09T20:15:00",
-   "back_home": "2027-01-10T17:10:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 35,
-    "how": "Autobus Aircoach lub Airlink 747 do centrum",
-    "target_city": "Dublin"
-   },
-   "total": 807.62,
-   "nights": 1,
-   "hours_on_site": 7.9,
-   "leave_centre": "2027-01-10T09:45:00",
-   "window": {
-    "from": "2027-01-09",
-    "to": "2027-01-10",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-09",
-   "check_out": "2027-01-10",
-   "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 0.89,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -32331,9 +32241,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
    "price_source": "ryanair",
-   "median_flights": 544.83,
+   "median_flights": 549.28,
    "median_n": 5,
-   "vs_median": 1.27,
+   "vs_median": 1.26,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -32568,22 +32478,22 @@
    ]
   },
   {
-   "id": "KRK-STN-202702200630-202702210810",
+   "id": "KRK-CRL-202701011920-202701022135",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-02-20T06:30:00",
-   "out_arr": "2027-02-20T08:00:00",
-   "in_dep": "2027-02-21T08:10:00",
-   "in_arr": "2027-02-21T11:30:00",
+   "dest": "CRL",
+   "city": "Charleroi",
+   "country": "Belgia",
+   "out_dep": "2027-01-01T19:20:00",
+   "out_arr": "2027-01-01T21:25:00",
+   "in_dep": "2027-01-02T21:35:00",
+   "in_arr": "2027-01-02T23:35:00",
    "flights": [
-    "FR2498",
-    "FR2499"
+    "FR5533",
+    "FR5534"
    ],
-   "price_flights": 546.51,
+   "price_flights": 573.02,
    "scanned_for": 2,
    "access": [
     {
@@ -32591,45 +32501,47 @@
      "fixed": 204.59,
      "per_person": 0.0,
      "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-02-20T04:00:00",
-     "back_home": "2027-02-21T13:15:00"
+     "leave_home": "2027-01-01T16:50:00",
+     "back_home": "2027-01-03T01:20:00"
     },
     {
      "mode": "bus",
      "fixed": 0.0,
-     "per_person": 71.98,
-     "detail": "autobus FlixBus 02:35 z Katowic, powrót 12:00 z lotniska",
-     "leave_home": "2027-02-20T02:05:00",
-     "back_home": "2027-02-21T13:30:00"
+     "per_person": 127.98,
+     "detail": "autobus FlixBus 16:55 z Katowic, powrót 00:05 z lotniska",
+     "leave_home": "2027-01-01T16:25:00",
+     "back_home": "2027-01-03T01:30:00"
     }
    ],
-   "access_mode": "bus",
-   "access_cost": 71.98,
-   "access_detail": "autobus FlixBus 02:35 z Katowic, powrót 12:00 z lotniska",
-   "leave_home": "2027-02-20T02:05:00",
-   "back_home": "2027-02-21T13:30:00",
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2027-01-01T16:50:00",
+   "back_home": "2027-01-03T01:20:00",
    "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
+    "pp": 159.2,
+    "minutes": 60,
+    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
+    "target_city": "Bruksela"
    },
-   "total": 841.27,
+   "total": 834.52,
    "nights": 1,
-   "hours_on_site": 20.8,
-   "leave_centre": "2027-02-21T06:05:00",
+   "hours_on_site": 20.4,
+   "leave_centre": "2027-01-02T19:20:00",
    "window": {
-    "from": "2027-02-20",
-    "to": "2027-02-21",
-    "long": false,
-    "holidays": []
+    "from": "2027-01-01",
+    "to": "2027-01-03",
+    "long": true,
+    "holidays": [
+     "Nowy Rok"
+    ]
    },
-   "check_in": "2027-02-20",
-   "check_out": "2027-02-21",
+   "check_in": "2027-01-01",
+   "check_out": "2027-01-02",
    "price_source": "ryanair",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 1.04,
+   "median_flights": 670.22,
+   "median_n": 15,
+   "vs_median": 0.85,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -32928,9 +32840,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 2.01,
+   "vs_median": 1.98,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -33095,6 +33007,76 @@
    ]
   },
   {
+   "id": "KRK-STN-202702200630-202702210810",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-02-20T06:30:00",
+   "out_arr": "2027-02-20T08:00:00",
+   "in_dep": "2027-02-21T08:10:00",
+   "in_arr": "2027-02-21T11:30:00",
+   "flights": [
+    "FR2498",
+    "FR2499"
+   ],
+   "price_flights": 562.43,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-02-20T04:00:00",
+     "back_home": "2027-02-21T13:15:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 71.98,
+     "detail": "autobus FlixBus 02:35 z Katowic, powrót 12:00 z lotniska",
+     "leave_home": "2027-02-20T02:05:00",
+     "back_home": "2027-02-21T13:30:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 71.98,
+   "access_detail": "autobus FlixBus 02:35 z Katowic, powrót 12:00 z lotniska",
+   "leave_home": "2027-02-20T02:05:00",
+   "back_home": "2027-02-21T13:30:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 857.19,
+   "nights": 1,
+   "hours_on_site": 20.8,
+   "leave_centre": "2027-02-21T06:05:00",
+   "window": {
+    "from": "2027-02-20",
+    "to": "2027-02-21",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-02-20",
+   "check_out": "2027-02-21",
+   "price_source": "ryanair",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 1.07,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-EMA-202702192120-202702210700",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -33162,9 +33144,9 @@
    "check_in": "2027-02-19",
    "check_out": "2027-02-21",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 2.09,
+   "vs_median": 2.06,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -33855,19 +33837,19 @@
    ]
   },
   {
-   "id": "KRK-STN-202612231925-202612261500",
+   "id": "KRK-STN-202612232125-202612261500",
    "carrier": "Ryanair",
    "origin": "KRK",
    "origin_name": "Krakow-Balice",
    "dest": "STN",
    "city": "Londyn",
    "country": "Wielka Brytania",
-   "out_dep": "2026-12-23T19:25:00",
-   "out_arr": "2026-12-23T20:55:00",
+   "out_dep": "2026-12-23T21:25:00",
+   "out_arr": "2026-12-23T22:55:00",
    "in_dep": "2026-12-26T15:00:00",
    "in_arr": "2026-12-26T18:20:00",
    "flights": [
-    "FR2363",
+    "FR2435",
     "FR2362"
    ],
    "price_flights": 569.1,
@@ -33875,10 +33857,10 @@
    "access": [
     {
      "mode": "car",
-     "fixed": 264.59,
+     "fixed": 234.59,
      "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 4 doby 120 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T16:55:00",
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-23T18:55:00",
      "back_home": "2026-12-26T20:05:00"
     },
     {
@@ -33886,22 +33868,22 @@
      "fixed": 0.0,
      "per_person": 90.0,
      "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T16:00:00",
+     "leave_home": "2026-12-23T18:00:00",
      "back_home": "2026-12-26T21:00:00"
     },
     {
      "mode": "bus",
      "fixed": 0.0,
-     "per_person": 129.98,
-     "detail": "autobus FlixBus 16:55 z Katowic, powrót 19:00 z lotniska",
-     "leave_home": "2026-12-23T16:25:00",
+     "per_person": 120.98,
+     "detail": "autobus FlixBus 17:50 z Katowic, powrót 19:00 z lotniska",
+     "leave_home": "2026-12-23T17:20:00",
      "back_home": "2026-12-26T20:30:00"
     }
    ],
    "access_mode": "public",
    "access_cost": 90.0,
    "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T16:00:00",
+   "leave_home": "2026-12-23T18:00:00",
    "back_home": "2026-12-26T21:00:00",
    "transfer": {
     "pp": 222.78,
@@ -33911,7 +33893,7 @@
    },
    "total": 881.88,
    "nights": 3,
-   "hours_on_site": 62.7,
+   "hours_on_site": 60.7,
    "leave_centre": "2026-12-26T12:55:00",
    "window": {
     "from": "2026-12-24",
@@ -33929,154 +33911,6 @@
    "median_flights": 524.12,
    "median_n": 43,
    "vs_median": 1.09,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-STN-202701010610-202701021755",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-01-01T06:10:00",
-   "out_arr": "2027-01-01T07:40:00",
-   "in_dep": "2027-01-02T17:55:00",
-   "in_arr": "2027-01-02T21:15:00",
-   "flights": [
-    "FR2433",
-    "FR2432"
-   ],
-   "price_flights": 556.88,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-01T03:40:00",
-     "back_home": "2027-01-02T23:00:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 127.98,
-     "detail": "autobus FlixBus 02:35 z Katowic, powrót 21:55 z lotniska",
-     "leave_home": "2027-01-01T02:05:00",
-     "back_home": "2027-01-02T23:25:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2027-01-01T03:40:00",
-   "back_home": "2027-01-02T23:00:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 881.96,
-   "nights": 1,
-   "hours_on_site": 30.8,
-   "leave_centre": "2027-01-02T15:50:00",
-   "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-03",
-    "long": true,
-    "holidays": [
-     "Nowy Rok"
-    ]
-   },
-   "check_in": "2027-01-01",
-   "check_out": "2027-01-02",
-   "price_source": "ryanair",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 1.06,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-DUB-202701082210-202701101135",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "DUB",
-   "city": "Dublin",
-   "country": "Irlandia",
-   "out_dep": "2027-01-08T22:10:00",
-   "out_arr": "2027-01-09T00:15:00",
-   "in_dep": "2027-01-10T11:35:00",
-   "in_arr": "2027-01-10T15:25:00",
-   "flights": [
-    "FR1902",
-    "FR2030"
-   ],
-   "price_flights": 721.16,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-01-08T19:40:00",
-     "back_home": "2027-01-10T17:10:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-08T18:45:00",
-     "back_home": "2027-01-10T18:05:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 135.98,
-     "detail": "autobus FlixBus 19:15 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2027-01-08T18:45:00",
-     "back_home": "2027-01-10T20:10:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2027-01-08T18:45:00",
-   "back_home": "2027-01-10T18:05:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 35,
-    "how": "Autobus Aircoach lub Airlink 747 do centrum",
-    "target_city": "Dublin"
-   },
-   "total": 882.32,
-   "nights": 2,
-   "hours_on_site": 32.4,
-   "leave_centre": "2027-01-10T09:45:00",
-   "window": {
-    "from": "2027-01-09",
-    "to": "2027-01-10",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-01-08",
-   "check_out": "2027-01-10",
-   "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 0.99,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -34162,80 +33996,6 @@
    ]
   },
   {
-   "id": "KRK-SNN-202612261625-202612271725",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "SNN",
-   "city": "Shannon",
-   "country": "Irlandia",
-   "out_dep": "2026-12-26T16:25:00",
-   "out_arr": "2026-12-26T18:40:00",
-   "in_dep": "2026-12-27T17:25:00",
-   "in_arr": "2026-12-27T21:30:00",
-   "flights": [
-    "FR3326",
-    "FR3327"
-   ],
-   "price_flights": 720.24,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T13:55:00",
-     "back_home": "2026-12-27T23:15:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 127.98,
-     "detail": "autobus FlixBus 12:40 z Katowic, powrót 22:25 z lotniska",
-     "leave_home": "2026-12-26T12:10:00",
-     "back_home": "2026-12-27T23:45:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T13:55:00",
-   "back_home": "2026-12-27T23:15:00",
-   "transfer": {
-    "pp": 60.48,
-    "minutes": 40,
-    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
-    "target_city": "Limerick"
-   },
-   "total": 883.02,
-   "nights": 1,
-   "hours_on_site": 19.7,
-   "leave_centre": "2026-12-27T15:30:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "price_source": "ryanair",
-   "median_flights": 387.8,
-   "median_n": 18,
-   "vs_median": 1.86,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-BOH-202702131020-202702141315",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -34303,9 +34063,9 @@
    "check_in": "2027-02-13",
    "check_out": "2027-02-14",
    "price_source": "ryanair",
-   "median_flights": 625.2,
+   "median_flights": 627.42,
    "median_n": 6,
-   "vs_median": 1.22,
+   "vs_median": 1.21,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -34376,6 +34136,80 @@
    "median_flights": 387.8,
    "median_n": 18,
    "vs_median": 1.95,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-SNN-202612261625-202612271725",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "SNN",
+   "city": "Shannon",
+   "country": "Irlandia",
+   "out_dep": "2026-12-26T16:25:00",
+   "out_arr": "2026-12-26T18:40:00",
+   "in_dep": "2026-12-27T17:25:00",
+   "in_arr": "2026-12-27T21:30:00",
+   "flights": [
+    "FR3326",
+    "FR3327"
+   ],
+   "price_flights": 724.69,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T13:55:00",
+     "back_home": "2026-12-27T23:15:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 127.98,
+     "detail": "autobus FlixBus 12:40 z Katowic, powrót 22:25 z lotniska",
+     "leave_home": "2026-12-26T12:10:00",
+     "back_home": "2026-12-27T23:45:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T13:55:00",
+   "back_home": "2026-12-27T23:15:00",
+   "transfer": {
+    "pp": 60.48,
+    "minutes": 40,
+    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
+    "target_city": "Limerick"
+   },
+   "total": 887.47,
+   "nights": 1,
+   "hours_on_site": 19.7,
+   "leave_centre": "2026-12-27T15:30:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "price_source": "ryanair",
+   "median_flights": 387.8,
+   "median_n": 18,
+   "vs_median": 1.87,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -34610,9 +34444,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 2.12,
+   "vs_median": 2.1,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -34856,77 +34690,6 @@
     "za drogo",
     "za krótko na miejscu",
     "brak porównania"
-   ]
-  },
-  {
-   "id": "KRK-STN-202701010610-202701031010",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-01-01T06:10:00",
-   "out_arr": "2027-01-01T07:40:00",
-   "in_dep": "2027-01-03T10:10:00",
-   "in_arr": "2027-01-03T13:30:00",
-   "flights": [
-    "FR2433",
-    "FR2362"
-   ],
-   "price_flights": 556.88,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2027-01-01T03:40:00",
-     "back_home": "2027-01-03T15:15:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 127.98,
-     "detail": "autobus FlixBus 02:35 z Katowic, powrót 15:20 z lotniska",
-     "leave_home": "2027-01-01T02:05:00",
-     "back_home": "2027-01-03T16:45:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 117.3,
-   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-   "leave_home": "2027-01-01T03:40:00",
-   "back_home": "2027-01-03T15:15:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 896.96,
-   "nights": 2,
-   "hours_on_site": 47.1,
-   "leave_centre": "2027-01-03T08:05:00",
-   "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-03",
-    "long": true,
-    "holidays": [
-     "Nowy Rok"
-    ]
-   },
-   "check_in": "2027-01-01",
-   "check_out": "2027-01-03",
-   "price_source": "ryanair",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 1.06,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "zwykła cena"
    ]
   },
   {
@@ -35370,9 +35133,9 @@
    "check_in": "2026-12-24",
    "check_out": "2026-12-27",
    "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 1.01,
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 0.99,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -35827,7 +35590,7 @@
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
    "price_source": "ryanair",
-   "median_flights": 625.2,
+   "median_flights": 627.42,
    "median_n": 6,
    "vs_median": 1.26,
    "pearl": false,
@@ -36676,87 +36439,6 @@
    ]
   },
   {
-   "id": "KRK-EIN-202701060955-202701061520",
-   "carrier": "Buzz",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "EIN",
-   "city": "Eindhoven",
-   "country": "Holandia",
-   "out_dep": "2027-01-06T09:55:00",
-   "out_arr": "2027-01-06T11:55:00",
-   "in_dep": "2027-01-06T15:20:00",
-   "in_arr": "2027-01-06T17:15:00",
-   "flights": [
-    "RR42",
-    ""
-   ],
-   "price_flights": 563.0,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 174.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2027-01-06T07:25:00",
-     "back_home": "2027-01-06T19:00:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-01-06T06:30:00",
-     "back_home": "2027-01-06T19:55:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 113.98,
-     "detail": "autobus FlixBus 06:30 z Katowic, powrót 19:00 z lotniska",
-     "leave_home": "2027-01-06T06:00:00",
-     "back_home": "2027-01-06T20:30:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 87.3,
-   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-   "leave_home": "2027-01-06T07:25:00",
-   "back_home": "2027-01-06T19:00:00",
-   "transfer": {
-    "pp": 273.94,
-    "minutes": 115,
-    "how": "Autobus 400 z lotniska do Eindhoven Centraal + pociąg NS do Amsterdam Centraal (razem)",
-    "target_city": "Amsterdam"
-   },
-   "total": 924.24,
-   "nights": 0,
-   "hours_on_site": -2.2,
-   "leave_centre": "2027-01-06T12:10:00",
-   "window": {
-    "from": "2027-01-06",
-    "to": "2027-01-06",
-    "long": false,
-    "holidays": [
-     "Święto Trzech Króli"
-    ]
-   },
-   "check_in": null,
-   "check_out": null,
-   "price_source": "cache",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 0.81,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "cena niepotwierdzona",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-DUB-202612261015-202612271135",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -36828,9 +36510,9 @@
    "check_in": "2026-12-26",
    "check_out": "2026-12-27",
    "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 1.04,
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 1.01,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -37517,6 +37199,78 @@
    ]
   },
   {
+   "id": "KRK-STN-202701010745-202701021755",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-01-01T07:45:00",
+   "out_arr": "2027-01-01T09:15:00",
+   "in_dep": "2027-01-02T17:55:00",
+   "in_arr": "2027-01-02T21:15:00",
+   "flights": [
+    "FR2363",
+    "FR2432"
+   ],
+   "price_flights": 636.92,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-01-01T05:15:00",
+     "back_home": "2027-01-02T23:00:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 127.98,
+     "detail": "autobus FlixBus 04:35 z Katowic, powrót 21:55 z lotniska",
+     "leave_home": "2027-01-01T04:05:00",
+     "back_home": "2027-01-02T23:25:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2027-01-01T05:15:00",
+   "back_home": "2027-01-02T23:00:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 962.0,
+   "nights": 1,
+   "hours_on_site": 29.3,
+   "leave_centre": "2027-01-02T15:50:00",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03",
+    "long": true,
+    "holidays": [
+     "Nowy Rok"
+    ]
+   },
+   "check_in": "2027-01-01",
+   "check_out": "2027-01-02",
+   "price_source": "ryanair",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 1.22,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
    "id": "KRK-LTN-202612262030-202612271625",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -37677,6 +37431,87 @@
    "not_pearl_because": [
     "za drogo",
     "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-MAN-202612232050-202612260815",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "MAN",
+   "city": "Manchester",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-23T20:50:00",
+   "out_arr": "2026-12-23T22:35:00",
+   "in_dep": "2026-12-26T08:15:00",
+   "in_arr": "2026-12-26T11:50:00",
+   "flights": [
+    "FR2142",
+    "FR2148"
+   ],
+   "price_flights": 833.47,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2026-12-23T18:20:00",
+     "back_home": "2026-12-26T13:35:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2026-12-23T17:25:00",
+     "back_home": "2026-12-26T14:30:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 120.98,
+     "detail": "autobus FlixBus 17:50 z Katowic, powrót 15:20 z lotniska",
+     "leave_home": "2026-12-23T17:20:00",
+     "back_home": "2026-12-26T16:45:00"
+    }
+   ],
+   "access_mode": "public",
+   "access_cost": 90.0,
+   "access_detail": "komunikacja publiczna w obie strony",
+   "leave_home": "2026-12-23T17:25:00",
+   "back_home": "2026-12-26T14:30:00",
+   "transfer": {
+    "pp": 42.44,
+    "minutes": 20,
+    "how": "Pociąg z lotniska do Manchester Piccadilly (co ok. 10 min)",
+    "target_city": "Manchester"
+   },
+   "total": 965.91,
+   "nights": 3,
+   "hours_on_site": 55.3,
+   "leave_centre": "2026-12-26T06:40:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-23",
+   "check_out": "2026-12-26",
+   "price_source": "ryanair",
+   "median_flights": 712.96,
+   "median_n": 2,
+   "vs_median": 1.17,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "brak porównania"
    ]
   },
   {
@@ -37908,87 +37743,6 @@
    ]
   },
   {
-   "id": "KRK-MAN-202612232050-202612260815",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "MAN",
-   "city": "Manchester",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-23T20:50:00",
-   "out_arr": "2026-12-23T22:35:00",
-   "in_dep": "2026-12-26T08:15:00",
-   "in_arr": "2026-12-26T11:50:00",
-   "flights": [
-    "FR2142",
-    "FR2148"
-   ],
-   "price_flights": 837.94,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 234.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
-     "leave_home": "2026-12-23T18:20:00",
-     "back_home": "2026-12-26T13:35:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2026-12-23T17:25:00",
-     "back_home": "2026-12-26T14:30:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 120.98,
-     "detail": "autobus FlixBus 17:50 z Katowic, powrót 15:20 z lotniska",
-     "leave_home": "2026-12-23T17:20:00",
-     "back_home": "2026-12-26T16:45:00"
-    }
-   ],
-   "access_mode": "public",
-   "access_cost": 90.0,
-   "access_detail": "komunikacja publiczna w obie strony",
-   "leave_home": "2026-12-23T17:25:00",
-   "back_home": "2026-12-26T14:30:00",
-   "transfer": {
-    "pp": 42.44,
-    "minutes": 20,
-    "how": "Pociąg z lotniska do Manchester Piccadilly (co ok. 10 min)",
-    "target_city": "Manchester"
-   },
-   "total": 970.38,
-   "nights": 3,
-   "hours_on_site": 55.3,
-   "leave_centre": "2026-12-26T06:40:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-23",
-   "check_out": "2026-12-26",
-   "price_source": "ryanair",
-   "median_flights": 715.2,
-   "median_n": 2,
-   "vs_median": 1.17,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "brak porównania"
-   ]
-  },
-  {
    "id": "KTW-STN-202701051945-202701061615",
    "carrier": "Ryanair",
    "origin": "KTW",
@@ -38205,13 +37959,84 @@
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 2.43,
+   "vs_median": 2.4,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-STN-202701010745-202701031010",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-01-01T07:45:00",
+   "out_arr": "2027-01-01T09:15:00",
+   "in_dep": "2027-01-03T10:10:00",
+   "in_arr": "2027-01-03T13:30:00",
+   "flights": [
+    "FR2363",
+    "FR2362"
+   ],
+   "price_flights": 636.92,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 234.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+     "leave_home": "2027-01-01T05:15:00",
+     "back_home": "2027-01-03T15:15:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 127.98,
+     "detail": "autobus FlixBus 04:35 z Katowic, powrót 15:20 z lotniska",
+     "leave_home": "2027-01-01T04:05:00",
+     "back_home": "2027-01-03T16:45:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 117.3,
+   "access_detail": "paliwo 73 zł + parking 3 doby 90 zł + autostrada 72 zł",
+   "leave_home": "2027-01-01T05:15:00",
+   "back_home": "2027-01-03T15:15:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 977.0,
+   "nights": 2,
+   "hours_on_site": 45.5,
+   "leave_centre": "2027-01-03T08:05:00",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03",
+    "long": true,
+    "holidays": [
+     "Nowy Rok"
+    ]
+   },
+   "check_in": "2027-01-01",
+   "check_out": "2027-01-03",
+   "price_source": "ryanair",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 1.22,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -38678,9 +38503,9 @@
    "check_in": "2027-01-30",
    "check_out": "2027-01-31",
    "price_source": "ryanair",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 0.92,
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 0.86,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -40737,9 +40562,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 1.98,
+   "vs_median": 1.99,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -40817,9 +40642,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 1.98,
+   "vs_median": 1.99,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -41515,7 +41340,7 @@
    "check_in": "2027-01-02",
    "check_out": "2027-01-03",
    "price_source": "ryanair",
-   "median_flights": 625.2,
+   "median_flights": 627.42,
    "median_n": 6,
    "vs_median": 1.53,
    "pearl": false,
@@ -41589,9 +41414,9 @@
    "check_in": "2026-12-24",
    "check_out": "2026-12-26",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 2.66,
+   "vs_median": 2.62,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -41821,9 +41646,9 @@
    "check_in": "2027-01-02",
    "check_out": "2027-01-03",
    "price_source": "ryanair",
-   "median_flights": 484.6,
+   "median_flights": 480.13,
    "median_n": 13,
-   "vs_median": 2.08,
+   "vs_median": 2.1,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -41899,9 +41724,9 @@
    "check_in": "2027-02-13",
    "check_out": "2027-02-14",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 2.83,
+   "vs_median": 2.8,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -42136,9 +41961,9 @@
    "check_in": "2027-02-12",
    "check_out": "2027-02-14",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 2.85,
+   "vs_median": 2.81,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -42278,9 +42103,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-03",
    "price_source": "ryanair",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 1.08,
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 1.0,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -42585,9 +42410,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
    "price_source": "ryanair",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 1.14,
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 1.06,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -42968,87 +42793,9 @@
    "check_in": "2027-01-01",
    "check_out": "2027-01-02",
    "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 1.41,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-DUB-202702201805-202702211135",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "DUB",
-   "city": "Dublin",
-   "country": "Irlandia",
-   "out_dep": "2027-02-20T18:05:00",
-   "out_arr": "2027-02-20T20:10:00",
-   "in_dep": "2027-02-21T11:35:00",
-   "in_arr": "2027-02-21T15:25:00",
-   "flights": [
-    "FR2024",
-    "FR2030"
-   ],
-   "price_flights": 1056.72,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 174.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
-     "leave_home": "2027-02-20T15:35:00",
-     "back_home": "2027-02-21T17:10:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-02-20T14:40:00",
-     "back_home": "2027-02-21T18:05:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 69.98,
-     "detail": "autobus FlixBus 12:40 z Katowic, powrót 18:40 z lotniska",
-     "leave_home": "2027-02-20T12:10:00",
-     "back_home": "2027-02-21T20:10:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 12:40 z Katowic, powrót 18:40 z lotniska",
-   "leave_home": "2027-02-20T12:10:00",
-   "back_home": "2027-02-21T20:10:00",
-   "transfer": {
-    "pp": 71.16,
-    "minutes": 35,
-    "how": "Autobus Aircoach lub Airlink 747 do centrum",
-    "target_city": "Dublin"
-   },
-   "total": 1197.86,
-   "nights": 1,
-   "hours_on_site": 12.5,
-   "leave_centre": "2027-02-21T09:45:00",
-   "window": {
-    "from": "2027-02-20",
-    "to": "2027-02-21",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-02-20",
-   "check_out": "2027-02-21",
-   "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 1.44,
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 1.37,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -43124,6 +42871,76 @@
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-DUB-202702201805-202702211135",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "DUB",
+   "city": "Dublin",
+   "country": "Irlandia",
+   "out_dep": "2027-02-20T18:05:00",
+   "out_arr": "2027-02-20T20:10:00",
+   "in_dep": "2027-02-21T11:35:00",
+   "in_arr": "2027-02-21T15:25:00",
+   "flights": [
+    "FR2024",
+    "FR2030"
+   ],
+   "price_flights": 1061.17,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 174.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+     "leave_home": "2027-02-20T15:35:00",
+     "back_home": "2027-02-21T17:10:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-02-20T14:40:00",
+     "back_home": "2027-02-21T18:05:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 87.3,
+   "access_detail": "paliwo 73 zł + parking 1 doba 30 zł + autostrada 72 zł",
+   "leave_home": "2027-02-20T15:35:00",
+   "back_home": "2027-02-21T17:10:00",
+   "transfer": {
+    "pp": 71.16,
+    "minutes": 35,
+    "how": "Autobus Aircoach lub Airlink 747 do centrum",
+    "target_city": "Dublin"
+   },
+   "total": 1219.63,
+   "nights": 1,
+   "hours_on_site": 12.5,
+   "leave_centre": "2027-02-21T09:45:00",
+   "window": {
+    "from": "2027-02-20",
+    "to": "2027-02-21",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-02-20",
+   "check_out": "2027-02-21",
+   "price_source": "ryanair",
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 1.41,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -43666,9 +43483,9 @@
    "check_in": "2026-12-19",
    "check_out": "2026-12-20",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 3.15,
+   "vs_median": 3.11,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -43692,7 +43509,7 @@
     "FR1466",
     "FR5756"
    ],
-   "price_flights": 1157.84,
+   "price_flights": 1162.29,
    "scanned_for": 2,
    "access": [
     {
@@ -43731,7 +43548,7 @@
     "how": "Darmowy shuttle AirRail do stacji Birmingham International, potem pociąg do New Street",
     "target_city": "Birmingham"
    },
-   "total": 1275.56,
+   "total": 1280.01,
    "nights": 1,
    "hours_on_site": 9.8,
    "leave_centre": "2027-02-21T07:25:00",
@@ -43744,9 +43561,9 @@
    "check_in": "2027-02-20",
    "check_out": "2027-02-21",
    "price_source": "ryanair",
-   "median_flights": 544.83,
+   "median_flights": 549.28,
    "median_n": 5,
-   "vs_median": 2.13,
+   "vs_median": 2.12,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -43823,83 +43640,6 @@
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
-   "id": "KRK-STN-202702191930-202702210810",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "STN",
-   "city": "Londyn",
-   "country": "Wielka Brytania",
-   "out_dep": "2027-02-19T19:30:00",
-   "out_arr": "2027-02-19T21:00:00",
-   "in_dep": "2027-02-21T08:10:00",
-   "in_arr": "2027-02-21T11:30:00",
-   "flights": [
-    "FR2435",
-    "FR2499"
-   ],
-   "price_flights": 997.93,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2027-02-19T17:00:00",
-     "back_home": "2027-02-21T13:15:00"
-    },
-    {
-     "mode": "public",
-     "fixed": 0.0,
-     "per_person": 90.0,
-     "detail": "komunikacja publiczna w obie strony",
-     "leave_home": "2027-02-19T16:05:00",
-     "back_home": "2027-02-21T14:10:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 69.98,
-     "detail": "autobus FlixBus 16:55 z Katowic, powrót 12:00 z lotniska",
-     "leave_home": "2027-02-19T16:25:00",
-     "back_home": "2027-02-21T13:30:00"
-    }
-   ],
-   "access_mode": "bus",
-   "access_cost": 69.98,
-   "access_detail": "autobus FlixBus 16:55 z Katowic, powrót 12:00 z lotniska",
-   "leave_home": "2027-02-19T16:25:00",
-   "back_home": "2027-02-21T13:30:00",
-   "transfer": {
-    "pp": 222.78,
-    "minutes": 50,
-    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
-    "target_city": "Londyn"
-   },
-   "total": 1290.69,
-   "nights": 2,
-   "hours_on_site": 31.8,
-   "leave_centre": "2027-02-21T06:05:00",
-   "window": {
-    "from": "2027-02-20",
-    "to": "2027-02-21",
-    "long": false,
-    "holidays": []
-   },
-   "check_in": "2027-02-19",
-   "check_out": "2027-02-21",
-   "price_source": "ryanair",
-   "median_flights": 524.12,
-   "median_n": 43,
-   "vs_median": 1.9,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
     "zwykła cena"
    ]
   },
@@ -44054,13 +43794,90 @@
    "check_in": "2027-01-02",
    "check_out": "2027-01-03",
    "price_source": "ryanair",
-   "median_flights": 350.11,
+   "median_flights": 354.56,
    "median_n": 22,
-   "vs_median": 3.29,
+   "vs_median": 3.25,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
     "za krótko na miejscu",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-STN-202702191930-202702210810",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "STN",
+   "city": "Londyn",
+   "country": "Wielka Brytania",
+   "out_dep": "2027-02-19T19:30:00",
+   "out_arr": "2027-02-19T21:00:00",
+   "in_dep": "2027-02-21T08:10:00",
+   "in_arr": "2027-02-21T11:30:00",
+   "flights": [
+    "FR2435",
+    "FR2499"
+   ],
+   "price_flights": 1013.85,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2027-02-19T17:00:00",
+     "back_home": "2027-02-21T13:15:00"
+    },
+    {
+     "mode": "public",
+     "fixed": 0.0,
+     "per_person": 90.0,
+     "detail": "komunikacja publiczna w obie strony",
+     "leave_home": "2027-02-19T16:05:00",
+     "back_home": "2027-02-21T14:10:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 69.98,
+     "detail": "autobus FlixBus 16:55 z Katowic, powrót 12:00 z lotniska",
+     "leave_home": "2027-02-19T16:25:00",
+     "back_home": "2027-02-21T13:30:00"
+    }
+   ],
+   "access_mode": "bus",
+   "access_cost": 69.98,
+   "access_detail": "autobus FlixBus 16:55 z Katowic, powrót 12:00 z lotniska",
+   "leave_home": "2027-02-19T16:25:00",
+   "back_home": "2027-02-21T13:30:00",
+   "transfer": {
+    "pp": 222.78,
+    "minutes": 50,
+    "how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min",
+    "target_city": "Londyn"
+   },
+   "total": 1306.61,
+   "nights": 2,
+   "hours_on_site": 31.8,
+   "leave_centre": "2027-02-21T06:05:00",
+   "window": {
+    "from": "2027-02-20",
+    "to": "2027-02-21",
+    "long": false,
+    "holidays": []
+   },
+   "check_in": "2027-02-19",
+   "check_out": "2027-02-21",
+   "price_source": "ryanair",
+   "median_flights": 524.12,
+   "median_n": 43,
+   "vs_median": 1.93,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
     "zwykła cena"
    ]
   },
@@ -44286,9 +44103,9 @@
    "check_in": "2026-12-26",
    "check_out": "2026-12-27",
    "price_source": "ryanair",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 1.35,
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 1.25,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -45364,9 +45181,9 @@
    "check_in": "2026-12-19",
    "check_out": "2026-12-20",
    "price_source": "ryanair",
-   "median_flights": 732.03,
-   "median_n": 10,
-   "vs_median": 1.85,
+   "median_flights": 753.5,
+   "median_n": 8,
+   "vs_median": 1.8,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -45552,7 +45369,7 @@
     "FR2174",
     "FR2175"
    ],
-   "price_flights": 1393.8,
+   "price_flights": 1389.33,
    "scanned_for": 2,
    "access": [
     {
@@ -45591,7 +45408,7 @@
     "how": "Autobus Flibco z lotniska Memmingen do Monachium (ZOB Hackerbrücke), nowa linia od 1 października 2026; bilety od 6,99 EUR, cena zależy od terminu",
     "target_city": "Monachium"
    },
-   "total": 1543.26,
+   "total": 1538.79,
    "nights": 1,
    "hours_on_site": 11.8,
    "leave_centre": "2026-12-20T06:30:00",
@@ -45606,7 +45423,7 @@
    "price_source": "ryanair",
    "median_flights": 337.88,
    "median_n": 13,
-   "vs_median": 4.13,
+   "vs_median": 4.11,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -45928,80 +45745,6 @@
    ]
   },
   {
-   "id": "KRK-BRS-202612260545-202612270900",
-   "carrier": "Ryanair",
-   "origin": "KRK",
-   "origin_name": "Krakow-Balice",
-   "dest": "BRS",
-   "city": "Bristol",
-   "country": "Wielka Brytania",
-   "out_dep": "2026-12-26T05:45:00",
-   "out_arr": "2026-12-26T07:25:00",
-   "in_dep": "2026-12-27T09:00:00",
-   "in_arr": "2026-12-27T12:35:00",
-   "flights": [
-    "FR5518",
-    "FR5516"
-   ],
-   "price_flights": 1485.42,
-   "scanned_for": 2,
-   "access": [
-    {
-     "mode": "car",
-     "fixed": 204.59,
-     "per_person": 0.0,
-     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-     "leave_home": "2026-12-26T03:15:00",
-     "back_home": "2026-12-27T14:20:00"
-    },
-    {
-     "mode": "bus",
-     "fixed": 0.0,
-     "per_person": 137.98,
-     "detail": "autobus FlixBus 02:35 z Katowic, powrót 15:20 z lotniska",
-     "leave_home": "2026-12-26T02:05:00",
-     "back_home": "2026-12-27T16:45:00"
-    }
-   ],
-   "access_mode": "car",
-   "access_cost": 102.3,
-   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
-   "leave_home": "2026-12-26T03:15:00",
-   "back_home": "2026-12-27T14:20:00",
-   "transfer": {
-    "pp": 100.78,
-    "minutes": 35,
-    "how": "Autobus Airport Flyer A1 do centrum (Bus Station / Temple Meads)",
-    "target_city": "Bristol"
-   },
-   "total": 1688.5,
-   "nights": 1,
-   "hours_on_site": 22.7,
-   "leave_centre": "2026-12-27T07:10:00",
-   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-27",
-    "long": true,
-    "holidays": [
-     "Wigilia Bożego Narodzenia",
-     "Boże Narodzenie (pierwszy dzień)",
-     "Boże Narodzenie (drugi dzień)"
-    ]
-   },
-   "check_in": "2026-12-26",
-   "check_out": "2026-12-27",
-   "price_source": "ryanair",
-   "median_flights": 609.53,
-   "median_n": 13,
-   "vs_median": 2.44,
-   "pearl": false,
-   "not_pearl_because": [
-    "za drogo",
-    "za krótko na miejscu",
-    "zwykła cena"
-   ]
-  },
-  {
    "id": "KRK-MAD-202701011550-202701031700",
    "carrier": "Ryanair",
    "origin": "KRK",
@@ -46077,6 +45820,80 @@
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
+    "zwykła cena"
+   ]
+  },
+  {
+   "id": "KRK-BRS-202612260545-202612270900",
+   "carrier": "Ryanair",
+   "origin": "KRK",
+   "origin_name": "Krakow-Balice",
+   "dest": "BRS",
+   "city": "Bristol",
+   "country": "Wielka Brytania",
+   "out_dep": "2026-12-26T05:45:00",
+   "out_arr": "2026-12-26T07:25:00",
+   "in_dep": "2026-12-27T09:00:00",
+   "in_arr": "2026-12-27T12:35:00",
+   "flights": [
+    "FR5518",
+    "FR5516"
+   ],
+   "price_flights": 1489.87,
+   "scanned_for": 2,
+   "access": [
+    {
+     "mode": "car",
+     "fixed": 204.59,
+     "per_person": 0.0,
+     "detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+     "leave_home": "2026-12-26T03:15:00",
+     "back_home": "2026-12-27T14:20:00"
+    },
+    {
+     "mode": "bus",
+     "fixed": 0.0,
+     "per_person": 137.98,
+     "detail": "autobus FlixBus 02:35 z Katowic, powrót 15:20 z lotniska",
+     "leave_home": "2026-12-26T02:05:00",
+     "back_home": "2026-12-27T16:45:00"
+    }
+   ],
+   "access_mode": "car",
+   "access_cost": 102.3,
+   "access_detail": "paliwo 73 zł + parking 2 doby 60 zł + autostrada 72 zł",
+   "leave_home": "2026-12-26T03:15:00",
+   "back_home": "2026-12-27T14:20:00",
+   "transfer": {
+    "pp": 100.78,
+    "minutes": 35,
+    "how": "Autobus Airport Flyer A1 do centrum (Bus Station / Temple Meads)",
+    "target_city": "Bristol"
+   },
+   "total": 1692.95,
+   "nights": 1,
+   "hours_on_site": 22.7,
+   "leave_centre": "2026-12-27T07:10:00",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "long": true,
+    "holidays": [
+     "Wigilia Bożego Narodzenia",
+     "Boże Narodzenie (pierwszy dzień)",
+     "Boże Narodzenie (drugi dzień)"
+    ]
+   },
+   "check_in": "2026-12-26",
+   "check_out": "2026-12-27",
+   "price_source": "ryanair",
+   "median_flights": 609.53,
+   "median_n": 13,
+   "vs_median": 2.44,
+   "pearl": false,
+   "not_pearl_because": [
+    "za drogo",
+    "za krótko na miejscu",
     "zwykła cena"
    ]
   },
@@ -46290,9 +46107,9 @@
    "check_in": "2027-01-02",
    "check_out": "2027-01-03",
    "price_source": "ryanair",
-   "median_flights": 699.29,
-   "median_n": 8,
-   "vs_median": 1.96,
+   "median_flights": 752.16,
+   "median_n": 7,
+   "vs_median": 1.83,
    "pearl": false,
    "not_pearl_because": [
     "za drogo",
@@ -47035,11 +46852,20 @@
    ]
   }
  ],
- "new_pearls": [
-  "KRK-SNN-202701222025-202701241725",
-  "KRK-CIA-202701221915-202701240620",
-  "KRK-LBA-202701222020-202701240935",
-  "KRK-LBA-202703052020-202703070935"
+ "new_pearls": [],
+ "not_listed": [
+  {
+   "id": "KTW-LTN-202612311945-202701020925",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "KRK-CPH-202612312110-202701022005",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "KRK-CDG-202612312000-202701021455",
+   "checked": "2026-12-18"
+  }
  ],
  "packages": [
   {
@@ -47113,6 +46939,29 @@
   },
   {
    "supplier": "Itaka",
+   "title": "Ratonda Centrum Hotels",
+   "dest": "Vilnius",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2027-01-01",
+   "out_dep": "2027-01-01T06:15",
+   "in_date": "2027-01-03",
+   "in_arr": "2027-01-03T09:50",
+   "price_pp": 1525.0,
+   "catalog_pp": 1525.0,
+   "lowest_30d_pp": null,
+   "meal": "Śniadania",
+   "photo": "https://s.content4travel.com/pim-itk/hbx65520_0_c5d091aff3.jpg",
+   "url": "https://www.itaka.pl/wczasy/litwa/wilno/ratonda-centrum-hotels,HBX65520/?id%5B0%5D=CgVJdGFrYRIEVklUWBoDUExOIghIQlg2NTUyMCgEOgRLTDIwQgYIgNnb2QZKBgiAn%2BbZBlACYgUKA0tSS2oFCgNWTk9yCAoGRFA2MDEzegUKA1ZOT4IBBQoDS1JLigEICgZEUDYwMTOSAQYIgNnb2QaaAQYIgJ%2Fm2QaiAQgKBkRCVC5TVKoBAwoBRuIBCQoHQmx1ZVNreeoBCQoHQmx1ZVNrefIBBQoDSEJY",
+   "origin": "KRK",
+   "window": {
+    "from": "2027-01-01",
+    "to": "2027-01-03"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
    "title": "NYX Hotel Dublin Portobello",
    "dest": "Dublin",
    "kind": "holidays",
@@ -47151,6 +47000,29 @@
    "photo": "https://s.content4travel.com/pim-itk/AITNAPKAKC_0_efe863d3e8.webp",
    "url": "https://www.itaka.pl/wczasy/wlochy/kampania/napoli's-gold-hotel,AITNAPKAKC/?id%5B0%5D=CgVJdGFrYRIEVklUWBoDUExOIgpBSVROQVBLQUtDKAQ6BEtMMjBCBgiAwbHZBkoGCICqwdkGUAJiBQoDS1RXagUKA05BUHIICgZEUDUwMTR6BQoDTkFQggEFCgNLVFeKAQgKBkRQNTAxNJIBBgiAwbHZBpoBBgiAqsHZBqIBDAoKUk1TRERCMDAwMKoBAwoBVeIBCQoHQmx1ZVNreeoBCQoHQmx1ZVNrefIBBQoDT1RT",
    "origin": "KTW",
+   "window": {
+    "from": "2026-12-24",
+    "to": "2026-12-27"
+   },
+   "hours_confirmed": true
+  },
+  {
+   "supplier": "Itaka",
+   "title": "Village Hotel Edinburgh",
+   "dest": "Edinburgh",
+   "kind": "holidays",
+   "nights": 2,
+   "out_date": "2026-12-24",
+   "out_dep": "2026-12-24T10:25",
+   "in_date": "2026-12-27",
+   "in_arr": "2026-12-27T00:40",
+   "price_pp": 2009.0,
+   "catalog_pp": 2009.0,
+   "lowest_30d_pp": null,
+   "meal": "Bez wyżywienia",
+   "photo": "https://s.content4travel.com/pim-itk/hbx547202_0_0dd741eb19.jpg",
+   "url": "https://www.itaka.pl/wczasy/szkocja/edynburg/village-hotel-edinburgh,HBX547202/?id%5B0%5D=CgVJdGFrYRIEVklUWBoDUExOIglIQlg1NDcyMDIoBDoES0wyMEIGCIDBsdkGSgYIgIe82QZQAmIFCgNLUktqBQoDRURJcggKBkRQNTAyNHoFCgNFREmCAQUKA0tSS4oBCAoGRFA1MDI0kgEGCIDBsdkGmgEGCICHvNkGogEICgZEQkwuU1SqAQMKAVXiAQkKB0JsdWVTa3nqAQkKB0JsdWVTa3nyAQUKA0hCWA%3D%3D",
+   "origin": "KRK",
    "window": {
     "from": "2026-12-24",
     "to": "2026-12-27"
@@ -47269,29 +47141,6 @@
    "window": {
     "from": "2026-12-24",
     "to": "2026-12-27"
-   },
-   "hours_confirmed": true
-  },
-  {
-   "supplier": "Itaka",
-   "title": "Hotel Flora",
-   "dest": "Milan / Bergamo",
-   "kind": "holidays",
-   "nights": 2,
-   "out_date": "2027-01-01",
-   "out_dep": "2027-01-01T13:10",
-   "in_date": "2027-01-03",
-   "in_arr": "2027-01-03T16:55",
-   "price_pp": 2389.0,
-   "catalog_pp": 2389.0,
-   "lowest_30d_pp": null,
-   "meal": "Śniadania",
-   "photo": "https://s.content4travel.com/pim-itk/HBX53918_01_93cd7008c1.jpg",
-   "url": "https://www.itaka.pl/wczasy/wlochy/mediolan/hotel-flora,HBX53918/?id%5B0%5D=CgVJdGFrYRIEVklUWBoDUExOIghIQlg1MzkxOCgEOgRLTDIwQgYIgNnb2QZKBgiAn%2BbZBlACYgUKA0tUV2oFCgNCR1lyCAoGRFA2MDI3egUKA0JHWYIBBQoDS1RXigEICgZEUDYwMjeSAQYIgNnb2QaaAQYIgJ%2Fm2QaiAQgKBkRCVC5TVKoBAwoBRuIBCQoHQmx1ZVNreeoBCQoHQmx1ZVNrefIBBQoDSEJY",
-   "origin": "KTW",
-   "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-03"
    },
    "hours_confirmed": true
   },
