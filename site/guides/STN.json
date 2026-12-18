@@ -1,0 +1,56 @@
+{
+  "iata": "STN",
+  "airport_name": "Londyn-Stansted",
+  "target_city": "Londyn",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Londyn na weekend: darmowe muzea klasy światowej, Westminster, Tower i puby. Dojazd z Stansted jest najdroższy z całej listy, ale na miejscu da się oszczędzać.",
+  "season_note": "Zimą 3-9°C, krótkie dni i częsty deszcz; jarmarki i światełka do początku stycznia. Wszystkie główne atrakcje działają, kolejek mniej niż latem.",
+  "transfer": {"how": "Pociąg Stansted Express do Liverpool Street (ok. 47 min); tańsza, ale wolniejsza opcja to autobus/coach ok. 75-90 min", "minutes": 50, "price": 21.0, "per": "osoba, w jedną stronę (off-peak ok. 21 GBP, anytime ok. 23 GBP)", "source": "https://www.stanstedexpress.com/tickets-fares/fares"},
+  "costs": {
+    "transit_day": {"label": "dzienny cap Zone 1-2 (płatność zbliżeniowa lub Oyster)", "price": 8.9, "source": "https://www.london.gov.uk/md3464-march-2026-transport-london-fare-changes"},
+    "coffee": {"label": "flat white w kawiarni", "price": 3.6, "source": null},
+    "beer": {"label": "piwo 0,5 l (pint) w pubie", "price": 6.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 50.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Westminster i muzea", "stops": [
+      {"name": "Westminster: Big Ben, Parlament, Opactwo", "what": "Klasyczny spacer wzdłuż Tamizy od Westminster Bridge; wnętrza Opactwa płatne, z zewnątrz też efektownie.", "minutes": 60, "price": 0, "booking_tip": "Westminster Abbey ok. 30 GBP (orientacyjnie); w niedzielę zamknięte dla zwiedzających.", "source": null},
+      {"name": "St James's Park i Buckingham Palace", "what": "Spacer parkiem z pelikanami, pałac z zewnątrz; zmiana warty w wybrane dni.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "National Gallery i Trafalgar Square", "what": "Darmowa galeria z van Goghiem, Turnerem i Leonardo; plac z lwami i kolumną Nelsona.", "minutes": 90, "price": 0, "booking_tip": "Wstęp bezpłatny; wystawy czasowe płatne.", "source": null},
+      {"name": "Covent Garden i Soho", "what": "Uliczni artyści, targ i wieczorem pub lub kolacja w Chinatown.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "South Bank i Tate Modern", "what": "Darmowe muzeum sztuki nowoczesnej i spacer promenadą z widokiem na St Paul's.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Tower i City", "stops": [
+      {"name": "Tower of London", "what": "Twierdza z klejnotami koronnymi, Białą Wieżą i kruki; zwiedzaj z Beefeater guide (wliczone).", "minutes": 150, "price": 38.0, "booking_tip": "Cena online 38 GBP; kupuj na hrp.org.uk, niedzielne rezerwacje szybko znikają.", "source": "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/?Step=View"},
+      {"name": "Tower Bridge (spacer)", "what": "Przejście przez most za darmo; wystawa na szklanych chodnikach płatna osobno (ok. 14 GBP).", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "St Paul's Cathedral (z zewnątrz) i Millennium Bridge", "what": "Kopuła Wrena i most łączący katedrę z Tate Modern; wnętrze płatne (ok. 25 GBP orientacyjnie).", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Borough Market lub Leadenhall Market", "what": "Targi spożywcze; Borough bywa zamknięty lub z ograniczeniami w niedzielę - sprawdź godziny.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": [
+    "Fish and chips w pubie: ok. 14-18 GBP",
+    "Sunday roast w pubie (niedziela!): ok. 18-24 GBP",
+    "Pie and mash: ok. 8-12 GBP",
+    "Kanapka z sieciówki (Pret, Tesco meal deal): ok. 4-6 GBP",
+    "Indyjskie curry na Brick Lane: ok. 12-16 GBP"
+  ],
+  "free": [
+    "British Museum",
+    "National Gallery",
+    "Tate Modern",
+    "Natural History Museum i V&A (w South Kensington)",
+    "Hyde Park, St James's Park",
+    "Spacer po Tower Bridge i South Bank"
+  ],
+  "tips": [
+    "Stansted Express kosztuje najwięcej z tras; autobus (coach, np. National Express) jest tańszy, ale trwa 75-90 min.",
+    "Płać kartą zbliżeniową w metrze: cap dzienny w Strefach 1-2 to 8,90 GBP; Oyster nie działa na Stansted Express.",
+    "Tower of London rezerwuj z wyprzedzeniem, zwłaszcza niedzielę.",
+    "Sunday roast to niedzielna tradycja - zarezerwuj stolik.",
+    "Wiele muzeów jest bezpłatnych, ale prosi o dobrowolną darowiznę.",
+    "Ceny noclegów są wysokie; Stansted i okolice Liverpool Street bywają tańsze niż Zone 1."
+  ],
+  "budget_per_person": {"entries": 38.0, "transit": 17.8, "food": 55.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum; transit to dwa dzienne capy"}
+}

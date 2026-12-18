@@ -1,0 +1,56 @@
+{
+  "iata": "BCN",
+  "airport_name": "Barcelona-El Prat",
+  "target_city": "Barcelona",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Gaudí, wąskie uliczki Barri Gòtic, plaża i tapas do późna. W 2026 trwa Rok Gaudíego (100. rocznica śmierci), więc największe atrakcje są zatłoczone.",
+  "season_note": "Zimą 10-15°C, zwykle słonecznie; mniej turystów i niższe ceny noclegów. Większość atrakcji działa normalnie, plażowanie odpada.",
+  "transfer": {"how": "Aerobús A1 (T1) lub A2 (T2) do Plaça Catalunya", "minutes": 35, "price": 7.75, "per": "osoba, w jedną stronę", "source": "https://aerobusbarcelona.es/fares/?lang=en"},
+  "costs": {
+    "transit_day": {"label": "T-Casual 10 przejazdów (do dzielenia we dwoje); centrum i tak głównie pieszo", "price": 12.15, "source": null},
+    "coffee": {"label": "cortado lub kawa w barze", "price": 2.0, "source": null},
+    "beer": {"label": "caña / piwo 0,33-0,5 l w barze", "price": 3.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 50.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Gaudí i Gòtic", "stops": [
+      {"name": "Sagrada Família", "what": "Wnętrze bazyliki z kolumnami jak drzewa i światłem przez witraże; wejście z audioprzewodnikiem.", "minutes": 120, "price": 26.0, "booking_tip": "Kupuj tylko na sagradafamilia.org, najlepiej z kilkutygodniowym wyprzedzeniem; w 2026 mogą obowiązywać dopłaty rocznicowe - sprawdź cenę przy zakupie.", "source": "https://sagradafamilia.org/en/web/guest/prices"},
+      {"name": "Passeig de Gràcia: Casa Batlló i La Pedrera z zewnątrz", "what": "Fasady Gaudíego i modernizmu przy bulwarze; wnętrza kosztują 30-40 EUR, więc zwykle wystarczy zobaczyć z ulicy.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Barri Gòtic i katedra", "what": "Labirynt uliczek, Plaça Sant Jaume, katedra Santa Eulàlia i dziedziniec z gęsiami; wejście do katedry bywa płatne poza modlitwą.", "minutes": 90, "price": 0, "booking_tip": "Wejście turystyczne do katedry ok. 9 EUR (orientacyjnie); wejście bezpłatne w godzinach modlitwy.", "source": null},
+      {"name": "La Boqueria i La Rambla", "what": "Targ z owocami, szynką i świeżymi sokami; ceny przy głównym wejściu turystyczne, lepiej kupować w głębi hali.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Barceloneta i zachód słońca", "what": "Spacer plażą i promenadą, na kolację tapas w okolicy Barcelonety lub El Born.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Montjuïc i El Born", "stops": [
+      {"name": "Park Güell", "what": "Mozaiki, jaszczurka i widok na miasto; strefa płatna to tylko część parku, reszta jest darmowa.", "minutes": 90, "price": 10.0, "booking_tip": "Bilet kupuj online z konkretną godziną; w niedzielę rano mniej osób.", "source": null},
+      {"name": "El Born i Santa Maria del Mar", "what": "Gotycka bazylika morska i klimatyczne uliczki; wejście do kościoła kosztuje kilka euro, na zewnątrz wystarcza.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Mercat de Santa Caterina", "what": "Kolorowy dach i hala targowa, tańsza i spokojniejsza niż Boqueria; dobre miejsce na brunch.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Parc de la Ciutadella", "what": "Park z fontanną, stawem i zoo obok; spokojny spacer przed drogą na lotnisko.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": [
+    "Menú del día w dni robocze w lokalnych knajpach: ok. 13-16 EUR (w niedzielę rzadko)",
+    "Patatas bravas, croquetas, pimientos de Padrón: ok. 5-8 EUR za talerzyk w tapas barze",
+    "Bocadillo z jamón lub tortilla: ok. 4-6 EUR",
+    "Paella w niezłej knajpie: ok. 18-22 EUR/os. (unikaj Rambli)",
+    "Churros z czekoladą: ok. 5-7 EUR"
+  ],
+  "free": [
+    "Barri Gòtic i spacer po uliczkach",
+    "Plaża Barceloneta",
+    "Parc de la Ciutadella",
+    "Bunkers del Carmel (widok z góry; dojście ok. 15 min z metra)",
+    "Montjuïc: park, ogrody i zachód słońca",
+    "Niektóre muzea bezpłatne w niedzielę po południu, np. Muzeum Picassa (od 15:00, rezerwacja zalecana)"
+  ],
+  "tips": [
+    "Rezerwuj Sagradę z góry - bilety na wybrane godziny wyprzedają się tygodnie wcześniej.",
+    "Uważaj na kieszonkowców na Rambli, w metrze i w tłumie przy Sagradzie.",
+    "Bilet T-Casual (10 przejazdów) możesz dzielić we dwoje; obowiązuje metro, tramwaj i autobus, ale nie Aerobús. Alternatywa z lotniska: pociąg R2 Nord (obowiązuje T-Casual, ok. 30 min, tańszy niż Aerobús).",
+    "Kuchnia w Barcelonie je się późno: obiad 14:00-15:30, kolacja od 21:00.",
+    "Pierwsza niedziela miesiąca: wiele muzeów miejskich jest darmowych.",
+    "Cena Aerobúsa na oficjalnej stronie bywa 7,45-7,75 EUR; sprawdź bieżącą stawkę."
+  ],
+  "budget_per_person": {"entries": 36.0, "transit": 7.0, "food": 55.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum"}
+}

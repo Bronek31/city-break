@@ -1,0 +1,139 @@
+{
+  "iata": "GLA",
+  "airport_name": "Glasgow",
+  "target_city": "Glasgow",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Przyjazne, ceglane miasto z darmowymi muzeami, wspaniałą sceną muzyczną i pubami; dobra baza do spokojnego weekendu.",
+  "season_note": "Zimą ok. 1-6 °C, zmierzch o 15:30, często deszcz; muzea są ratunkiem.",
+  "transfer": {
+    "how": "Autobus Glasgow Airport Express 500 do centrum",
+    "minutes": 25,
+    "price": 10.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://firstbus.co.uk/greater-glasgow/routes-and-maps/glasgow-airport-express/glasgow-airport-express-tickets"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dzienny metra SPT (Smartcard)",
+      "price": 3.4,
+      "source": "https://www.spt.co.uk/about-us/news/subway-fares-revised-for-2026/"
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l (pint) w pubie",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i West End",
+      "stops": [
+        {
+          "name": "Glasgow Cathedral",
+          "what": "Średniowieczna katedra, wejście bezpłatne.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Necropolis",
+          "what": "Wiktoriański cmentarz na wzgórzu z widokiem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Merchant City i George Square",
+          "what": "Miejski rynek i kamienice.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kelvingrove Art Gallery and Museum",
+          "what": "Jedno z najlepszych darmowych muzeów w Wielkiej Brytanii.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "University of Glasgow i Hunterian",
+          "what": "Kampus, który wygląda jak Hogwart.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Rzeka lub Mackintosh",
+      "stops": [
+        {
+          "name": "Riverside Museum",
+          "what": "Muzeum transportu nad rzeką, darmowe.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Dom Mackintosha (Hunterian)",
+          "what": "Secesyjne wnętrza Mackintosha; sprawdź otwarcie.",
+          "minutes": 60,
+          "price": 8.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Buchanan Street i Style Mile",
+          "what": "Zakupy i kawa.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Haggis z neeps i tatties ok. 14 £",
+    "Fish supper ok. 11 £",
+    "Tablet (słodycze) ok. 3 £",
+    "Whisky w pubie ok. 5-8 £"
+  ],
+  "free": [
+    "Kelvingrove Art Gallery",
+    "Riverside Museum",
+    "Glasgow Cathedral i Necropolis",
+    "Murals City Centre"
+  ],
+  "tips": [
+    "Cena Airport Express 10 £ za pojedynczy przejazd; bilet powrotny 16 £.",
+    "Metro Subway (okrążenie) jest tanie, ale w centrum chodzi się pieszo.",
+    "Weekendy wieczorem – rezerwuj stolik w popularnych pubach.",
+    "W niedzielę wiele muzeów otwiera się dopiero o 11:00."
+  ],
+  "budget_per_person": {
+    "entries": 8.0,
+    "transit": 6.8,
+    "food": 58.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

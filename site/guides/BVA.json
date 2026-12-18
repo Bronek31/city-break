@@ -1,0 +1,148 @@
+{
+  "iata": "BVA",
+  "airport_name": "Paryż-Beauvais",
+  "target_city": "Paryż",
+  "country": "Francja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Paryż na weekend: klasyki, spacery wzdłuż Sekwany i kawiarniane klimaty. Beauvais jest daleko, więc transfer zabiera sporą część dnia.",
+  "season_note": "Zimą chłodno i deszczowo, ale mniej turystów; w grudniu rozświetlone miasto.",
+  "transfer": {
+    "how": "Autobus Navette Paris-Beauvais do Porte Maillot (75-90 min zależnie od korków, przystanek na zachodzie Paryża)",
+    "minutes": 80,
+    "price": 17.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.aeroportparisbeauvais.com/en/shuttle"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy na komunikację (ok. 9 EUR; pojedynczy przejazd ok. 2,50)",
+      "price": 9.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa przy barze",
+      "price": 2.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 7.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w bistro, bez alkoholu",
+      "price": 60.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Île de la Cité i Luwr",
+      "stops": [
+        {
+          "name": "Katedra Notre-Dame",
+          "what": "Odbudowana po pożarze; wejście do środka darmowe, najlepiej z rezerwacją godziny.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Sainte-Chapelle",
+          "what": "Gotycka kaplica z witrażami, jedno z najładniejszych wnętrz Paryża.",
+          "minutes": 45,
+          "price": 13.0,
+          "booking_tip": "Bilet na godzinę online",
+          "source": null
+        },
+        {
+          "name": "Luwr",
+          "what": "Mona Lisa, Wenus z Milo i galerie; wybierz 2-3 skrzydła, nie próbuj zobaczyć wszystkiego.",
+          "minutes": 180,
+          "price": 22.0,
+          "booking_tip": "Rezerwacja godziny online",
+          "source": null
+        },
+        {
+          "name": "Ogród Tuileries i Pont des Arts",
+          "what": "Spacer wzdłuż Sekwany na wieczór.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Trocadéro i Wieża Eiffla",
+          "what": "Wieczorne widoki na oświetloną wieżę, bez wchodzenia.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Montmartre",
+      "stops": [
+        {
+          "name": "Sacré-Cœur",
+          "what": "Bazylika na wzgórzu z widokiem na miasto (wejście do środka darmowe).",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Place du Tertre i uliczki Montmartre",
+          "what": "Dawna dzielnica malarzy, kawiarnie i schody; rano mniej tłumu.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Moulin Rouge i bulwar Clichy",
+          "what": "Szybki rzut oka z zewnątrz po drodze do metra.",
+          "minutes": 15,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Opera Garnier z zewnątrz i pasaże",
+          "what": "Przejście przez Passage Jouffroy do Palais Royal na lunch.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Croissant i kawa w piekarni ok. 4 EUR",
+    "Jambon-beurre (kanapka) ok. 5-6 EUR",
+    "Menu dnia w bistro 15-20 EUR",
+    "Naleśniki crêpes ok. 5-8 EUR"
+  ],
+  "free": [
+    "Notre-Dame (z rezerwacją)",
+    "Sacré-Cœur",
+    "Ogród Luksemburski i Tuileries",
+    "Pont des Arts i bulwary Sekwany",
+    "Pierwsza niedziela miesiąca: część muzeów (np. Orsay) bez opłaty, sprawdź"
+  ],
+  "tips": [
+    "Beauvais leży ok. 85 km od Paryża: licz 80 min w każdą stronę i kup bilet na autobus z wyprzedzeniem.",
+    "Autobus powrotny odjeżdża z Porte Maillot ok. 3-3,5 godziny przed lotem; niedzielny wyjazd zaplanuj z zapasem.",
+    "Luwr jest otwarty w piątki do 21:00, ale w piątek pracujecie.",
+    "Uważaj na kieszonkowców w metrze i pod Sacré-Cœur."
+  ],
+  "budget_per_person": {
+    "entries": 35.0,
+    "transit": 18.0,
+    "food": 112.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

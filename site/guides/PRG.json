@@ -1,0 +1,34 @@
+{
+  "iata": "PRG",
+  "airport_name": "Praga",
+  "target_city": "Praga",
+  "country": "Czechy",
+  "currency": "CZK",
+  "checked": "2026-12",
+  "intro": "Klasyk city breaków: gotyckie Stare Miasto, zamek nad Wełtawą i tanie piwo. Zimą bywa zimno, ale mniej tłoczno.",
+  "season_note": "Zimą -2 do 5 stopni, krótki dzień, ale jarmarki w grudniu. Zamek ma krótsze godziny zimą (do 16:00).",
+  "transfer": {"how": "Autobus 59 do Veleslavín, potem metro A do centrum", "minutes": 40, "price": 50.0, "per": "osoba, w jedną stronę", "source": "https://pid.cz/en/travel-information/airport-and-stations/"},
+  "costs": {
+    "transit_day": {"label": "bilet 24 h PID (szacunek)", "price": 120.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 75.0, "source": null},
+    "beer": {"label": "piwo 0,5 l w pubie", "price": 65.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 900.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Hradczany i Mała Strona", "stops": [
+      {"name": "Zamek Praski, okrąg główny", "what": "Katedra św. Wita, Stary Pałac Królewski, Złota Uliczka.", "minutes": 180, "price": 450.0, "booking_tip": "Kup bilet na hrad.cz, uważaj na nieoficjalnych sprzedawców.", "source": "https://www.trvlogue.com/en/prague-castle-tickets-guide"},
+      {"name": "Mała Strona i Most Karola", "what": "Zejście ze wzgórza przez wąskie uliczki do mostu.", "minutes": 75, "price": 0, "booking_tip": "Most jest zatłoczony, najlepiej rano lub wieczorem.", "source": null},
+      {"name": "Rynek Staromiejski i zegar astronomiczny", "what": "Gotyckie kamienice i słynny zegar, pokaz co godzinę.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Wieża Ratuszowa na Starym Mieście", "what": "Widok z góry na rynek i dachy.", "minutes": 45, "price": 350.0, "booking_tip": "Cena szacunkowa.", "source": null}
+    ]},
+    {"title": "Dzień 2: Vyšehrad i Nové Město", "stops": [
+      {"name": "Vyšehrad", "what": "Twierdza nad rzeką z widokiem i cmentarzem zasłużonych.", "minutes": 90, "price": 0, "booking_tip": "Wstęp na teren twierdzy bezpłatny, bazylika i cmentarz płatne dodatkowo.", "source": null},
+      {"name": "Plac Wacława", "what": "Reprezentacyjny plac Nowego Miasta.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Wzgórze Petřín i wieża widokowa", "what": "Park nad miastem, kolejka linowa i mała kopia wieży Eiffla.", "minutes": 90, "price": 250.0, "booking_tip": "Cena szacunkowa za wieżę; park bezpłatny.", "source": null}
+    ]}
+  ],
+  "food": ["Smażony ser z frytkami, ok. 180-220 CZK", "Gulasz z knedlikami, ok. 220-280 CZK", "Trdelník, ok. 100-130 CZK (turystyczny)", "Pilsner Urquell w piwiarni, ok. 60-75 CZK"],
+  "free": ["Most Karola", "Stare Miasto", "Park Petřín", "Vyšehrad (teren)", "Dziedzińce zamku"],
+  "tips": ["Płać w koronach, kantory w centrum mają złe kursy.", "Kupuj bilet na komunikację w automacie lub aplikacji PID.", "Zamek rano jest mniej zatłoczony.", "Unikaj restauracji tuż przy Rynku, ceny dwukrotnie wyższe."],
+  "budget_per_person": {"entries": 1050.0, "transit": 120.0, "food": 1200.0, "note": "2 dni, bez noclegu i lotów; wartości w CZK"}
+}

@@ -1,0 +1,149 @@
+{
+  "iata": "RIX",
+  "airport_name": "Ryga",
+  "target_city": "Ryga",
+  "country": "Łotwa",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Ryga ma największy zbiór secesji w Europie, średniowieczne Stare Miasto i Centralny Rynek w dawnych hangarach na zeppeliny. Tanio jak na stolicę.",
+  "season_note": "Zimą -5 do +2 °C i możliwy śnieg; jarmark świąteczny zwykle do początku stycznia; krótkie dni.",
+  "transfer": {
+    "how": "Autobus 22 z lotniska do centrum",
+    "minutes": 30,
+    "price": 1.81,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.rigassatiksme.lv/en/tickets-and-e-ticket/types-and-prices-of-tickets-1/tickets-in-bus-no-22"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h Rīgas satiksme",
+      "price": 5.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 2.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Miasto",
+      "stops": [
+        {
+          "name": "Rynek Ratuszowy i Dom Bractwa Czarnogłowych",
+          "what": "Odbudowany dom kupców z wystawą.",
+          "minutes": 45,
+          "price": 9.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Katedra Ryska",
+          "what": "Największa katedra krajów bałtyckich.",
+          "minutes": 45,
+          "price": 5.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Kościół św. Piotra (wieża)",
+          "what": "Wieża widokowa z windą.",
+          "minutes": 45,
+          "price": 9.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Jāņa sēta i Trzej Bracia",
+          "what": "Najstarsze domy mieszkalne Rygi.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Okupacji Łotwy",
+          "what": "Wystawa o okupacji sowieckiej i nazistowskiej.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": "Wstęp bezpłatny, datek mile widziany.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Secesja i targ",
+      "stops": [
+        {
+          "name": "Ulica Alberta i Elizabetes",
+          "what": "Najwspanialsze budynki secesyjne Eisensteina.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Secesji",
+          "what": "Odtworzone mieszkanie z początku XX w.",
+          "minutes": 45,
+          "price": 9.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Centralny Rynek",
+          "what": "Pięć hal po zeppelinach, jedzenie tanio.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pomnik Wolności i bulwar",
+          "what": "Spacer wzdłuż kanału miejskiego.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Pelēkie zirņi ar speķi (szary groch z boczkiem), ok. 5-7 €",
+    "Maizes zupa (zupa chlebowa na słodko), ok. 5 €",
+    "Piragi (bułeczki z boczkiem), ok. 1 €",
+    "Zupy i dania obiadowe w barze samoobsługowym Lido, ok. 6-8 €"
+  ],
+  "free": [
+    "Pomnik Wolności",
+    "Spacer po Starym Mieście",
+    "Ulica Alberta (secesja)",
+    "Hale Centralnego Rynku",
+    "Muzeum Okupacji"
+  ],
+  "tips": [
+    "Bilet na autobus 22 kup w automacie na lotnisku lub kartą u kierowcy (1,81 € u kierowcy); od kwietnia 2026 jeździ też nocny N22.",
+    "Kawiarnie na Rynku Ratuszowym są droższe niż w dzielnicy Centrs.",
+    "Zimą ubierz buty z dobrą podeszwą - chodniki bywają oblodzone.",
+    "Niektóre muzea są zamknięte w poniedziałki.",
+    "Centralny Rynek to najtańsze jedzenie w mieście."
+  ],
+  "budget_per_person": {
+    "entries": 32.0,
+    "transit": 7.0,
+    "food": 50.0,
+    "note": "2 dni, bez noclegu i lotów; ceny wstępów szacunkowe"
+  }
+}

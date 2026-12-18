@@ -1,0 +1,140 @@
+{
+  "iata": "LTN",
+  "airport_name": "Londyn-Luton",
+  "target_city": "Londyn",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Londyn za mniej, niż myślisz: wielkie muzea są darmowe, a Tamiza i dzielnice nadają się na pieszy weekend.",
+  "season_note": "Zimą ok. 5-8 st., deszczowo i szybko robi się ciemno; w grudniu iluminacje i jarmarki.",
+  "transfer": {
+    "how": "Autobus Easybus/National Express/Green Line z Luton do centrum (pociąg: ok. 40 min, ale ok. £19-20)",
+    "minutes": 70,
+    "price": 10.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "dzienny limit płatności kartą TfL (strefy 1-2)",
+      "price": 9.3,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.4,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w pubie",
+      "price": 6.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 55.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Muzea i centrum",
+      "stops": [
+        {
+          "name": "British Museum",
+          "what": "Kamień z Rosetty, mumie i rzeźby z Partenonu; wstęp darmowy, warto zarezerwować godzinę.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Covent Garden",
+          "what": "Ulica artystów ulicznych, targi i lunch.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "National Gallery i Trafalgar Square",
+          "what": "Główna galeria malarstwa, wstęp wolny.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Whitehall, Big Ben i Westminster",
+          "what": "Spacer wzdłuż Tamizy.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "South Bank",
+          "what": "Promenada z widokiem na parlament i London Eye.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Tower i Borough",
+      "stops": [
+        {
+          "name": "Tower of London",
+          "what": "Zamek z klejnotami koronnymi; najlepsza atrakcja płatna.",
+          "minutes": 150,
+          "price": 36.0,
+          "booking_tip": "Bilety online bywają tańsze niż w kasie",
+          "source": null
+        },
+        {
+          "name": "Tower Bridge z zewnątrz",
+          "what": "Spacer przez most.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Borough Market",
+          "what": "Targ z jedzeniem; w niedzielę otwarty krócej.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Fish and chips ok. £13-16",
+    "Sunday roast w pubie ok. £17-22",
+    "Pinta piwa £6-7",
+    "Jedzenie na Borough Market ok. £8-12"
+  ],
+  "free": [
+    "British Museum",
+    "National Gallery",
+    "Tate Modern",
+    "Natural History Museum",
+    "Parki: St James's i Hyde"
+  ],
+  "tips": [
+    "Luton leży ok. 50 km od centrum: autobus 60-80 min, pociąg do St Pancras ok. 40 min, ale ok. £20.",
+    "Płać kartą zbliżeniową w metrze; limit dzienny liczy się automatycznie.",
+    "Niektóre muzea proszą o darmową rezerwację godziny.",
+    "Niedzielne połączenia z lotniska bywają rzadsze, sprawdź rozkład."
+  ],
+  "budget_per_person": {
+    "entries": 36.0,
+    "transit": 18.6,
+    "food": 106.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

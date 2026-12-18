@@ -1,0 +1,147 @@
+{
+  "iata": "ARN",
+  "airport_name": "Sztokholm-Arlanda",
+  "target_city": "Sztokholm",
+  "country": "Szwecja",
+  "currency": "SEK",
+  "checked": "2026-12",
+  "intro": "Stolica rozłożona na czternastu wyspach: stare miasto, świetne muzea i widoki znad wody. Spokojny, designerski klimat, ale drogo.",
+  "season_note": "Zimą ciemno już po 15:00 i mróz, część atrakcji na Djurgården (np. Skansen) ma krótsze godziny; w grudniu jarmarki bożonarodzeniowe.",
+  "transfer": {
+    "how": "Autobus Flygbussarna do Stockholm City Terminal (Arlanda Express jest szybszy, 18 min, ale ok. 340 SEK)",
+    "minutes": 40,
+    "price": 139.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h SL na komunikację",
+      "price": 175.0,
+      "source": "https://www.visitstockholm.com/good-to-know/public-transportation/"
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 45.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 85.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 700.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Gamla Stan i wyspa Djurgården",
+      "stops": [
+        {
+          "name": "Gamla Stan",
+          "what": "Uliczki starego miasta, plac Stortorget i katedra Storkyrkan z zewnątrz; kawa i fika w kawiarni.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Nagrody Nobla",
+          "what": "Małe, ciekawe muzeum na Stortorget, dobre na godzinę.",
+          "minutes": 60,
+          "price": 150.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Vasa",
+          "what": "Zachowany w całości XVII-wieczny okręt wojenny; najlepsza atrakcja miasta.",
+          "minutes": 120,
+          "price": 250.0,
+          "booking_tip": "Bilety online omijają kolejkę",
+          "source": null
+        },
+        {
+          "name": "Spacer po Djurgården",
+          "what": "Park, nabrzeże i widoki na zatokę; zimą krótko, bo szybko zmierzcha.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Fotografiska",
+          "what": "Muzeum fotografii w dawnej hali celnej, otwarte do późna, z widokiem na miasto.",
+          "minutes": 90,
+          "price": 245.0,
+          "booking_tip": "Wieczorem mniej ludzi",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Södermalm i widoki",
+      "stops": [
+        {
+          "name": "Monteliusvägen",
+          "what": "Darmowy punkt widokowy na Gamla Stan i ratusz, krótki spacer.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "SoFo",
+          "what": "Dzielnica sklepów vintage, kawiarni i księgarni na Södermalm.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Ratusz (Stadshuset)",
+          "what": "Wejście z przewodnikiem do sali Błękitnej i Złotej; sprawdź godziny w niedzielę.",
+          "minutes": 60,
+          "price": 120.0,
+          "booking_tip": "Zwiedzanie tylko z przewodnikiem, sprawdź termin",
+          "source": null
+        },
+        {
+          "name": "Drottninggatan i Kungsträdgården",
+          "what": "Spacer główną ulicą handlową do parku w centrum; po drodze kawa.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Köttbullar (klopsiki z puree i borówkami) ok. 150-190 SEK",
+    "Cynamonowe bułki kanelbullar w kawiarni ok. 40 SEK",
+    "Lunch dnia (dagens lunch) w dni robocze ok. 130-150 SEK; w weekend rzadziej"
+  ],
+  "free": [
+    "Gamla Stan i Stortorget",
+    "Monteliusvägen",
+    "Plac przed pałacem królewskim (Kungliga slottet)",
+    "Stacje metra T-Centralen i Kungsträdgården (sztuka w metrze)",
+    "Park Djurgården"
+  ],
+  "tips": [
+    "Stockholm Pass bywa nieopłacalny przy 2 dniach; policz atrakcje.",
+    "W komunikacji płacisz tylko aplikacją SL lub kartą; gotówki nie ma.",
+    "Arlanda Express kosztuje ok. 340 SEK i jest szybszy, ale autobus wychodzi dużo taniej.",
+    "Zimą ubierz się na mróz i wiatr od wody."
+  ],
+  "budget_per_person": {
+    "entries": 765.0,
+    "transit": 350.0,
+    "food": 1360.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "iata": "MAN",
+  "airport_name": "Manchester",
+  "target_city": "Manchester",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Industrialne miasto z muzyką, futbolem i darmowymi muzeami. Dobra opcja na weekend dla ludzi, którzy lubią klimat miejski bardziej niż klasyczne zabytki.",
+  "season_note": "Zimą 3-8°C, często deszcz i wiatr; jarmarki bożonarodzeniowe do połowy stycznia. Muzea i galerie w większości bezpłatne i działają normalnie.",
+  "transfer": {"how": "Pociąg z lotniska do Manchester Piccadilly (co ok. 10 min)", "minutes": 20, "price": 4.0, "per": "osoba, w jedną stronę (od ok. 2 do 4 GBP zależnie od biletu i pory)", "source": null},
+  "costs": {
+    "transit_day": {"label": "dzienny limit (cap) na tramwaj Metrolink / autobus Bee Network", "price": 6.0, "source": null},
+    "coffee": {"label": "flat white w kawiarni", "price": 3.4, "source": null},
+    "beer": {"label": "piwo 0,5 l (pint) w pubie", "price": 5.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 40.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Centrum i muzea", "stops": [
+      {"name": "Science and Industry Museum", "what": "Muzeum rewolucji przemysłowej w dawnej stacji kolejowej; maszyny, tkactwo, hala silników.", "minutes": 120, "price": 0, "booking_tip": "Wstęp bezpłatny; wybrane wystawy czasowe płatne.", "source": null},
+      {"name": "John Rylands Library", "what": "Neogotycka biblioteka z czytelnią jak katedra, jedno z najładniejszych wnętrz w mieście.", "minutes": 45, "price": 0, "booking_tip": "Wstęp bezpłatny; sprawdź godziny w niedzielę.", "source": null},
+      {"name": "Manchester Art Gallery", "what": "Darmowa galeria z dziełami prerafaelitów i współczesnych artystów.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "National Football Museum", "what": "Muzeum futbolu w szklanym budynku; historia piłki, trofea i atrakcje interaktywne.", "minutes": 90, "price": 15.0, "booking_tip": "Cena orientacyjna; sprawdź ofertę online.", "source": null},
+      {"name": "Northern Quarter", "what": "Dzielnica z murale, sklepami z winylami i barami; wieczorem koncerty i piwo.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Salford Quays i futbol", "stops": [
+      {"name": "Salford Quays: Imperial War Museum North", "what": "Muzeum wojny w budynku Libeskinda; darmowe, z pokazami świetlnymi co godzinę.", "minutes": 90, "price": 0, "booking_tip": "Dojazd tramwajem Metrolink do Harbour City lub MediaCityUK.", "source": null},
+      {"name": "The Lowry i MediaCityUK", "what": "Nabrzeże z galerią sztuki, teatrem i kawiarniami; krótki spacer po wodzie.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Old Trafford - stadion Manchesteru United", "what": "Zwiedzanie stadionu i muzeum klubowego dla fanów piłki; można też zobaczyć sklep i okolicę.", "minutes": 90, "price": 30.0, "booking_tip": "Cena orientacyjna za stadium tour; rezerwacja online, w dni meczowe zwiedzanie zamknięte.", "source": null}
+    ]}
+  ],
+  "food": [
+    "Fish and chips: ok. 10-13 GBP",
+    "Chicken tikka masala lub curry w Curry Mile (Rusholme): ok. 12-15 GBP",
+    "Full English breakfast: ok. 9-12 GBP",
+    "Pie z puddingiem lub pastą mięsną w pubie: ok. 12-16 GBP",
+    "Kawa i ciasto w kawiarni: ok. 7-8 GBP"
+  ],
+  "free": [
+    "Science and Industry Museum",
+    "John Rylands Library",
+    "Manchester Art Gallery",
+    "Imperial War Museum North",
+    "Manchester Cathedral",
+    "Canal Street i Castlefield (spacer)"
+  ],
+  "tips": [
+    "Centrum jest zwarte i da się obejść pieszo, bilet dzienny przyda się głównie na Salford Quays i Old Trafford.",
+    "Pociąg z lotniska bywa tani (od ok. 2 GBP w przedsprzedaży), na miejscu w automacie ok. 4 GBP.",
+    "Old Trafford tour zwykle wymaga rezerwacji; w dni meczowe zwiedzanie jest niedostępne.",
+    "Pogoda jest zmienna, weź płaszcz przeciwdeszczowy.",
+    "Ceny płatnych atrakcji są szacunkowe - sprawdź online przed zakupem."
+  ],
+  "budget_per_person": {"entries": 45.0, "transit": 6.0, "food": 38.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum; ceny atrakcji szacunkowe"}
+}

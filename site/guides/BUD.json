@@ -1,0 +1,131 @@
+{
+  "iata": "BUD",
+  "airport_name": "Budapeszt-Ferenc Liszt",
+  "target_city": "Budapeszt",
+  "country": "Węgry",
+  "currency": "HUF",
+  "checked": "2026-12",
+  "intro": "Jedno z najładniejszych miast w Europie, łaźnie termalne i knajpy w ruinach (ruin pubs). Tanie jedzenie, dobre kawiarnie i klimat na cały weekend.",
+  "season_note": "Zimą ok. -2 do 5 °C, czasem śnieg; łaźnie w takiej pogodzie są najlepsze. Jarmarki świąteczne do początku stycznia.",
+  "transfer": {
+    "how": "Autobus ekspresowy 100E do centrum (Deák Ferenc tér)",
+    "minutes": 40,
+    "price": 2500.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://bkk.hu/en/tickets-and-passes/prices/airport-shuttle-bus-single-ticket/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24-godzinny BKK",
+      "price": 2500.0,
+      "source": "https://bkk.hu/en/tickets-and-passes/prices/24-hour-budapest-travelcard/"
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 1200.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 1500.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 14000.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Wzgórze Zamkowe i Peszt",
+      "stops": [
+        {
+          "name": "Baszta Rybacka i Kościół Macieja",
+          "what": "Najlepsze widoki na Parlament; sama baszta jest tańsza po sezonie.",
+          "minutes": 75,
+          "price": 1800.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Zamek Królewski i dziedziniec",
+          "what": "Spacer po wzgórzu, wnętrza muzeów opcjonalnie.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Most Łańcuchowy",
+          "what": "Pieszo przez Dunaj do Pesztu.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Bazylika św. Szczepana",
+          "what": "Wejście do kościoła (wejście na kopułę osobno).",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Parlament (zwiedzanie)",
+          "what": "Zwiedzanie tylko z przewodnikiem, z rezerwacją, świetne wnętrza.",
+          "minutes": 60,
+          "price": 13500.0,
+          "booking_tip": "Rezerwuj bilety online z kilkudniowym wyprzedzeniem; w sezonie wyprzedaje się.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Łaźnie i ruin pub",
+      "stops": [
+        {
+          "name": "Łaźnie Széchenyi lub Gellért",
+          "what": "Termalne baseny; Széchenyi lepsze zimą na zewnątrz.",
+          "minutes": 150,
+          "price": 12500.0,
+          "booking_tip": "Bilety kupisz online taniej niż na miejscu; weź klapki i ręcznik.",
+          "source": null
+        },
+        {
+          "name": "Plac Bohaterów i Vajdahunyad",
+          "what": "Park miejski i pomniki, jeśli zostanie czas przed lotem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Langos z serem i śmietaną ok. 1800-2500 HUF",
+    "Gulasz lub paprykarz w Karavan lub Gozsdu: 3500-5000 HUF",
+    "Kürtőskalács – komin z ciasta ok. 1500 HUF",
+    "Targ centralny (Nagyvásárcsarnok) na obiad"
+  ],
+  "free": [
+    "Spacer po wzgórzu Gellért",
+    "Most Łańcuchowy",
+    "Wnętrze Bazyliki (wejście bezpłatne w niektórych godzinach)",
+    "Nadbrzeże Dunaju z butami nad Dunajem"
+  ],
+  "tips": [
+    "Tańsza opcja z lotniska: bus 200E + metro M3 ok. 900 HUF razem, ok. 60 min (200E jest objęty zwykłymi biletami).",
+    "Bilet 24h na 100E nie działa; osobny bilet.",
+    "W lokalach często doliczają ok. 12 % serwisu.",
+    "Wymieniaj walutę w banku, nie w kantorach w centrum."
+  ],
+  "budget_per_person": {
+    "entries": 27800.0,
+    "transit": 5000.0,
+    "food": 22000.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

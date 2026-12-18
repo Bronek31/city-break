@@ -1,0 +1,139 @@
+{
+  "iata": "LDE",
+  "airport_name": "Lourdes (Tarbes-Lourdes-Pireneje)",
+  "target_city": "Lourdes",
+  "country": "Francja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Miasto pielgrzymkowe u stóp Pirenejów: Sanktuarium z Grotą Massabielle, średniowieczny zamek i widoki z góry Pic du Jer.",
+  "season_note": "Sanktuarium działa cały rok, ale sezon pielgrzymkowy to marzec-październik. Zimą wiele hoteli i restauracji jest zamkniętych, góry potrafią być pokryte śniegiem. Czerwiec-wrzesień najlepsze na wycieczki w góry.",
+  "transfer": {
+    "how": "Navette (autobus lotniskowy) do dworca i centrum Lourdes",
+    "minutes": 15,
+    "price": 7.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; miasto jest małe i zwiedza się pieszo",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.8,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Sanktuarium i zamek",
+      "stops": [
+        {
+          "name": "Grota Massabielle i Sanktuarium",
+          "what": "Główne miejsce kultu: grota, bazylika Różańcowa i procesje; wejście wolne.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": "Wieczorem odbywa się procesja ze świecami (w sezonie).",
+          "source": null
+        },
+        {
+          "name": "Zamek Fort de Lourdes (Château fort) i Muzeum Pirenejskie",
+          "what": "Zamek na wzgórzu z widokiem na miasto i muzeum regionalne.",
+          "minutes": 75,
+          "price": 9.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Spacer promenadą nad rzeką Gave",
+          "what": "Zielone nabrzeże i mostki; dobre miejsce na kawę.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pic du Jer koleją linową",
+          "what": "Kolejka szynowa i widok na Pireneje; po południu pieszo wokół szczytu.",
+          "minutes": 120,
+          "price": 13.0,
+          "booking_tip": "Zamykane przy wietrze i zimą; sprawdź status online.",
+          "source": null
+        },
+        {
+          "name": "Kolacja w starym mieście",
+          "what": "Rue de la Grotte jest turystyczna; lepiej zejść w boczne uliczki.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Jezioro Lourdes i ostatni spacer",
+      "stops": [
+        {
+          "name": "Lac de Lourdes",
+          "what": "Spokojne jezioro ok. 3 km od centrum, ścieżka dookoła ok. 1 h.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": "Dojście ok. 45 min pieszo lub lokalnym autobusem.",
+          "source": null
+        },
+        {
+          "name": "Kawa i zakupy w mieście",
+          "what": "Wolny poranek w mieście: kawa, pamiątki, targ jeśli jest dzień targowy.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Niedzielna msza w Sanktuarium",
+          "what": "Wielka msza międzynarodowa; dla odwiedzających miejsce niezwykłe nawet niewierzącym.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Garbure (zupa warzywna z kaczką) lub confit de canard (ok. 14-20 EUR)",
+    "Tarte aux myrtilles i sery pirenejskie (ok. 5-8 EUR)",
+    "Galette bretońska lub croque-monsieur w kawiarni (ok. 8-10 EUR)",
+    "Menu dnia w bistro 15-20 EUR"
+  ],
+  "free": [
+    "Grota Massabielle i Sanktuarium",
+    "Procesja ze świecami wieczorem",
+    "Spacer wzdłuż Gave de Pau",
+    "Jezioro Lourdes"
+  ],
+  "tips": [
+    "Lotnisko jest niewielkie i nie ma tu dużych połączeń transportowych; transfer to zwykle navette lub taksówka (ok. 25-30 EUR za kurs).",
+    "W okresie pielgrzymek miasto jest zatłoczone, a noclegi drogie; rezerwuj wcześniej.",
+    "Pic du Jer sprawdź zawczasu: kolejka kursuje sezonowo.",
+    "Uważaj na sklepy z dewocjonaliami: ceny bywają zawyżone."
+  ],
+  "budget_per_person": {
+    "entries": 29.0,
+    "transit": 14.0,
+    "food": 50.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 7 EUR (nie potwierdzono oficjalnie); ceny wejść szacunkowe"
+  }
+}

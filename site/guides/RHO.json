@@ -1,0 +1,137 @@
+{
+  "iata": "RHO",
+  "airport_name": "Rodos-Diagoras",
+  "target_city": "Rodos (Stare Miasto)",
+  "country": "Grecja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Średniowieczne miasto joannitów w murach, wpisane na listę UNESCO, plus dobre plaże blisko centrum.",
+  "season_note": "Maj–październik. Zimą jest cicho, część lokali zamknięta, ale Stare Miasto i muzea działają; morze zimne.",
+  "transfer": {
+    "how": "Autobus z lotniska do dworca KTEL przy Nowym Targu (źródła podają 2,5–3,5 EUR)",
+    "minutes": 30,
+    "price": 3.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy: brak, bilety miejskie ok. 1,5–2 EUR",
+      "price": 2.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 2.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Miasto joannitów",
+      "stops": [
+        {
+          "name": "Ulica Rycerzy",
+          "what": "Brukowana ulica z dawnymi gospodami zakonu, wejście od strony Pałacu.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pałac Wielkich Mistrzów",
+          "what": "Zrekonstruowana twierdza z mozaikami i wnętrzami.",
+          "minutes": 90,
+          "price": 10,
+          "booking_tip": "Cena i godziny zmieniają się sezonowo, sprawdź na stronie kulturalnej Grecji.",
+          "source": null
+        },
+        {
+          "name": "Muzeum Archeologiczne (Szpital Rycerzy)",
+          "what": "Gotycki szpital z kolekcją antyków, duży dziedziniec.",
+          "minutes": 60,
+          "price": 8,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mury i fosa",
+          "what": "Spacer po murach lub dnem fosy, widok na port.",
+          "minutes": 60,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mandraki i Stare Miasto wieczorem",
+          "what": "Port z jeleniem na kolumnach, kolacja w uliczkach żydowskiej dzielnicy.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Plaża i wzgórze",
+      "stops": [
+        {
+          "name": "Wzgórze Monte Smith",
+          "what": "Ruiny akropolu, stadionu i widok na miasto; dojazd autobusem lub 30 min pieszo.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Plaża Elli",
+          "what": "Miejska plaża żwirowa, kawa w barze.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót do portu i obiad",
+          "what": "Czas na lunch i transfer na lotnisko.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Souvlaki/gyros – ok. 3-4 EUR",
+    "Sałatka grecka z fetą – ok. 8 EUR",
+    "Pitaroudia (placki z ciecierzycy) – ok. 6 EUR",
+    "Lody i loukoumades na deser – ok. 5 EUR"
+  ],
+  "free": [
+    "Stare Miasto (wejście i spacer)",
+    "Plaża Elli",
+    "Wzgórze Monte Smith"
+  ],
+  "tips": [
+    "Bilet do muzeów często łączony; bilety unijne dla niektórych grup.",
+    "Sezon ceny muzeów zimą bywa niższy.",
+    "Autobus z lotniska zatrzymuje się przy dworcu; do Starego Miasta 10 min pieszo."
+  ],
+  "budget_per_person": {
+    "entries": 23,
+    "transit": 6,
+    "food": 60,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny wejść szacunkowe"
+  }
+}

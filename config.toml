@@ -1,0 +1,64 @@
+# City Break - settings. Every price has a source and a date; values marked
+# "assumed" are guesses that should be confirmed.
+# The home address is NOT stored here (the repo may be public). Only travel times.
+
+[search]
+weeks_ahead = 12          # how many weeks ahead to scan
+currency = "PLN"
+adults = 2                # travellers scanned (owner + fiancee); the site can recompute for another number
+
+[work]
+# Workdays Mon-Fri except Polish public holidays. Work is at home.
+start = "08:00"           # workday start
+end = "16:00"             # free from this time (both travellers)
+back_home_by = "23:59"    # must be home by this time on the LAST FREE day (Sunday night, not Monday morning)
+
+[airport_buffer]
+before_departure_min = 75 # at the airport before take-off (cabin bag only)
+after_arrival_min = 30    # from landing to leaving the airport
+
+[car]
+fuel_l_per_100km = 7.0    # assumed
+fuel_price_pln = 6.10     # assumed, Pb95 Dec 2026
+
+# Getting from home to each airport. Pick the cheapest mode that fits the timetable.
+[airports.KTW]
+name = "Katowice-Pyrzowice"
+
+  [airports.KTW.car]
+  minutes = 40            # assumed, home -> KTW
+  km = 40                 # assumed, one way
+  parking_per_day = 39    # P4/P5 official price list from 01.04.2026 (katowice-airport.com/en/for-passengers/car-parks/rates, checked 18.12.2026)
+  parking_per_week = 139
+  parking_tiers = [39, 49, 69, 89, 139, 139, 139]  # 1..7 days; 5-6 days not published -> week price (assumed)
+  # billing assumed per started 24 h from entry to exit
+  toll_return = 0
+
+  [airports.KTW.public]
+  minutes = 80            # assumed: home -> Katowice Dworzec + bus AP (40-60 min)
+  cost_one_way = 7.0      # ZTM ticket, approx. 6.60-7 zl (twojslask.pl, 2026)
+  service_from = "00:00"  # AP runs every 30 min by day and hourly at night
+  service_to = "23:59"
+
+[airports.KRK]
+name = "Krakow-Balice"
+
+  [airports.KRK.car]
+  minutes = 75            # assumed, home -> KRK via A4
+  km = 85                 # assumed, one way
+  parking_per_day = 30    # assumed - official tariff not published online; private lots
+  parking_per_week = 150  # assumed
+  toll_return = 72        # A4 Myslowice + Balice gates, 18 zl each, since 1.04.2026 (auto-swiat.pl)
+  toll_free_from = 2027-03-16  # last toll 15.03.2027 (RMF24)
+
+  [airports.KRK.public]
+  minutes = 130           # assumed: train Katowice -> Krakow Glowny (~60-75 min) + SKA1 (17 min)
+  cost_one_way = 45.0     # train Katowice-Krakow ~25 zl (assumed) + SKA1 20 zl (Koleje Malopolskie tariff, 2026)
+  service_from = "04:30"  # assumed: first/last useful train
+  service_to = "22:30"
+
+[pearl]
+# A "pearl" = a really cheap and good trip
+max_total_pln = 450       # door-to-door per person, without the hotel
+min_hours_on_site = 30    # time between landing and the return departure
+max_vs_median = 0.75      # at most 75% of the typical price for that destination

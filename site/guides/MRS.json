@@ -1,0 +1,139 @@
+{
+  "iata": "MRS",
+  "airport_name": "Marsylia",
+  "target_city": "Marsylia",
+  "country": "Francja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Surowy, portowy, śródziemnomorski charakter, bouillabaisse i Calanques w pobliżu; mniej wypolerowana niż Nicea, ale dużo autentyczniejsza.",
+  "season_note": "Zimą ok. 6-13 °C i mistral; Calanques czynne, ale wiatr bywa silny. Wiele atrakcji czynnych cały rok.",
+  "transfer": {
+    "how": "Autobus Lecar A1 (dawniej linia 91) z lotniska do dworca Saint-Charles",
+    "minutes": 25,
+    "price": 15.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.marseille-tourisme.com/en/offers/navette-marseille-aeroport-ligne-91-marseille-1er-en-3382452"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24h RTM",
+      "price": 5.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 2.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,25-0,5 l w barze",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 50.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stary Port i Le Panier",
+      "stops": [
+        {
+          "name": "Vieux-Port",
+          "what": "Port z targiem rybnym rano.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Le Panier",
+          "what": "Wąskie uliczki ze street artem i warsztatami.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Vieille Charité",
+          "what": "Centrum kultury z ładnym dziedzińcem.",
+          "minutes": 45,
+          "price": 8.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Cathédrale de la Major",
+          "what": "Duża katedra nad wodą.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "MuCEM i Fort Saint-Jean",
+          "what": "Muzeum cywilizacji śródziemnomorskich; plac i tarasy darmowe.",
+          "minutes": 90,
+          "price": 11.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Notre-Dame i Calanques",
+      "stops": [
+        {
+          "name": "Notre-Dame de la Garde",
+          "what": "Wzgórze z bazyliką i widokiem na miasto; wejście bezpłatne.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Vallon des Auffes",
+          "what": "Maleńki port rybacki, kolacja z widokiem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Corniche Kennedy",
+          "what": "Spacer wybrzeżem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Bouillabaisse ok. 50-60 € za osobę (kosztowna, warto raz)",
+    "Panisse – frytki z ciecierzycy ok. 4 €",
+    "Navettes – kruche ciastka ok. 8 € za pudełko",
+    "Pizza w Pizzeria Chez Etienne ok. 14 €"
+  ],
+  "free": [
+    "Notre-Dame de la Garde",
+    "Vieux-Port",
+    "Le Panier",
+    "Plac przed MuCEM"
+  ],
+  "tips": [
+    "Cena przesiadki z lotniska ok. 15 € – sprawdź aktualną; od 1 lipca 2026 mogły się zmienić.",
+    "Dojazd do Calanques wymaga czasu i rezerwacji w sezonie, zimą bywa zamknięty przy wietrze.",
+    "W niedzielę wiele sklepów zamkniętych.",
+    "Uważaj na kieszonkowców koło dworca."
+  ],
+  "budget_per_person": {
+    "entries": 19.0,
+    "transit": 11.0,
+    "food": 70.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

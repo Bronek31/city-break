@@ -1,0 +1,147 @@
+{
+  "iata": "RBA",
+  "airport_name": "Rabat-Salé",
+  "target_city": "Rabat",
+  "country": "Maroko",
+  "currency": "MAD",
+  "checked": "2026-12",
+  "intro": "Spokojna stolica Maroka: biała Kasbah Oudaya, Wieża Hassana, mauzoleum Mohammeda V i starożytne Chellah. Mniej tłoczna niż Marrakesz, a miasto czyste i przyjazne.",
+  "season_note": "Najlepiej marzec-czerwiec oraz wrzesień-listopad; zimą deszcze i chłód, latem upały i wilgotne wybrzeże.",
+  "transfer": {
+    "how": "Taksówka dzielona z lotniska do centrum (cena ok. 150 MAD za kurs, na 2 osoby)",
+    "minutes": 30,
+    "price": 75.0,
+    "per": "osoba, w jedną stronę; kurs ok. 150 MAD dzielony na 2 osoby",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; tramwaj ok. 7 MAD za przejazd",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 12.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 40.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 200.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Kasbah, Medyna i Wieża Hassana",
+      "stops": [
+        {
+          "name": "Kasbah des Oudayas",
+          "what": "Biało-niebieska twierdza nad oceanem; ogród andaluzyjski i kawiarnia z widokiem.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": "Wstęp na teren wolny; muzeum ok. 20 MAD.",
+          "source": null
+        },
+        {
+          "name": "Medyna Rabatu",
+          "what": "Spacer po rynku Souika i wąskich uliczkach.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Wieża Hassana",
+          "what": "Niedokończony minaret z XII w. i las kolumn; wstęp wolny.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mauzoleum Mohammeda V",
+          "what": "Marmur, mozaiki i straż królewska; wejście wolne dla gości.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Chellah",
+          "what": "Rzymskie i marokańskie ruiny z bocianami i ogrodem.",
+          "minutes": 75,
+          "price": 70.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Muzeum i bulwar",
+      "stops": [
+        {
+          "name": "Muzeum Mohammeda VI Sztuki Nowoczesnej",
+          "what": "Sztuka marokańska XX i XXI w.",
+          "minutes": 60,
+          "price": 60.0,
+          "booking_tip": "Zamknięte we wtorek; sprawdź godziny.",
+          "source": null
+        },
+        {
+          "name": "Plaża Rabat i kawa nad oceanem",
+          "what": "Promenada i plaża u stóp Kasbah.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rynek Rabat Ville i lunch",
+          "what": "Zjedz tajine lub rybę w prostej knajpie.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Tramwaj i taksówka na lotnisko",
+          "what": "Zaplanuj ok. 1 h na dojazd.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Tajine lub couscous (ok. 60-100 MAD)",
+    "Ryba z grilla na nabrzeżu (ok. 80-120 MAD)",
+    "Herbata miętowa (ok. 10-15 MAD)",
+    "Msemen (naleśniki) z miodem (ok. 5-10 MAD)"
+  ],
+  "free": [
+    "Kasbah des Oudayas (teren)",
+    "Wieża Hassana",
+    "Mauzoleum Mohammeda V",
+    "Spacer nad oceanem"
+  ],
+  "tips": [
+    "Koszt transferu jest niepewny: Wikivoyage podaje autobus lotniskowy do dworca Rabat Ville za ok. 20 MAD, taksówki ok. 100+ MAD; sprawdź na miejscu.",
+    "Ustal cenę taksówki przed jazdą lub poproś o taksometr (petit taxi).",
+    "Ubieraj się skromnie; zdjęcia strażników zwykle dozwolone, ale zapytaj.",
+    "Piątek: mniej otwartych miejsc w południe."
+  ],
+  "budget_per_person": {
+    "entries": 130.0,
+    "transit": 170.0,
+    "food": 260.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 75 MAD (niepewny); ceny wejść szacunkowe"
+  }
+}

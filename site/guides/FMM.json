@@ -1,0 +1,54 @@
+{
+  "iata": "FMM",
+  "airport_name": "Memmingen (Allgäu)",
+  "target_city": "Monachium",
+  "country": "Niemcy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Memmingen to tani lotnisko 110 km od Monachium; stolica Bawarii daje dużo za mało pieniędzy: Marienplatz, Englischer Garten, piwiarnie i dobre muzea. Opcjonalnie zamek Neuschwanstein jest bliżej Memmingen niż Monachium.",
+  "season_note": "Zimą 0-5°C, możliwy śnieg; jarmarki bożonarodzeniowe do 24 grudnia. W niedzielę większość sklepów jest zamknięta, ale muzea i gastronomia działają.",
+  "transfer": {"how": "Autobus Flibco z lotniska Memmingen do Monachium (ZOB Hackerbrücke), nowa linia od 1 października 2026; bilety od 6,99 EUR, cena zależy od terminu", "minutes": 85, "price": 6.99, "per": "osoba, w jedną stronę (cena 'od', w szczycie może być wyższa)", "source": "https://muenchen.mitvergnuegen.com/2026/guenstig-von-muenchen-zum-flughafen-memmingen/"},
+  "costs": {
+    "transit_day": {"label": "bilet dzienny MVV Innenraum (strefy M-2, dla jednej osoby); centrum jest pieszo", "price": 9.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 3.5, "source": null},
+    "beer": {"label": "Maß lub piwo 0,5 l w piwiarni (Maß 1 l ok. 10-14 EUR na Oktoberfest, poza nim ok. 9-11 EUR)", "price": 5.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 50.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare Miasto i piwiarnie", "stops": [
+      {"name": "Marienplatz i Nowy Ratusz", "what": "Główny plac z Glockenspiel (zegar z figurami o 11:00 i 12:00, latem także 17:00).", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Viktualienmarkt", "what": "Targ spożywczy z kiełbaskami, serami i letnim ogródkiem piwnym; zimą mniej straganów.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Residenz", "what": "Dawna rezydencja Wittelsbachów: komnaty, skarbiec i dziedzińce; piękna architektura.", "minutes": 120, "price": 9.0, "booking_tip": "Cena orientacyjna za wejście do Residenz Museum; skarbiec płatny osobno.", "source": null},
+      {"name": "Frauenkirche i Hofbräuhaus", "what": "Katedra z diabelskim śladem stopy i słynna piwiarnia na kolację z brezelem i kiełbaskami.", "minutes": 90, "price": 0, "booking_tip": "Wieża Frauenkirche ok. 7,50 EUR (orientacyjnie), nieczynna zimą bywa.", "source": null},
+      {"name": "Spacer po Karlsplatz i Maxvorstadt", "what": "Starożytna brama Karlstor i uliczki w kierunku dzielnicy muzeów.", "minutes": 40, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Muzea i park (niedziela)", "stops": [
+      {"name": "Alte Pinakothek lub Pinakothek der Moderne", "what": "Wybierz jedną ze słynnych pinakotek; w niedzielę wstęp do muzeów Bawarskich Zbiorów Państwowych kosztuje 1 EUR.", "minutes": 120, "price": 1.0, "booking_tip": "Niedzielny bilet za 1 EUR - sprawdź czy dotyczy wybranego muzeum; w pozostałe dni ok. 10 EUR.", "source": null},
+      {"name": "Englischer Garten", "what": "Ogromny park z Chińską Wieżą i piwiarnią; zimą spacer przy rzece Eisbach (surferzy na stałej fali).", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Eisbachwelle (surferzy)", "what": "Fala na rzece w centrum, na której surfują przez cały rok; widok z mostka za darmo.", "minutes": 20, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Powrót do ZOB i autobus na lotnisko", "what": "Zostaw ok. 2 godziny zapasu na dojazd do Memmingen i odprawę.", "minutes": 20, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": [
+    "Weißwurst z brezelem i słodką musztardą (rano do południa): ok. 4-6 EUR",
+    "Schweinshaxe (golonka) w piwiarni: ok. 18-24 EUR",
+    "Leberkäse-Semmel (bułka z leberkäse): ok. 3-4 EUR",
+    "Obatzda z brezelem: ok. 6-8 EUR",
+    "Apfelstrudel z sosem waniliowym: ok. 5-7 EUR"
+  ],
+  "free": [
+    "Marienplatz i Viktualienmarkt",
+    "Englischer Garten",
+    "Eisbachwelle (surferzy)",
+    "Frauenkirche (wejście do kościoła)",
+    "Odeonsplatz i Hofgarten"
+  ],
+  "tips": [
+    "Decyzja: lecimy na Memmingen, ale zwiedzamy Monachium (ok. 85 min autobusem). Alternatywa: Füssen/Neuschwanstein autobusem FlixBus z lotniska (ok. 1 h 15, ok. 10-14 EUR), zamek ok. 20 EUR - ale tego nie bierzemy do planu dnia.",
+    "Ostatnie autobusy do Memmingen jadą często wcześnie wieczorem; sprawdź rozkład Flibco/FlixBus i zostaw zapas.",
+    "Niedzielne muzea Bawarskich Zbiorów Państwowych: bilet 1 EUR - to duża oszczędność.",
+    "Pociąg Memmingen-Monachium (ok. 20 EUR, ok. 1,5 h) wymaga najpierw dojazdu z lotniska do dworca.",
+    "Sklepy w niedzielę zamknięte; zrób zakupy w sobotę."
+  ],
+  "budget_per_person": {"entries": 10.0, "transit": 9.0, "food": 50.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum (ok. 85 min autobusem)"}
+}

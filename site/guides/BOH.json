@@ -1,0 +1,34 @@
+{
+  "iata": "BOH",
+  "airport_name": "Bournemouth (UK)",
+  "target_city": "Bournemouth",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Nadmorski kurort z długą piaszczystą plażą, molo i parkiem Lower Gardens. Spokojny weekend nad kanałem La Manche, z krótkimi wypadami do Poole i Christchurch.",
+  "season_note": "Zimą pusto, zimno i wietrznie, część atrakcji przy molo jest zamknięta. Za to plaża i spacery po klifach są bez tłumów.",
+  "transfer": {"how": "Autobus z lotniska w Christchurch do centrum Bournemouth (szacunek)", "minutes": 35, "price": 5.0, "per": "osoba, w jedną stronę", "source": null},
+  "costs": {
+    "transit_day": {"label": "bilet dobowy na autobusy w okolicy (szacunek)", "price": 5.5, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 3.2, "source": null},
+    "beer": {"label": "pinta piwa w pubie", "price": 5.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłym pubie lub restauracji, bez alkoholu", "price": 40.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Plaża i centrum", "stops": [
+      {"name": "Bournemouth Lower Gardens", "what": "Wiktoriański park prowadzący od centrum w stronę morza.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Bournemouth Pier i plaża", "what": "Molo i długa piaszczysta promenada, zimą zwykle pusta.", "minutes": 75, "price": 0, "booking_tip": "Samo molo bywa płatne w sezonie, zimą zwykle wolne.", "source": null},
+      {"name": "Russell-Cotes Art Gallery & Museum", "what": "Wiktoriańska willa z kolekcją sztuki i japońskim ogrodem.", "minutes": 75, "price": 13.0, "booking_tip": "Cena szacunkowa, sprawdź godziny otwarcia zimą.", "source": null},
+      {"name": "Spacer po klifie East Cliff", "what": "Widoki na zatokę z klifu nad plażą.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Poole i Sandbanks", "stops": [
+      {"name": "Poole Old Town i Quay", "what": "Nabrzeże portowe, stare uliczki i zatoka.", "minutes": 75, "price": 0, "booking_tip": "Dojazd autobusem ok. 30 minut.", "source": null},
+      {"name": "Poole Museum", "what": "Małe muzeum historii portu, wstęp zwykle bezpłatny.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Sandbanks", "what": "Wąski półwysep z szeroką plażą, widok na wyspę Brownsea.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": ["Fish and chips na wynos, ok. 10-12 GBP", "Cornish pasty z piekarni, ok. 4 GBP", "Niedzielny pub roast, ok. 16-20 GBP", "Cream tea (scones z kremem), ok. 8 GBP"],
+  "free": ["Plaża w Bournemouth", "Lower Gardens", "Spacer po klifie", "Poole Quay", "Hengistbury Head"],
+  "tips": ["Lotnisko leży w Christchurch, ok. 10 km od centrum; przed wylotem sprawdź ostatnie autobusy.", "Zabierz ciepłą kurtkę i buty, wiatr nad morzem jest silny.", "Płatność kartą działa praktycznie wszędzie.", "Zimą wiele kawiarni przy plaży zamyka się wcześnie."],
+  "budget_per_person": {"entries": 13.0, "transit": 11.0, "food": 50.0, "note": "2 dni, bez noclegu i lotów; ceny autobusów szacunkowe"}
+}

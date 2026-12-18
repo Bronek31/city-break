@@ -1,0 +1,54 @@
+{
+  "iata": "PSA",
+  "airport_name": "Piza-Galileo Galilei",
+  "target_city": "Piza + Florencja",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Lotnisko jest 3 km od Piazza dei Miracoli, a Florencja to godzina pociągiem. Plan: baza w Pizie (tańsza), cały sobotni dzień we Florencji, niedziela rano w Pizie.",
+  "season_note": "Zimą 3-11°C, często mgła i deszcz; Florencja ma mniejsze kolejki, a Uffizi ma w niskim sezonie (listopad-luty) niższą cenę. Pisa i Florencja działają normalnie.",
+  "transfer": {"how": "PisaMover z lotniska do Pisa Centrale (ok. 5 min), potem spacer lub autobus do starówki", "minutes": 20, "price": 2.7, "per": "osoba, w jedną stronę (cena orientacyjna)", "source": null},
+  "costs": {
+    "transit_day": {"label": "pociąg regionalny Piza-Florencja i z powrotem (ok. 1 h w jedną stronę, ok. 9 EUR)", "price": 18.0, "source": null},
+    "coffee": {"label": "espresso przy ladzie", "price": 1.3, "source": null},
+    "beer": {"label": "piwo 0,4 l w barze", "price": 4.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 45.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Florencja (pociągiem z Pizy)", "stops": [
+      {"name": "Duomo i Baptysterium", "what": "Katedra Santa Maria del Fiore z kopułą Brunelleschiego; wnętrze jest bezpłatne, wejście na kopułę wymaga biletu.", "minutes": 75, "price": 0, "booking_tip": "Wejście na kopułę wymaga rezerwacji (ok. 30 EUR z biletem kompleksu); rezerwuj z kilkutygodniowym wyprzedzeniem.", "source": null},
+      {"name": "Galleria dell'Accademia (David Michała Anioła)", "what": "Oryginalny David i niewykończone Niewolnicy; kolejka bywa długa bez rezerwacji.", "minutes": 60, "price": 20.0, "booking_tip": "Cena z opłatą rezerwacyjną ok. 16+4 EUR; bilet kup online, bo kolejki są długie.", "source": null},
+      {"name": "Piazza della Signoria i Ponte Vecchio", "what": "Plac z rzeźbami przed Palazzo Vecchio i średniowieczny most ze sklepami jubilerów.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Galeria Uffizi", "what": "Botticelli, Leonardo, Michał Anioł; największa kolekcja renesansu we Włoszech.", "minutes": 150, "price": 12.0, "booking_tip": "Cena niskiego sezonu (listopad-luty) ok. 12 EUR, od marca ok. 25 EUR (orientacyjnie); rezerwacja online konieczna.", "source": null},
+      {"name": "Piazzale Michelangelo", "what": "Punkt widokowy nad miastem; dojście ok. 20 min pieszo, bezpłatnie, o zachodzie słońca.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Piza (niedziela do wczesnego popołudnia)", "stops": [
+      {"name": "Piazza dei Miracoli: Krzywa Wieża", "what": "Wspinaczka na ok. 4. poziom wieży; liczba wejść limitowana, godziny przydzielane w biletach.", "minutes": 90, "price": 20.0, "booking_tip": "Bilet wejście na wieżę ok. 20 EUR (orientacyjnie); rezerwuj online z góry, godziny wyprzedają się.", "source": "https://www.artvisitguide.com/leaning-tower-of-pisa-tickets-guide/"},
+      {"name": "Katedra w Pizie i Baptysterium", "what": "Romańska katedra z marmurowym fasadą; wnętrze bezpłatne, ale na bilet czasowy (wejście 1 obiekt ok. 7 EUR).", "minutes": 45, "price": 7.0, "booking_tip": "Cena orientacyjna za 1 monument.", "source": null},
+      {"name": "Spacer po Corso Italia i nad rzeką Arno", "what": "Piza ma przyjemne uliczki i targ Mercato delle Vettovaglie (zazwyczaj poza niedzielą).", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Piazza dei Cavalieri", "what": "Plac uniwersytetu Scuola Normale z fasadą pokrytą sgraffito.", "minutes": 20, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": [
+    "Schiacciata (płaski chleb) lub focaccia: ok. 2-4 EUR",
+    "Lampredotto (flaczki, panino) na ulicy we Florencji: ok. 4-5 EUR",
+    "Ribollita lub pappa al pomodoro: ok. 8-10 EUR",
+    "Pizza w Pizie w zwykłej pizzerii: ok. 7-10 EUR",
+    "Gelato: ok. 2,5-4 EUR"
+  ],
+  "free": [
+    "Duomo we Florencji (wnętrze)",
+    "Ponte Vecchio i Piazza della Signoria",
+    "Piazzale Michelangelo",
+    "Piazza dei Miracoli: spacer wokół (wieża z zewnątrz)",
+    "Pierwsza niedziela miesiąca: wiele muzeów państwowych bezpłatnych"
+  ],
+  "tips": [
+    "Decyzja: nocleg w Pizie (taniej, blisko lotniska), sobota we Florencji pociągiem regionalnym (ok. 9 EUR w jedną stronę, ok. 1 h), niedziela rano w Pizie. Cena biletów Pisa-Florencja powstaje poza transferem.",
+    "Rezerwuj Uffizi, Accademię i Krzywą Wieżę z wyprzedzeniem; bilet na wieżę ma godzinę wejścia.",
+    "Pociąg regionalny skasuj w automacie przed wejściem na peron.",
+    "Ceny Uffizi zależą od sezonu - sprawdź na uffizi.it.",
+    "W niedzielę część sklepów jest zamknięta; Piazza dei Miracoli działa normalnie."
+  ],
+  "budget_per_person": {"entries": 59.0, "transit": 18.0, "food": 45.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum; transit to pociąg Piza-Florencja w obie strony"}
+}

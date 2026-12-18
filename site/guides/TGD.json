@@ -1,0 +1,145 @@
+{
+  "iata": "TGD",
+  "airport_name": "Podgorica",
+  "target_city": "Kotor",
+  "country": "Czarnogóra",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Podgorica sama w sobie jest mało atrakcyjna, więc plan jest na Kotor: Stare Miasto UNESCO w fiordzie, mury, Perast. To wypad nad Adriatyk w 2 dni.",
+  "season_note": "Kwiecień–październik najlepiej; zimą Kotor działa, ale morze zimne i mniej połączeń.",
+  "transfer": {
+    "how": "Pociąg lub autobus z lotniska do dworca w Podgoricy, potem autobus do Kotoru (ok. 1,5 h)",
+    "minutes": 120,
+    "price": 10.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy: brak, w Kotorze wszystko pieszo",
+      "price": 0.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 2.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Kotor",
+      "stops": [
+        {
+          "name": "Stare Miasto w Kotorze",
+          "what": "Labirynt uliczek, place i kościoły w murach.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mury twierdzy San Giovanni",
+          "what": "Wejście po ok. 1300 schodach; widok na zatokę.",
+          "minutes": 120,
+          "price": 15,
+          "booking_tip": "Wejdź rano lub wieczorem, w ciągu dnia upał.",
+          "source": null
+        },
+        {
+          "name": "Katedra św. Tryfona",
+          "what": "Romańska katedra z XII w.",
+          "minutes": 30,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Morskie",
+          "what": "Historia żeglugi w Zatoce Kotorskiej.",
+          "minutes": 45,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Spacer promenadą",
+          "what": "Wieczór nad zatoką.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Perast i Budva",
+      "stops": [
+        {
+          "name": "Autobus do Perastu",
+          "what": "Mała miejscowość na wodzie, ok. 20 min.",
+          "minutes": 40,
+          "price": 2,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Łódź do Wyspy Matki Boskiej na Skale",
+          "what": "Krótki rejs z Perastu.",
+          "minutes": 45,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Budva Stare Miasto",
+          "what": "Alternatywa: miasto nad morzem, ok. 40 min autobusem.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót do Podgoricy",
+          "what": "Zapasowy czas na dojazd, planuj 2 h.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Ćevapi – ok. 6 EUR",
+    "Czarnogórski prosciutto i ser – ok. 8 EUR",
+    "Ryby z grilla – ok. 12 EUR",
+    "Burek – ok. 2 EUR"
+  ],
+  "free": [
+    "Stare Miasto w Kotorze",
+    "Spacer promenadą",
+    "Perast"
+  ],
+  "tips": [
+    "Plan zakłada nocleg w Kotorze, a nie w Podgoricy.",
+    "Autobusy Podgorica–Kotor co ok. godzinę, sprawdź rozkład.",
+    "Powrót w niedzielę zaplanuj z buforem."
+  ],
+  "budget_per_person": {
+    "entries": 26,
+    "transit": 12,
+    "food": 45,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; dojazd w obie strony ok. 20 EUR"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "iata": "BRS",
+  "airport_name": "Bristol",
+  "target_city": "Bristol",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Bristol to kreatywne, portowe miasto z dziedzictwem Brunela, muralami Banksy'ego i dobrą sceną kawiarni; darmowe muzea oszczędzają budżet. Zimą jest łagodnie, ale deszczowo.",
+  "season_note": "Zimą 4-9 °C, często deszcz; krótkie dni, więc muzea zostaw na popołudnie.",
+  "transfer": {
+    "how": "Autobus Airport Flyer A1 do centrum (Bus Station / Temple Meads)",
+    "minutes": 35,
+    "price": 9.5,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.bristolairport.co.uk/to-and-from-the-airport/by-airport-flyer"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy First Bus (Bristol)",
+      "price": 6.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 3.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 5.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 50.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Miasto, Clifton i Banksy",
+      "stops": [
+        {
+          "name": "Stokes Croft",
+          "what": "Spacer wzdłuż muralów i street artu (Banksy: Mild Mild West).",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Bristol Museum & Art Gallery",
+          "what": "Muzeum z Egiptem, dinozaurami i sztuką, w tym Banksy.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": "Wstęp bezpłatny, datek mile widziany.",
+          "source": null
+        },
+        {
+          "name": "Cabot Tower i Brandon Hill",
+          "what": "Wieża widokowa na wzgórzu z panoramą miasta.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Clifton Village i Clifton Suspension Bridge",
+          "what": "Most Brunela nad wąwozem Avon i spacer po Clifton.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Clifton Observatory (camera obscura)",
+          "what": "Kamera obskura i widok z klifu nad wąwozem.",
+          "minutes": 30,
+          "price": 5.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Port i SS Great Britain",
+      "stops": [
+        {
+          "name": "Wapping Wharf i Cargo",
+          "what": "Kontenerowa food hala i knajpki przy porcie.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "SS Great Britain",
+          "what": "Pierwszy żelazny parowiec transatlantycki Brunela, w suchym doku, z muzeum.",
+          "minutes": 120,
+          "price": 22.0,
+          "booking_tip": "Bilet ważny rok (wielokrotne wejścia); kup online.",
+          "source": "https://www.ssgreatbritain.org/your-visit/tickets"
+        },
+        {
+          "name": "M Shed",
+          "what": "Muzeum historii Bristolu w dawnych magazynach portowych.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": "Wstęp bezpłatny.",
+          "source": null
+        },
+        {
+          "name": "Harbourside i prom",
+          "what": "Spacer wzdłuż Floating Harbour i rejs promem do Temple Meads (ok. 2-5 £).",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Fish & chips, ok. 10-12 £",
+    "Sunday roast w pubie, ok. 16-18 £",
+    "Cargo Wapping Wharf: street food, ok. 8-12 £ za danie",
+    "Pint lokalnego cydru, ok. 5 £"
+  ],
+  "free": [
+    "Bristol Museum & Art Gallery",
+    "M Shed",
+    "Banksy na Stokes Croft",
+    "Clifton Suspension Bridge (spacer)",
+    "Cabot Tower"
+  ],
+  "tips": [
+    "Flyer A1 jeździ co kilkanaście minut, ale rano w weekendy rzadziej - sprawdź rozkład.",
+    "Bath leży ok. 1 h dalej; na weekend zostań w Bristolu.",
+    "W niedzielę wiele sklepów otwartych krócej (do 16:00).",
+    "Płać zbliżeniowo w autobusie First - obowiązuje dzienny limit opłat.",
+    "Zabierz parasol i wodoodporne buty."
+  ],
+  "budget_per_person": {
+    "entries": 27.0,
+    "transit": 13.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; SS Great Britain + Observatory"
+  }
+}

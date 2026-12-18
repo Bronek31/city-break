@@ -1,0 +1,54 @@
+{
+  "iata": "AGA",
+  "airport_name": "Agadir-Al Massira",
+  "target_city": "Agadir",
+  "country": "Maroko",
+  "currency": "MAD",
+  "checked": "2026-12",
+  "intro": "Zimowe słońce nad Atlantykiem: szeroka plaża, promenada, nowoczesne miasto odbudowane po trzęsieniu ziemi z 1960 r. i tłoczny souk. To raczej wypoczynek i spacery niż zwiedzanie zabytków.",
+  "season_note": "Zimą w dzień ok. 20-22°C i dużo słońca, wieczorem chłodniej (ok. 10°C); ocean zimny, ale na plażowanie i spacery w sam raz. Niedziela to normalny dzień pracy części sklepów, ale wiele straganów działa codziennie.",
+  "transfer": {"how": "Taksówka (grand taxi) z lotniska do centrum, ok. 200 MAD za auto (w nocy ok. 300) - cena za osobę to połowa, bo jedzie 2 osoby. Ustal cenę przed wejściem do auta. Autobus 22 + przesiadka w Inezgane jest tani (ok. 7 MAD), ale wolny i kończy kursy ok. 20:30", "minutes": 30, "price": 100.0, "per": "osoba, w jedną stronę (200 MAD za taksówkę dzielone na 2)", "source": "https://www.welcomepickups.com/agadir/airport-transfer/"},
+  "costs": {
+    "transit_day": {"label": "kilka przejazdów petit taxi po mieście (zamiast biletu dobowego)", "price": 60.0, "source": null},
+    "coffee": {"label": "kawa lub herbata miętowa w kawiarni", "price": 15.0, "source": null},
+    "beer": {"label": "piwo 0,33 l w barze/restauracji (nie wszędzie dostępne)", "price": 40.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 220.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Kasbah, port i plaża", "stops": [
+      {"name": "Souk El Had", "what": "Ogromny kryty targ z przyprawami, oliwą, daktylami i wyrobami z arganu; targuj się spokojnie, zaczynaj od połowy ceny.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Medina Polizzi", "what": "Mała, odtworzona medina z pracowniami rzemieślników i kawiarniami, dobry odpoczynek po souku.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Kasbah Oufella", "what": "Ruiny twierdzy na wzgórzu z napisem 'Bóg, Ojczyzna, Król' i widokiem na całą zatokę, port i plażę.", "minutes": 75, "price": 0, "booking_tip": "Najlepiej na godzinę przed zachodem słońca. Podjazd taksówką ok. 30-40 MAD, zejście pieszo.", "source": null},
+      {"name": "Port i Marina", "what": "Spacer wzdłuż mariny, rybacy sprzedają świeże ryby; w pobliskich budkach zjesz grillowane sardynki.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Plaża i promenada Agadir", "what": "Kilka kilometrów szerokiej plaży i promenady z kawiarniami; wieczorem spacer i kolacja nad morzem.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Ptaki, muzeum i Taghazout", "stops": [
+      {"name": "Vallée des Oiseaux", "what": "Mały, darmowy ogród z wolierami ptaków i kózkami, spokojny początek dnia.", "minutes": 40, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Muzeum Bert Flint / Muzeum Amazigh", "what": "Niewielkie muzeum kultury berberyjskiej: biżuteria, stroje, dywany. Sprawdź godziny przed wizytą, bywają zmienne.", "minutes": 60, "price": 20, "booking_tip": "Cena orientacyjna; godziny sprawdź na miejscu lub w Google Maps.", "source": null},
+      {"name": "Taghazout (opcjonalnie)", "what": "Rybacka wioska surferska ok. 20 km na północ: plaże, fale, kawa z widokiem. Dojazd busem lub taksówką.", "minutes": 150, "price": 0, "booking_tip": "Jeśli wolisz zostać w Agadirze: dłuższa kawa na promenadzie i ostatnie zakupy w souku.", "source": null}
+    ]}
+  ],
+  "food": [
+    "Tajine z kurczakiem lub jagnięciną w zwykłej knajpie: ok. 60-90 MAD",
+    "Grillowane sardynki lub dorada w budkach przy porcie: ok. 50-100 MAD",
+    "Pastilla lub kuskus (w piątek tradycyjnie): ok. 70-100 MAD",
+    "Świeży sok pomarańczowy na ulicy: ok. 8-10 MAD",
+    "Olej arganowy i amlou (pasta migdałowa) na souku: od ok. 50 MAD, sprawdź pochodzenie i pakowanie"
+  ],
+  "free": [
+    "Plaża i promenada",
+    "Souk El Had (wstęp wolny)",
+    "Wzgórze Kasbah Oufella i widok",
+    "Vallée des Oiseaux",
+    "Port rybacki"
+  ],
+  "tips": [
+    "Waluta: dirham (MAD) trudny do kupienia przed wyjazdem; wymieniaj w kantorze lub wypłacaj z bankomatu, nie na lotnisku (kiepski kurs).",
+    "Petit taxi (kolor niebieski) ma taksometr; upewnij się, że jest włączony. Do grand taxi ceny się negocjuje z góry.",
+    "Taksówkarze z lotniska zwykle liczą wyżej niż 200 MAD; wołaj od razu 200 i sprawdź w aplikacji rezerwację przejazdu, jeśli wolisz stałą cenę.",
+    "Alkohol jest dostępny tylko w części restauracji i hoteli, w sklepach rzadko; w czasie Ramadanu ograniczenia.",
+    "Dla kobiet: strój zakryty ramiona i kolana w souku i medinie jest bardziej komfortowy; na plaży normalnie.",
+    "Wieczory są zimne, zabierz bluzę. Ceny podane to estymacje, część bez źródła."
+  ],
+  "budget_per_person": {"entries": 20.0, "transit": 60.0, "food": 250.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum; ceny orientacyjne"}
+}

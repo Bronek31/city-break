@@ -1,0 +1,139 @@
+{
+  "iata": "PSR",
+  "airport_name": "Pescara (Abruzja)",
+  "target_city": "Pescara",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Miasto na wybrzeżu Adriatyku w Abruzji: długa plaża, promenada, rodzinne klimaty i kuchnia abruzyjska z jagnięciną. Blisko do Chieti i wybrzeża Trabocchi.",
+  "season_note": "Sezon plażowy: czerwiec-wrzesień (najlepiej czerwiec i wrzesień). Zimą miasto jest ciche, ale jedzenie dalej dobre; wiosną i jesienią pogoda sprzyja spacerom i jednodniowym wypadom.",
+  "transfer": {
+    "how": "Autobus miejski linia 38 z lotniska do dworca Pescara Centrale",
+    "minutes": 15,
+    "price": 1.5,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy TUA/GTM ok. 3 EUR lub pojedynczy ok. 1,5 EUR",
+      "price": 3.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 38.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Pescara i plaża",
+      "stops": [
+        {
+          "name": "Corso Umberto i Corso Vittorio Emanuele",
+          "what": "Główne ulice handlowe z kawiarniami; spacer od dworca.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Casa Natale di Gabriele D'Annunzio",
+          "what": "Dom narodzin poety D'Annunzio, muzeum z pamiątkami.",
+          "minutes": 45,
+          "price": 5.0,
+          "booking_tip": "Zamknięte w poniedziałek; sprawdź godziny.",
+          "source": null
+        },
+        {
+          "name": "Ponte del Mare i plaża",
+          "what": "Nowoczesny most dla pieszych nad kanałem portowym; plaża Lungomare.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Ponte del Mare - zachód słońca",
+          "what": "Widok na port i morze po południu.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kolacja z rybami",
+          "what": "Arrosticini (jagnięce szaszłyki) lub brodetto di pesce w knajpie nad morzem.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Chieti lub wybrzeże Trabocchi",
+      "stops": [
+        {
+          "name": "Pociąg do Chieti",
+          "what": "Z Pescara Centrale do Chieti ok. 15 min; miasto na wzgórzu z widokiem na morze i Majellę.",
+          "minutes": 90,
+          "price": 2.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Museo Archeologico Nazionale d'Abruzzo",
+          "what": "Wojownik z Capestrano i rzymskie zbiory; główne muzeum regionu.",
+          "minutes": 75,
+          "price": 6.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót i lunch w Pescarze",
+          "what": "Arrosticini w Pescarze przed lotniskiem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Arrosticini (szaszłyki jagnięce) - 10 sztuk ok. 6-8 EUR",
+    "Brodetto di pesce lub spaghetti alla chitarra (ok. 12-16 EUR)",
+    "Parrozzo (ciasto migdałowo-czekoladowe) na deser (ok. 3 EUR)",
+    "Montepulciano d'Abruzzo (kieliszek ok. 3-4 EUR)"
+  ],
+  "free": [
+    "Plaża miejska w Pescarze (strefy bezpłatne)",
+    "Ponte del Mare",
+    "Spacer po Corso Umberto",
+    "Panorama z Chieti"
+  ],
+  "tips": [
+    "Lotnisko leży blisko centrum, więc transfer jest tani i szybki.",
+    "Pescara jest płaska, bardzo przyjazna dla pieszych i rowerzystów.",
+    "W niedzielę wiele muzeów otwarte krócej; sprawdź godziny.",
+    "Poza sezonem część lidos (plaż) jest zamknięta; plaża dostępna za darmo."
+  ],
+  "budget_per_person": {
+    "entries": 13.0,
+    "transit": 9.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 1,5 EUR (szacunek); ceny wejść orientacyjne"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "iata": "TRF",
+  "airport_name": "Sandefjord-Torp",
+  "target_city": "Oslo",
+  "country": "Norwegia",
+  "currency": "NOK",
+  "checked": "2026-12",
+  "intro": "Oslo to jedna z droższych stolic, ale ma operę z dachem do chodzenia, fiord, darmowe parki i nowe muzea. Torp leży 110 km od centrum, więc dojazd to prawie dwie godziny.",
+  "season_note": "Zimą -5 do 2°C, śnieg i ciemność od ok. 15:30; za to fiord, sauny i narty w Holmenkollen. Niektóre atrakcje (Viking Ship Museum) są zamknięte lub w przebudowie.",
+  "transfer": {"how": "Autobus Torp-ekspressen z lotniska do Oslo Bussterminal (kursuje zgodnie z lotami; alternatywa to pociąg z Torp stasjon i ten sam czas)", "minutes": 105, "price": 242.0, "per": "osoba, w jedną stronę (ok. 242 NOK, zależnie od terminu)", "source": null},
+  "costs": {
+    "transit_day": {"label": "bilet 24 h Ruter (strefa 1); centrum Oslo da się przejść pieszo", "price": 145.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 50.0, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 100.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 700.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Centrum i fiord", "stops": [
+      {"name": "Opera w Oslo (dach)", "what": "Marmurowa opera wchodzi w fiord; wejść na dach i podziwiać panoramę za darmo.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Fortress Akershus", "what": "Średniowieczna twierdza nad fiordem z widokiem na port; teren bezpłatny, muzea wewnątrz płatne.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Aker Brygge i promenada", "what": "Nabrzeże z restauracjami i sklepami; w zimie spacer wzdłuż fiordu i przystań.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Nobel Peace Center", "what": "Muzeum Pokojowej Nagrody Nobla przy Rådhusplassen; ekspozycje wiele mówią o laureatach.", "minutes": 60, "price": 160.0, "booking_tip": "Cena orientacyjna; sprawdź zniżki wieczorne.", "source": null},
+      {"name": "Karl Johans gate i Parlament", "what": "Główna ulica handlowa między Dworcem Głównym a Pałacem Królewskim.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Munch Museum", "what": "Nowe muzeum nad fiordem z 'Krzykiem' (jedna z wersji); dużo światła i widoków.", "minutes": 90, "price": 160.0, "booking_tip": "Cena orientacyjna; bilety online, w czwartki wieczorem bywają tańsze.", "source": null}
+    ]},
+    {"title": "Dzień 2: Park Vigelanda i muzea na Bygdøy", "stops": [
+      {"name": "Vigelandsparken", "what": "Park z ponad 200 rzeźbami Gustava Vigelanda; darmowy, całodobowy, w śniegu szczególnie efektowny.", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Fram Museum", "what": "Statek polarny 'Fram' Nansena i Amundsena, można wejść na pokład.", "minutes": 75, "price": 140.0, "booking_tip": "Cena orientacyjna; muzea na Bygdøy zimą czynne krócej - sprawdź.", "source": null},
+      {"name": "Kon-Tiki Museum", "what": "Tratwa Thora Heyerdahla i inne wyprawy; blisko muzeum Fram.", "minutes": 45, "price": 140.0, "booking_tip": "Cena orientacyjna; dostępny też bilet łączony.", "source": null},
+      {"name": "Prom na Bygdøy", "what": "Prom z Rådhusbrygge (w sezonie) lub autobus 30; zimą wybierz autobus.", "minutes": 20, "price": 0, "booking_tip": "Wliczony w bilet Ruter 24 h.", "source": null}
+    ]}
+  ],
+  "food": [
+    "Kanapka z łososiem lub krewetkami (rekesmørbrød): ok. 150-200 NOK",
+    "Hot dog w kiosku Narvesen: ok. 40-50 NOK",
+    "Danie dnia w stołówce lub bistro: ok. 150-220 NOK",
+    "Kanelboller (bułka cynamonowa) w piekarni: ok. 40-55 NOK",
+    "Pizza w pizzerii: ok. 200-250 NOK"
+  ],
+  "free": [
+    "Opera: dach",
+    "Vigelandsparken",
+    "Akershus: teren twierdzy",
+    "Aker Brygge i fiord",
+    "Parlament i Karl Johans gate",
+    "Frogner Park (część Vigelandsparken)"
+  ],
+  "tips": [
+    "Oslo jest bardzo drogie - kupuj jedzenie w sklepach (Rema 1000, Kiwi) i rozważ lunch jako główny posiłek.",
+    "Torp-ekspressen kursuje zgodnie z lotami; sprawdź godzinę ostatniego autobusu do lotniska, żeby nie zostać.",
+    "Alkohol w sklepach tylko do 20:00 (piwo), mocniejszy w Vinmonopolet; lokale są drogie.",
+    "Muzeum Epoki Wikingów (nowe) ma otwarcie planowane na 2027 - Viking Ship Museum jest zamknięte, sprawdź aktualne informacje.",
+    "Cena Torp-ekspressen i bilety Ruter w 2026 są niepotwierdzone w źródłach; sprawdź przed zakupem."
+  ],
+  "budget_per_person": {"entries": 600.0, "transit": 145.0, "food": 500.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum (Torp - Oslo ok. 105 min)"}
+}

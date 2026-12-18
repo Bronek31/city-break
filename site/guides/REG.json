@@ -1,0 +1,145 @@
+{
+  "iata": "REG",
+  "airport_name": "Reggio Calabria",
+  "target_city": "Reggio Calabria",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Spokojne miasto nad Cieśniną Mesyńską z najlepszym w Kalabrii muzeum (Brązy z Riace) i długim deptakiem z widokiem na Etnę. Dobra baza na wypad do Scilli.",
+  "season_note": "Najlepiej kwiecień–czerwiec i wrzesień–październik; w lecie upał, zimą spokojnie i bez plaży, ale muzeum i miasto działają.",
+  "transfer": {
+    "how": "Autobus miejski ATAM z lotniska do centrum (ok. 5 km)",
+    "minutes": 20,
+    "price": 1.5,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet na komunikację miejską (ATAM, pojedynczy; biletu dobowego brak)",
+      "price": 1.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Muzeum i Lungomare",
+      "stops": [
+        {
+          "name": "Museo Archeologico Nazionale",
+          "what": "Brązy z Riace (Wojownicy) to powód, żeby tu przyjechać; reszta zbiorów Magna Grecia.",
+          "minutes": 120,
+          "price": 8,
+          "booking_tip": "Zwykle trzecia niedziela miesiąca darmowa; sprawdź godziny, poniedziałki zamknięte.",
+          "source": null
+        },
+        {
+          "name": "Lungomare Falcomatà",
+          "what": "Promenada nad cieśniną, widok na Sycylię i Etnę; Villa Comunale i ruiny murów greckich.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra (Duomo)",
+          "what": "Największa świątynia Kalabrii, odbudowana po trzęsieniu w 1908.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Castello Aragonese",
+          "what": "Zamek nad centrum, widok z wieży; wejście zależy od wystaw.",
+          "minutes": 45,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Corso Garibaldi",
+          "what": "Główny deptak na zakupy i aperitivo wieczorem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Scilla albo Pentimele",
+      "stops": [
+        {
+          "name": "Pociąg do Scilli",
+          "what": "Kolej wzdłuż wybrzeża, ok. 25 min, bilet regionalny kilka euro.",
+          "minutes": 30,
+          "price": 3.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Chianalea",
+          "what": "Rybacka dzielnica Scilli z domami na wodzie, urocza i fotogeniczna.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Castello Ruffo w Scilli",
+          "what": "Zamek na skale nad plażą, widok na Wyspy Liparyjskie.",
+          "minutes": 45,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót i lunch w Reggio",
+          "what": "Czas na obiad i dojazd na lotnisko.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Pesce spada (miecznik) – ok. 12-16 EUR",
+    "Bergamotto: lody, likier i słodycze (region jest jego jedynym producentem)",
+    "Granita i brioche – ok. 3-4 EUR",
+    "Pasta alla calabrese z 'nduja – ok. 9-11 EUR"
+  ],
+  "free": [
+    "Lungomare i zachód słońca",
+    "Katedra i centrum",
+    "Chianalea w Scilli"
+  ],
+  "tips": [
+    "Sprawdź godziny muzeum, w niedzielę bywa krócej.",
+    "Połączenia lotnicze na REG są nieliczne, sprawdź dokładne godziny przed rezerwacją noclegu.",
+    "Pociągi regionalne Trenitalia, bilet kup w automacie i skasuj."
+  ],
+  "budget_per_person": {
+    "entries": 11,
+    "transit": 6,
+    "food": 50,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny muzeów i autobusu szacunkowe"
+  }
+}

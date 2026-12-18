@@ -1,0 +1,139 @@
+{
+  "iata": "SKG",
+  "airport_name": "Saloniki",
+  "target_city": "Saloniki",
+  "country": "Grecja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Nadmorskie miasto studenckie, tanie jedzenie, bizantyjskie kościoły i ludzie, którzy lubią kawę na ulicy; mniej turystów niż w Atenach.",
+  "season_note": "Zimą 3-11 °C i wiatr (Vardaris); wiele kawiarni działa w środku.",
+  "transfer": {
+    "how": "Autobus X1 z lotniska do centrum",
+    "minutes": 45,
+    "price": 2.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://thessaloniki.gr/to-from-thessaloniki-airport-makedonia/?lang=en"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dzienny na autobusy (OASTH)",
+      "price": 4.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa (freddo espresso)",
+      "price": 3.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Nabrzeże i Stare Miasto",
+      "stops": [
+        {
+          "name": "Biała Wieża",
+          "what": "Symbol miasta, muzeum w środku.",
+          "minutes": 60,
+          "price": 6.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rotonda i Łuk Galeriusza",
+          "what": "Rzymskie zabytki w centrum.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Ano Poli (Górne Miasto)",
+          "what": "Wąskie uliczki i mury z widokiem na zatokę.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Heptapyrgion",
+          "what": "Dawna twierdza w murach, widoki.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rynek Modiano i Kapani",
+          "what": "Targ z oliwkami, rybami i serem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Muzea",
+      "stops": [
+        {
+          "name": "Muzeum Archeologiczne",
+          "what": "Zbiory z Macedonii, w tym złoto z Werginy.",
+          "minutes": 90,
+          "price": 6.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Bizantyjskie",
+          "what": "Ikony i przedmioty bizantyjskie.",
+          "minutes": 75,
+          "price": 6.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Spacer promenadą Nikis",
+          "what": "Mewy i widok na zatokę.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Bougatsa z kremem ok. 3 €",
+    "Gyros ok. 3,5-4,5 €",
+    "Trigona Panoramatos – ciastka ok. 2 €",
+    "Kolacja w ouzeri ok. 15 € za osobę"
+  ],
+  "free": [
+    "Promenada Nikis",
+    "Łuk Galeriusza",
+    "Rynek Modiano",
+    "Wnętrza kościołów"
+  ],
+  "tips": [
+    "Autobus X1 bywa zatłoczony, bilet kupisz w automacie za gotówkę.",
+    "Muzea bywają zamknięte w poniedziałki.",
+    "W niedzielę wiele sklepów zamkniętych, kawiarnie nie.",
+    "Sprawdź godziny otwarcia – zimą krótsze."
+  ],
+  "budget_per_person": {
+    "entries": 18.0,
+    "transit": 9.0,
+    "food": 40.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

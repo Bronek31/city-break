@@ -1,0 +1,35 @@
+{
+  "iata": "LBA",
+  "airport_name": "Leeds (Leeds Bradford)",
+  "target_city": "Leeds",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Północnoangielskie miasto z wiktoriańskimi pasażami, darmowymi muzeami i dobrą sceną barową. Blisko jest też Saltaire, zabytkowa osada przemysłowa z listy UNESCO.",
+  "season_note": "Zimą 2-8 stopni, często deszcz i krótki dzień. Wnętrza i pasaże są czynne normalnie, więc to dobry plan na pochmurną pogodę.",
+  "transfer": {"how": "Autobus Flyer A1 z lotniska do centrum Leeds", "minutes": 40, "price": 5.5, "per": "osoba, w jedną stronę", "source": "https://www.transfeero.com/es/leeds-bradford-airport-transfers-lba/"},
+  "costs": {
+    "transit_day": {"label": "bilet dobowy na autobusy w Leeds (szacunek)", "price": 5.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 3.2, "source": null},
+    "beer": {"label": "pinta piwa w pubie", "price": 5.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 40.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Centrum Leeds", "stops": [
+      {"name": "Kirkgate Market", "what": "Największy kryty targ w Europie, jedzenie i stragany.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Victoria Quarter i pasaże", "what": "Wiktoriańskie arkady z mozaikami i szklanymi dachami.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Leeds Art Gallery i Henry Moore Institute", "what": "Sztuka brytyjska i rzeźba, wstęp bezpłatny.", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Royal Armouries Museum", "what": "Duża kolekcja zbroi i broni nad wodą, wstęp bezpłatny.", "minutes": 90, "price": 0, "booking_tip": "Sprawdź godziny w niedzielę.", "source": null},
+      {"name": "Granary Wharf i Leeds Dock", "what": "Spacer wzdłuż kanału i odnowionego nabrzeża.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Saltaire", "stops": [
+      {"name": "Pociąg do Saltaire", "what": "Ok. 15-20 minut z Leeds, bilet w jedną stronę.", "minutes": 40, "price": 4.0, "booking_tip": "Cena szacunkowa za przejazd w jedną stronę.", "source": null},
+      {"name": "Salts Mill", "what": "Dawna fabryka włókiennicza z galerią Davida Hockneya i księgarnią, wstęp bezpłatny.", "minutes": 90, "price": 0, "booking_tip": "Sprawdź godziny w niedzielę.", "source": null},
+      {"name": "Saltaire Village i park Roberts", "what": "Spacer po XIX-wiecznej osadzie robotniczej nad rzeką Aire.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": ["Fish and chips, ok. 10-13 GBP", "Yorkshire pudding z pieczenią w niedzielę, ok. 15-18 GBP", "Pie w pubie, ok. 12-15 GBP", "Śniadanie full English, ok. 9-12 GBP"],
+  "free": ["Leeds Art Gallery", "Royal Armouries", "Leeds City Museum (część)", "Kirkgate Market", "Salts Mill"],
+  "tips": ["Lotnisko leży ok. 12 km na północ od centrum, autobus jedzie 35-45 minut.", "Płać kartą zbliżeniową, gotówka rzadko potrzebna.", "Zimą ubierz się warstwowo, pogoda zmienia się szybko.", "Centrum jest zwarte, wszystkie atrakcje z dnia 1 są w zasięgu spaceru."],
+  "budget_per_person": {"entries": 0.0, "transit": 14.0, "food": 50.0, "note": "2 dni, bez noclegu i lotów; transit = lokalny autobus + pociąg do Saltaire"}
+}

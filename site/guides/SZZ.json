@@ -1,0 +1,145 @@
+{
+  "iata": "SZZ",
+  "airport_name": "Szczecin-Goleniów",
+  "target_city": "Szczecin",
+  "country": "Polska",
+  "currency": "PLN",
+  "checked": "2026-12",
+  "intro": "Wały Chrobrego, podziemne trasy, nowa Filharmonia i dużo zieleni. Dobry weekend bez stresu i bez wizy.",
+  "season_note": "Cały rok; latem rejs po Odrze, zimą jarmark i muzea.",
+  "transfer": {
+    "how": "Autobus lotniskowy lub pociąg ze stacji w Goleniowie, potem do centrum",
+    "minutes": 50,
+    "price": 25.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy ZDiTM (strefa miejska)",
+      "price": 15.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 11.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 12.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 130.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Wały i Stare Miasto",
+      "stops": [
+        {
+          "name": "Wały Chrobrego",
+          "what": "Taras nad Odrą z widokiem na port i Muzeum Narodowe.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Narodowe (Gmach Główny)",
+          "what": "Ekspozycje sztuki, wystawy czasowe.",
+          "minutes": 75,
+          "price": 15,
+          "booking_tip": "Wtorek – czwartek bilety zwykle zniżkowe, sprawdź.",
+          "source": null
+        },
+        {
+          "name": "Zamek Książąt Pomorskich",
+          "what": "Wieża widokowa, dziedziniec, kawiarnie.",
+          "minutes": 60,
+          "price": 15,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Filharmonia",
+          "what": "Nagrodzony budynek, dachowy taras.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Podziemne Przejście Trasa Zamkowa",
+          "what": "Trasa pod miastem, wystawa.",
+          "minutes": 45,
+          "price": 15,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Cmentarz i parki",
+      "stops": [
+        {
+          "name": "Cmentarz Centralny",
+          "what": "Jeden z największych cmentarzy w Europie, w formie parku.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Jasne Błonia",
+          "what": "Park w centrum, spacer.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rejs po Odrze",
+          "what": "Krótki rejs po porcie, sezonowo.",
+          "minutes": 90,
+          "price": 40,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Lunch w Starym Mieście",
+          "what": "Obiad przed lotniskiem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Pierogi – ok. 25 zł",
+    "Zupa rybna i ryba z Odry – ok. 40 zł",
+    "Śledzik i piwo – ok. 20 zł",
+    "Pyry z gzikiem – ok. 25 zł"
+  ],
+  "free": [
+    "Wały Chrobrego",
+    "Cmentarz Centralny",
+    "Jasne Błonia"
+  ],
+  "tips": [
+    "Lot z Goleniowa jest sporo bliżej Szczecina niż się wydaje, ale dojazd planuj z zapasem 90 min przed odlotem.",
+    "Bilet dobowy ZDiTM działa w obrębie miasta.",
+    "Ceny muzeów mogą się różnić."
+  ],
+  "budget_per_person": {
+    "entries": 45,
+    "transit": 30,
+    "food": 160,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny w PLN szacunkowe"
+  }
+}

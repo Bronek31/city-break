@@ -1,0 +1,149 @@
+{
+  "iata": "PMI",
+  "airport_name": "Palma de Mallorca",
+  "target_city": "Palma",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Stolica Majorki: gotycka katedra nad zatoką, wąskie uliczki, tapas bary i zamek Bellver. Łatwo dolecieć i szybko dojechać do centrum.",
+  "season_note": "Cały rok; najlepsze kwiecień-czerwiec i wrzesień-październik. Lipiec-sierpień bardzo gorąco i tłoczno; zimą łagodnie i tanio, ale plaże są chłodne.",
+  "transfer": {
+    "how": "Autobus EMT linia A1 z lotniska do Plaça d'Espanya / centrum",
+    "minutes": 25,
+    "price": 5.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; pojedynczy EMT ok. 2 EUR (od 2027 podwyżka do ok. 3 EUR gotówką wg lokalnych mediów)",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.6,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Miasto i katedra",
+      "stops": [
+        {
+          "name": "Katedra La Seu",
+          "what": "Gotycka katedra nad morzem z rozetą i elementami Gaudiego.",
+          "minutes": 60,
+          "price": 10.0,
+          "booking_tip": "W niedziele i święta katedra zwykle nie przyjmuje turystów; sprawdź godziny przed wylotem.",
+          "source": null
+        },
+        {
+          "name": "Pałac Almudaina",
+          "what": "Dawny pałac królów Majorki naprzeciw katedry.",
+          "minutes": 45,
+          "price": 9.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Stare miasto: Plaza Mayor i uliczki",
+          "what": "Spacer po Plaça Major i uliczkach Santa Eulalia i Calle Sant Miquel.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mercat de l'Olivar",
+          "what": "Targ z owocami morza i tapas; dobry lunch.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Passeig des Born i wieczorna kolacja",
+          "what": "Reprezentacyjna aleja ze sklepami; kolacja w tapas barze.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Bellver i morze",
+      "stops": [
+        {
+          "name": "Zamek Bellver",
+          "what": "Okrągły zamek gotycki na wzgórzu z widokiem na zatokę; w niedziele wejście bezpłatne.",
+          "minutes": 75,
+          "price": 4.0,
+          "booking_tip": "Niedziela: wstęp wolny, ale w sezonie kolejki; ostatnie wejście 45 min przed zamknięciem.",
+          "source": null
+        },
+        {
+          "name": "Promenada Paseo Marítimo i port",
+          "what": "Spacer wzdłuż mariny z jachtami, kawa.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Plaża Can Pere Antoni lub Ciutat Jardí",
+          "what": "Miejska plaża 10 min od centrum, w sezonie warto na pływanie.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Lunch i powrót autobusem A1",
+          "what": "Zjedz ensaimadę i jedź na lotnisko.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Ensaimada (ok. 3-5 EUR) w piekarni Can Joan de s'Aigo",
+    "Pa amb oli lub tumbet (ok. 8-12 EUR)",
+    "Sobrassada z miodem (ok. 5 EUR)",
+    "Menú del día w dni robocze 13-16 EUR"
+  ],
+  "free": [
+    "Bellver w niedzielę",
+    "Plac Plaza Mayor",
+    "Spacer wzdłuż Paseo Marítimo",
+    "Plaża Can Pere Antoni",
+    "Widok z murów Almudainy"
+  ],
+  "tips": [
+    "Autobus A1 jest tańszy niż taxi (ok. 25 EUR); karta Tarjeta Única daje zniżki dla stałych użytkowników.",
+    "Katedra: w niedziele często zamknięta dla turystów; zaplanuj wizytę w sobotę.",
+    "Bellver w niedzielę jest bezpłatny; ostatnie wejście 45 min przed zamknięciem.",
+    "Latem rezerwuj stolik na kolację; plaże w centrum są zatłoczone.",
+    "Wiele lokali zamkniętych w niedzielę wieczorem w zimie."
+  ],
+  "budget_per_person": {
+    "entries": 23.0,
+    "transit": 10.0,
+    "food": 65.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 5 EUR (źródła podają 3-5 EUR; po podwyżkach od 2027 możliwe zmiany)"
+  }
+}

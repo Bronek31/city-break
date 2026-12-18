@@ -1,0 +1,149 @@
+{
+  "iata": "GDN",
+  "airport_name": "Gdańsk-Rębiechowo im. Lecha Wałęsy",
+  "target_city": "Gdańsk",
+  "country": "Polska",
+  "currency": "PLN",
+  "checked": "2026-12",
+  "intro": "Gdańsk to hanzeatycka starówka, bursztyn i wielkie muzea; z lotniska pociągiem SKM/PKM dojedziesz do centrum bez problemu. Łatwo dołożyć Sopot i Oliwę.",
+  "season_note": "Zimą 0-5 °C i wiatr od Bałtyku; jarmark bożonarodzeniowy zwykle do początku stycznia; krótkie dni.",
+  "transfer": {
+    "how": "Pociąg SKM/PKM z lotniska do Gdańska Głównego (zwykle z przesiadką we Wrzeszczu)",
+    "minutes": 30,
+    "price": 6.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h ZTM Gdańsk",
+      "price": 15.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 12.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 16.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 140.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Główne Miasto",
+      "stops": [
+        {
+          "name": "Długi Targ i Fontanna Neptuna",
+          "what": "Najładniejszy trakt Gdańska, Dwór Artusa, Złota Brama.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Bazylika Mariacka (wieża)",
+          "what": "Największa ceglana świątynia Europy; wejście na wieżę ok. 400 schodów.",
+          "minutes": 60,
+          "price": 15.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Żuraw i Motława",
+          "what": "Średniowieczny dźwig portowy i nabrzeże.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Ratusz Głównego Miasta (Muzeum Gdańska)",
+          "what": "Wystawa o historii miasta i wieża widokowa.",
+          "minutes": 60,
+          "price": 25.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Ulica Mariacka",
+          "what": "Ulica bursztynników i kawiarni.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Stocznia i muzea",
+      "stops": [
+        {
+          "name": "Europejskie Centrum Solidarności",
+          "what": "Wystawa o Solidarności i upadku komunizmu w Polsce.",
+          "minutes": 120,
+          "price": 30.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Brama nr 2 Stoczni",
+          "what": "Miejsce strajku 1980 roku, pomnik Poległych Stoczniowców.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum II Wojny Światowej",
+          "what": "Jedno z największych muzeów wojny w Europie (zwykle 2-3 h).",
+          "minutes": 150,
+          "price": 30.0,
+          "booking_tip": "Cena orientacyjna; kup bilet online.",
+          "source": null
+        },
+        {
+          "name": "Wyspa Spichrzów",
+          "what": "Spacer przez Ołowiankę z powrotem do centrum.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Pierogi z kapustą i grzybami, ok. 25-30 zł",
+    "Żurek w chlebie, ok. 25 zł",
+    "Pomorskie ryby (śledź, dorsz), ok. 40-50 zł",
+    "Gofry z owocami, ok. 25 zł"
+  ],
+  "free": [
+    "Długi Targ",
+    "Złota i Zielona Brama",
+    "Ulica Mariacka",
+    "Brama nr 2 Stoczni",
+    "Plaża w Brzeźnie (spacer)"
+  ],
+  "tips": [
+    "Kup bilet w aplikacji lub automacie; sprawdź, czy bilet ZTM obejmuje pociąg SKM na Twojej trasie.",
+    "Muzeum II WŚ często ma kolejki, kup bilet online.",
+    "Wejścia na wieże zimą bywają zamknięte.",
+    "Ceny muzeów i biletów komunikacji to szacunki - sprawdź przed wyjazdem.",
+    "Jeśli czas pozwala, dołóż Sopot (SKM 25 min)."
+  ],
+  "budget_per_person": {
+    "entries": 100.0,
+    "transit": 15.0,
+    "food": 170.0,
+    "note": "2 dni, bez noclegu i lotów; ceny muzeów szacunkowe"
+  }
+}

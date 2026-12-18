@@ -1,0 +1,35 @@
+{
+  "iata": "NAP",
+  "airport_name": "Neapol-Capodichino",
+  "target_city": "Neapol",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Głośne, gęste i tanie miasto z najlepszą pizzą we Włoszech, zabytkowym centrum i widokiem na Wezuwiusz. Klimat jest surowy, ale warto.",
+  "season_note": "Zimą 8-14 stopni, deszcz możliwy. Atrakcje w budynkach działają, a brukowane uliczki bywają śliskie po deszczu.",
+  "transfer": {"how": "Autobus Alibus z lotniska na Piazza Garibaldi i do portu", "minutes": 20, "price": 5.0, "per": "osoba, w jedną stronę", "source": "https://www.napolike.it/trasporti-pubblici-a-napoli/alibus"},
+  "costs": {
+    "transit_day": {"label": "bilet dobowy Unico Napoli (szacunek)", "price": 4.5, "source": null},
+    "coffee": {"label": "kawa przy barze", "price": 1.2, "source": null},
+    "beer": {"label": "piwo 0,4 l w barze", "price": 4.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w pizzerii, bez alkoholu", "price": 30.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare miasto i podziemia", "stops": [
+      {"name": "Spaccanapoli i San Gregorio Armeno", "what": "Prosta ulica przez serce starego miasta i uliczka szopek.", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Cappella Sansevero (Cristo Velato)", "what": "Rzeźba Chrystusa pod zasłoną, jedna z najsłynniejszych w Europie.", "minutes": 45, "price": 10.0, "booking_tip": "Kup bilet online z wyprzedzeniem, wpuszczają na godziny; cena szacunkowa.", "source": null},
+      {"name": "Napoli Sotterranea", "what": "Zwiedzanie rzymskich cystern i tuneli pod miastem z przewodnikiem.", "minutes": 90, "price": 15.0, "booking_tip": "Cena szacunkowa; wycieczki w ustalonych godzinach.", "source": null},
+      {"name": "Pizza w Via dei Tribunali", "what": "Margherita i marinara w pizzeriach z kolejką.", "minutes": 60, "price": 0, "booking_tip": "Pizza ok. 5-8 EUR, kolejki o 13:00 i 20:00.", "source": null},
+      {"name": "Galleria Umberto I i Via Toledo", "what": "Szklana galeria z mozaiką i główna ulica handlowa.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Muzeum i nabrzeże", "stops": [
+      {"name": "Narodowe Muzeum Archeologiczne (MANN)", "what": "Mozaiki i rzeźby z Pompejów i Herkulanum.", "minutes": 120, "price": 22.0, "booking_tip": "Cena szacunkowa; w pierwszą niedzielę miesiąca wstęp bezpłatny.", "source": null},
+      {"name": "Piazza del Plebiscito i Teatro San Carlo", "what": "Wielki plac przed Pałacem Królewskim.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Lungomare i Castel dell'Ovo", "what": "Spacer nad zatoką, zamek na wyspie, widok na Wezuwiusz.", "minutes": 75, "price": 0, "booking_tip": "Wejście do zamku bezpłatne.", "source": null}
+    ]}
+  ],
+  "food": ["Pizza margherita, ok. 5-7 EUR", "Sfogliatella (wypiek) z kawą, ok. 3-4 EUR", "Cuoppo (smażone przekąski), ok. 4-5 EUR", "Spaghetti alle vongole w trattorii, ok. 12-14 EUR"],
+  "free": ["Spaccanapoli", "Castel dell'Ovo", "Lungomare", "Galleria Umberto I", "Kościoły starego miasta"],
+  "tips": ["Alibus kupuj w automacie lub aplikacji, bilet ważny 90 minut.", "Kieszonkowcy działają w tłumie na Spaccanapoli, noś torbę z przodu.", "Nie przechodź nocą przez nieoświetlone zaułki.", "Do Pompejów jest ok. 40 minut pociągiem Circumvesuviana, ale to osobny pół dnia."],
+  "budget_per_person": {"entries": 47.0, "transit": 5.0, "food": 40.0, "note": "2 dni, bez noclegu i lotów"}
+}

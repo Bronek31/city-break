@@ -1,0 +1,145 @@
+{
+  "iata": "TNG",
+  "airport_name": "Tanger-Ibn Battouta",
+  "target_city": "Tanger",
+  "country": "Maroko",
+  "currency": "MAD",
+  "checked": "2026-12",
+  "intro": "Białe miasto na styku dwóch mórz: medyna, Kasbah, kawiarnie z widokiem na Hiszpanię. Pierwszy kontakt z Afryką, blisko.",
+  "season_note": "Wiosną i jesienią najprzyjemniej; latem upał, zimą chłodno i deszczowo.",
+  "transfer": {
+    "how": "Autobus lub grand taxi z lotniska do centrum (ok. 15 km)",
+    "minutes": 40,
+    "price": 20.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy: brak, bilet na autobus miejski ok. 5 MAD",
+      "price": 5.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 12.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 35.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 250.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Medyna i Kasbah",
+      "stops": [
+        {
+          "name": "Grand Socco i Petit Socco",
+          "what": "Główny plac i klimatyczny rynek w medynie.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Medyna",
+          "what": "Wąskie uliczki, sklepiki, rzemiosło.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kasbah i Muzeum Kasbah (Dar el Makhzen)",
+          "what": "Dawny pałac sułtana z ogrodem i wystawą sztuki.",
+          "minutes": 75,
+          "price": 20,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Café Hafa",
+          "what": "Taras kawiarni z widokiem na cieśninę, mięta za ok. 15 MAD.",
+          "minutes": 60,
+          "price": 15,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Spacer promenadą",
+          "what": "Wieczór nad zatoką.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Cap Spartel",
+      "stops": [
+        {
+          "name": "Taksówka do Cap Spartel",
+          "what": "Przylądek na styku Atlantyku i Morza Śródziemnego.",
+          "minutes": 60,
+          "price": 40,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Jaskinie Herkulesa",
+          "what": "Jaskinie nad morzem, cena zależy od sezonu.",
+          "minutes": 45,
+          "price": 20,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Plaża w Achakar",
+          "what": "Szeroka plaża poza miastem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót i lunch",
+          "what": "Lunch przed lotniskiem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Tagine – ok. 60-80 MAD",
+    "Pastilla – ok. 60 MAD",
+    "Świeża ryba – ok. 80 MAD",
+    "Mięta herbata – ok. 12 MAD"
+  ],
+  "free": [
+    "Medyna",
+    "Grand Socco",
+    "Spacer promenadą"
+  ],
+  "tips": [
+    "Targuj się; ceny taksówki ustalaj przed kursem.",
+    "Uważaj na naganiaczy w medynie.",
+    "Kobiety: ubiór zakrywający ramiona i kolana w medynie jest mile widziany."
+  ],
+  "budget_per_person": {
+    "entries": 80,
+    "transit": 60,
+    "food": 450,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny w MAD, szacunki"
+  }
+}

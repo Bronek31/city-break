@@ -1,0 +1,54 @@
+{
+  "iata": "EDI",
+  "airport_name": "Edynburg",
+  "target_city": "Edynburg",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Zamek na skale, średniowieczne Old Town, georgiańskie New Town i wzgórze Arthur's Seat nad miastem, wszystko na pieszo. Jedno z najładniejszych miast Europy na weekend.",
+  "season_note": "Zimą 2-7°C, silny wiatr i dni krótkie (ciemno ok. 16:00), ale jarmarki bożonarodzeniowe do początku stycznia. Zamek zamykany wcześniej (ostatnie wejście ok. 16:15).",
+  "transfer": {"how": "Autobus Airlink 100 do Waverley Bridge", "minutes": 30, "price": 6.0, "per": "osoba, w jedną stronę", "source": "https://www.lothianbuses.com/news/2025/07/revision-of-airlink-100-fares-from-sunday-27-july/"},
+  "costs": {
+    "transit_day": {"label": "bilet dzienny Lothian (miasto, bez lotniska); centrum jest pieszo", "price": 5.5, "source": null},
+    "coffee": {"label": "flat white w kawiarni", "price": 3.4, "source": null},
+    "beer": {"label": "piwo 0,5 l (pint) w pubie", "price": 6.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 45.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Old Town i zamek", "stops": [
+      {"name": "Edinburgh Castle", "what": "Twierdza na wygasłym wulkanie: klejnoty koronne, kaplica św. Małgorzaty, działo One O'Clock Gun (nie w niedziele).", "minutes": 150, "price": 23.5, "booking_tip": "Bilet online (23,50 GBP, w kasie 26 GBP) na wybraną godzinę; zimą ostatnie wejście ok. 16:15.", "source": "https://edinburghcastle.scot/tickets"},
+      {"name": "Royal Mile i katedra St Giles'", "what": "Główna ulica Old Town, zaułki (closes) i kościół St Giles' (wejście bezpłatne, dobrowolna opłata).", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
+      {"name": "National Museum of Scotland", "what": "Duże darmowe muzeum: natura, technika, Owieczka Dolly, taras widokowy na dachu.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Grassmarket i Victoria Street", "what": "Kolorowa uliczka (inspiracja Pokątnej), pub z jedzeniem i sklepy; dobre miejsce na kolację.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Arthur's Seat i Calton Hill", "stops": [
+      {"name": "Holyrood Park i Arthur's Seat", "what": "Wspinaczka 250 m na wygasły wulkan z widokiem na całe miasto; ok. 45 min w górę spokojnym tempem.", "minutes": 120, "price": 0, "booking_tip": "Zimą ubierz się ciepło i weź wodoodporne buty; w silny wiatr odpuść szczyt.", "source": null},
+      {"name": "Palace of Holyroodhouse (z zewnątrz)", "what": "Rezydencja królewska i ruiny opactwa; wejście do wnętrz jest płatne, z zewnątrz da się zobaczyć za darmo.", "minutes": 30, "price": 0, "booking_tip": "Wnętrza ok. 20+ GBP (orientacyjnie); zamknięte, gdy rodzina królewska korzysta z pałacu.", "source": null},
+      {"name": "Calton Hill", "what": "Niewielkie wzgórze z pomnikami i widokiem na Old Town i zatokę Firth of Forth; doskonałe na zachód słońca.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Princes Street Gardens i New Town", "what": "Park pod zamkiem, Scott Monument i georgiańskie ulice New Town (George Street, Dundas Street).", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": [
+    "Haggis, neeps and tatties w pubie: ok. 12-16 GBP",
+    "Fish and chips: ok. 11-14 GBP",
+    "Full Scottish breakfast w kawiarni: ok. 10-14 GBP",
+    "Shortbread i tablet (fudge) w sklepie: ok. 4-6 GBP",
+    "Kawa i ciasto w kawiarni: ok. 7-8 GBP"
+  ],
+  "free": [
+    "National Museum of Scotland",
+    "Scottish National Gallery",
+    "Arthur's Seat i Holyrood Park",
+    "Calton Hill",
+    "Katedra St Giles' (dobrowolna opłata)",
+    "Dean Village i spacer wzdłuż Water of Leith"
+  ],
+  "tips": [
+    "Edynburg jest zwarty - bilet dzienny zwykle zbędny; liczy się Airlink z lotniska (zwrotny 'return' ok. 10 GBP).",
+    "Tramwaj z lotniska kosztuje ok. 7,90-8,50 GBP i jedzie podobnie; bilet kupisz w automacie.",
+    "Rezerwuj zamek online - zimą są mniej kolejki, ale bilety w szczycie sprzedają się.",
+    "Pogoda zmienia się szybko, miej warstwy i coś przeciwdeszczowego.",
+    "Pubów jest dużo, ale stoliki na kolację w weekend lepiej zarezerwować."
+  ],
+  "budget_per_person": {"entries": 23.5, "transit": 6.0, "food": 40.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum"}
+}

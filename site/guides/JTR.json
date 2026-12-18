@@ -1,0 +1,132 @@
+{
+  "iata": "JTR",
+  "airport_name": "Santorini",
+  "target_city": "Fira (Thira)",
+  "country": "Grecja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Wulkaniczna wyspa z białymi miasteczkami na krawędzi kaldery; na 2 dni wystarczy Fira, Oia i jedna plaża. Klimat jest romantyczny, ale ceny są wysokie.",
+  "season_note": "Sensownie od maja do początku października (najlepiej maj-czerwiec i wrzesień). W okresie listopad-marzec wiele knajp i sklepów jest zamkniętych, wieje wiatr, a promy i autobusy kursują rzadko.",
+  "transfer": {
+    "how": "Autobus KTEL z lotniska do Fira (przystanek przy terminalu), kasa u kierowcy tylko gotówką",
+    "minutes": 20,
+    "price": 2.5,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; autobusy KTEL kupuje się osobno, Fira-Oia ok. 2,5 EUR",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 3.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 6.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 60.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Fira, Imerovigli i Oia",
+      "stops": [
+        {
+          "name": "Fira - krawędź kaldery",
+          "what": "Spacer wzdłuż klifu, widoki na wulkan, katedra Ypapanti i muzeum Prehistoryczne Thira.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Prehistoryczne Thira",
+          "what": "Freski i artefakty z Akrotiri, ok. 10 min od centrum Fira.",
+          "minutes": 60,
+          "price": 6.0,
+          "booking_tip": "Zamknięte we wtorek; sprawdź godziny.",
+          "source": null
+        },
+        {
+          "name": "Szlak Fira-Imerovigli-Oia",
+          "what": "Najpiękniejszy odcinek ok. 10 km po krawędzi kaldery; można zrobić tylko Fira-Imerovigli (ok. 3 km).",
+          "minutes": 150,
+          "price": 0,
+          "booking_tip": "Idź rano lub późnym popołudniem; w południe jest bardzo gorąco.",
+          "source": null
+        },
+        {
+          "name": "Oia - zachód słońca",
+          "what": "Białe zabudowania, wąskie uliczki i sławny zachód słońca nad Ammoudi Bay.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": "Przyjedź na miejsce ok. 1,5 h przed zachodem; potem autobus do Fira (ostatnie ok. 23:30).",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Akrotiri, Red Beach i powrót",
+      "stops": [
+        {
+          "name": "Akrotiri - wykopaliska",
+          "what": "Osada z epoki brązu zasypana przez erupcję, jedno z najlepszych stanowisk w Grecji.",
+          "minutes": 75,
+          "price": 20.0,
+          "booking_tip": "Zamknięte we wtorek; w niedziele/święta godziny skrócone, sprawdź na hhticket.gr.",
+          "source": null
+        },
+        {
+          "name": "Red Beach",
+          "what": "Czerwone klify i plaża, 10 min pieszo od Akrotiri; uwaga na spadające kamienie.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kamari lub Perissa",
+          "what": "Czarna plaża i knajpy nad morzem przed powrotem na lotnisko.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": "Autobus KTEL z Fira do Kamari ok. 2 EUR.",
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Gyros z dużą porcją frytek na Fira (ok. 4-5 EUR)",
+    "Fava, domatokeftedes (kotleciki z pomidorów) i sałatka grecka w tawernie (ok. 18-30 EUR dla dwojga)",
+    "Santorini wine tasting na winnicach (od ok. 15 EUR)",
+    "Lody i bougatsa na Oia (ok. 3-4 EUR)"
+  ],
+  "free": [
+    "Szlak Fira-Oia po kalderze",
+    "Widoki z Imerovigli",
+    "Red Beach (wejście na plażę)",
+    "Spacer po starych uliczkach Pyrgos"
+  ],
+  "tips": [
+    "Najtańsza opcja z lotniska to autobus KTEL (ok. 2-2,5 EUR), ale kursuje rzadziej niż miejscowe; w szczycie sezonu kolejki są duże.",
+    "Nocleg w Fira jest tańszy niż w Oia i ma dobre połączenia autobusowe.",
+    "Zachód słońca w Oia: zarezerwuj kolację zawczasu lub idź w boczne uliczki, bo w sezonie jest tłok.",
+    "Akrotiri i muzeum w Fira zwykle zamknięte we wtorek; bilet łączny na kilka stanowisk w Grecji bywa opłacalny.",
+    "Latem noś kapelusz i dużo wody; wiatr na klifach bywa silny."
+  ],
+  "budget_per_person": {
+    "entries": 26.0,
+    "transit": 9.0,
+    "food": 65.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 2,5 EUR; ceny orientacyjne, Akrotiri i autobusy niepotwierdzone w oficjalnych źródłach"
+  }
+}

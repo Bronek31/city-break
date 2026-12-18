@@ -1,0 +1,35 @@
+{
+  "iata": "SOF",
+  "airport_name": "Sofia",
+  "target_city": "Sofia",
+  "country": "Bułgaria",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Tania stolica z rzymskimi ruinami w centrum, cerkwiami i górą Witosza nad miastem. Dobre jedzenie i bardzo niskie ceny.",
+  "season_note": "Zimą -3 do 5 stopni, często śnieg, ale centrum jest zwarte. Bułgaria przeszła na euro w styczniu 2026.",
+  "transfer": {"how": "Metro M4 z lotniska do centrum", "minutes": 25, "price": 0.8, "per": "osoba, w jedną stronę", "source": "https://www.metropolitan.bg/en/information-for-citizens/trip-cards-sofia-metro"},
+  "costs": {
+    "transit_day": {"label": "karta dzienna na metro i komunikację", "price": 2.0, "source": "https://www.metropolitan.bg/en/information-for-citizens/trip-cards-sofia-metro"},
+    "coffee": {"label": "kawa w kawiarni", "price": 1.8, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 2.2, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 25.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Centrum i cerkwie", "stops": [
+      {"name": "Serdika i ruiny rzymskie", "what": "Pozostałości rzymskiego miasta widoczne pod stacją metra.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Rotunda św. Jerzego i Banya Bashi", "what": "Najstarszy budynek Sofii i meczet z XVI wieku.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Sobór św. Aleksandra Newskiego", "what": "Największa cerkiew prawosławna na Bałkanach.", "minutes": 45, "price": 0, "booking_tip": "Krypta z ikonami płatna, cena szacunkowa ok. 3 EUR.", "source": null},
+      {"name": "Bulwar Witosza i Ivan Vazov", "what": "Główna ulica spacerowa, kawiarnie i sklepy.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Centralny Targ i kolacja", "what": "Hala targowa i bułgarska kuchnia w pobliżu.", "minutes": 75, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Boyana i miasto", "stops": [
+      {"name": "Cerkiew w Bojanie", "what": "Freski z XIII wieku na liście UNESCO, kilkanaście minut taksówką od centrum.", "minutes": 75, "price": 5.5, "booking_tip": "Cena szacunkowa; wejście grupami po kilka osób.", "source": null},
+      {"name": "Narodowe Muzeum Historyczne", "what": "Skarby tracko-bułgarskie, blisko Bojany.", "minutes": 75, "price": 5.0, "booking_tip": "Cena szacunkowa.", "source": null},
+      {"name": "Ogród Borisova", "what": "Duży park miejski do spaceru.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": ["Shopska salata, ok. 4-5 EUR", "Banitsa z serem na śniadanie, ok. 1-1,5 EUR", "Kebapcze z grilla, ok. 6-8 EUR", "Tarator (zimna zupa) latem, ok. 3 EUR"],
+  "free": ["Rotunda św. Jerzego", "Sobór Aleksandra Newskiego (wnętrze)", "Serdika", "Bulwar Witosza", "Ogród Borisova"],
+  "tips": ["Metro M4 działa do ok. 23:30, wieczorem sprawdź ostatni kurs.", "Karty dzienne bywają sprzedawane w kasach, czasem tylko za gotówkę.", "Taksówki zamawiaj aplikacją, nie z ulicy.", "Zimą ubierz się ciepło, centrum ma dużo zacienionych ulic."],
+  "budget_per_person": {"entries": 14.0, "transit": 6.0, "food": 25.0, "note": "2 dni, bez noclegu i lotów"}
+}

@@ -1,0 +1,145 @@
+{
+  "iata": "SVQ",
+  "airport_name": "Sewilla-San Pablo",
+  "target_city": "Sewilla",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Alkazar, katedra z Giraldą, flamenco i tapas w labiryncie Santa Cruz. Jedno z najpiękniejszych miast Hiszpanii na weekend.",
+  "season_note": "Marzec–maj i październik–listopad najlepiej; w lipcu–sierpniu upał powyżej 40 stopni, zimą chłodniej, ale spokojnie.",
+  "transfer": {
+    "how": "Autobus lotniskowy EA do centrum (źródła podają 4–6 EUR; bilety dobowe tu nie obowiązują)",
+    "minutes": 35,
+    "price": 5.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://sevillasecreta.co/en/tussam-prices-sevilla-discounts-2026/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet turystyczny Tussam 1-dniowy (szacunek)",
+      "price": 5.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.6,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Alkazar, katedra, Santa Cruz",
+      "stops": [
+        {
+          "name": "Real Alcázar",
+          "what": "Pałac mudejar z ogrodami; najlepsze miejsce w mieście.",
+          "minutes": 150,
+          "price": 19.5,
+          "booking_tip": "Kup online z wyprzedzeniem, bilet kupisz też na stronie oficjalnej.",
+          "source": null
+        },
+        {
+          "name": "Katedra i Giralda",
+          "what": "Największa gotycka katedra świata, na wieży widok na dachy.",
+          "minutes": 90,
+          "price": 13,
+          "booking_tip": "Kup online, w niedzielę wieczorem bywa tańszy wstęp.",
+          "source": null
+        },
+        {
+          "name": "Barrio Santa Cruz",
+          "what": "Dawna dzielnica żydowska, wąskie uliczki i patia.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Metropol Parasol (Setas)",
+          "what": "Drewniana konstrukcja z tarasem widokowym.",
+          "minutes": 45,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Flamenco wieczorem",
+          "what": "Mały tablao lub pokaz w centrum.",
+          "minutes": 75,
+          "price": 25,
+          "booking_tip": "Rezerwuj online.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Park i Plaza de España",
+      "stops": [
+        {
+          "name": "Plaza de España",
+          "what": "Monumentalny plac z mozaikami i kanałem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Parque de María Luisa",
+          "what": "Park z fontannami i pawilonami.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Torre del Oro i Guadalquivir",
+          "what": "Spacer nad rzeką, wieża z muzeum morskim.",
+          "minutes": 30,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Triana",
+          "what": "Dzielnica garncarzy po drugiej stronie rzeki, targ Mercado de Triana.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Tapas: salmorejo, pringá, solomillo al whisky – 2,5-4 EUR za porcję",
+    "Tortilla de camarones",
+    "Churros z czekoladą – ok. 4 EUR",
+    "Montadito – ok. 2 EUR"
+  ],
+  "free": [
+    "Plaza de España",
+    "Parque de María Luisa",
+    "Spacer nad rzeką i Triana"
+  ],
+  "tips": [
+    "Alkazar i katedra rezerwuj z wyprzedzeniem.",
+    "Autobus EA kursuje co 15-20 min.",
+    "Uważaj na kieszonkowców w tłumie."
+  ],
+  "budget_per_person": {
+    "entries": 40,
+    "transit": 10,
+    "food": 60,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; cena Alkazaru i EA do potwierdzenia"
+  }
+}

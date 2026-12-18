@@ -1,0 +1,35 @@
+{
+  "iata": "BBU",
+  "airport_name": "Bukareszt-Băneasa",
+  "target_city": "Bukareszt",
+  "country": "Rumunia",
+  "currency": "RON",
+  "checked": "2026-12",
+  "intro": "Dawny Paryż Wschodu: eklektyczna architektura, gigantyczny Pałac Parlamentu i tętniące życiem Stare Miasto. Tanio, głośno i zaskakująco ciekawie.",
+  "season_note": "Najlepiej kwiecień–czerwiec i wrzesień–październik. Latem upały, zimą mróz i szarość, ale muzea i knajpy działają normalnie.",
+  "transfer": {"how": "Autobus miejski STB z Băneasa do Piața Victoriei / Piața Romană (sprawdź aktualną linię w aplikacji; alternatywnie Bolt ok. 35–45 RON)", "minutes": 35, "price": 3.0, "per": "osoba, w jedną stronę", "source": null},
+  "costs": {
+    "transit_day": {"label": "bilet 24 h na komunikację miejską (metro i autobusy, szacunek)", "price": 10.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 15.0, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 15.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 200.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare Miasto i Calea Victoriei", "stops": [
+      {"name": "Stavropoleos i Centrul Vechi", "what": "Cerkiew z dziedzińcem w sercu Starego Miasta oraz labirynt uliczek z knajpami.", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Curtea Veche (Stary Dwór Książęcy)", "what": "Ruiny pałacu Włada Palownika z małym muzeum.", "minutes": 45, "price": 20.0, "booking_tip": "Cena orientacyjna, godziny sprawdź na miejscu.", "source": null},
+      {"name": "Cărturești Carusel", "what": "Księgarnia w odnowionym XIX-wiecznym budynku, darmowe wejście.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Calea Victoriei i Ateneul Român", "what": "Spacer główną aleją, fasada Ateneum, plac Rewolucji i CEC.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Caru' cu Bere lub inne piwiarnia", "what": "Kolacja w zabytkowym wnętrzu; mici i sarmale.", "minutes": 90, "price": 0, "booking_tip": "Rezerwuj w sobotę wieczorem.", "source": null}
+    ]},
+    {"title": "Dzień 2: Parlament i skansen", "stops": [
+      {"name": "Pałac Parlamentu", "what": "Drugi największy budynek administracyjny na świecie; zwiedzanie z przewodnikiem.", "minutes": 100, "price": 70.0, "booking_tip": "Rezerwacja z wyprzedzeniem na cic.cdep.ro, wymagany paszport lub dowód; cena orientacyjna.", "source": "https://cic.cdep.ro/en/vizitare"},
+      {"name": "Bulevardul Unirii", "what": "Spacer arterią Ceaușescu ku Piața Unirii; fontanny i wielkie bloki.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Muzeul Satului (Skansen)", "what": "Skansen wiejskiej Rumunii nad jeziorem Herăstrău.", "minutes": 90, "price": 25.0, "booking_tip": "Cena orientacyjna.", "source": null}
+    ]}
+  ],
+  "food": ["Mici z musztardą i piwem: ok. 25–35 RON", "Sarmale z mămăligă: ok. 40–55 RON", "Ciorbă de burtă: ok. 25–35 RON", "Papanași (deser): ok. 30–40 RON"],
+  "free": ["Stare Miasto i Stavropoleos", "Cărturești Carusel", "Parki Cișmigiu i Herăstrău", "Fasada Ateneum i Calea Victoriei"],
+  "tips": ["Upewnij się, że Băneasa obsługuje Twój lot: większość lotów do Bukaresztu ląduje na Otopeni (OTP), tam zadziała autobus 780 do centrum.", "Na zwiedzanie Parlamentu zarezerwuj termin i weź dokument.", "Taksówki zamawiaj przez Bolt lub Uber, nie z ulicy.", "Płać kartą; kantor w centrum miewa złe kursy."],
+  "budget_per_person": {"entries": 115.0, "transit": 20.0, "food": 280.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 3 RON w jedną stronę)"}
+}

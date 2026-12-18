@@ -1,0 +1,139 @@
+{
+  "iata": "OLB",
+  "airport_name": "Olbia (Sardynia, Costa Smeralda)",
+  "target_city": "Olbia",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Sardyńskie miasto portowe blisko Costa Smeralda: stare miasto z kościołem San Simplicio, plaże Pittulongu i wypad do Porto Cervo lub na pobliskie plaże.",
+  "season_note": "Plażowy sezon: czerwiec-wrzesień (maj i październik też sensowne na spacery). Zimą miasto jest ciche, a część plaż i autobusów nie działa; wiosna i wczesna jesień to ciepło bez tłumów.",
+  "transfer": {
+    "how": "Autobus miejski linia 2 (ASPO) z lotniska do centrum Olbii",
+    "minutes": 10,
+    "price": 1.3,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy ASPO/ARST (ok. 4 EUR) lub pojedyncze bilety ok. 1,3 EUR",
+      "price": 4.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 38.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Olbia i plaża Pittulongu",
+      "stops": [
+        {
+          "name": "Centro storico, Corso Umberto i Piazza Matteotti",
+          "what": "Spokojne stare miasto i kawa na deptaku.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Basilica di San Simplicio",
+          "what": "Romańska bazylika z XI w. z granitu, najstarszy kościół Olbii.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Museo Archeologico Nazionale (wyspa Peddone)",
+          "what": "Zbiory fenickie, rzymskie i średniowieczne; muzeum na małej wyspie połączonej mostem.",
+          "minutes": 60,
+          "price": 5.0,
+          "booking_tip": "Sprawdź godziny: często zamknięte w poniedziałki.",
+          "source": null
+        },
+        {
+          "name": "Plaża Pittulongu",
+          "what": "Piaszczysta plaża ok. 7 km od centrum, autobus miejski.",
+          "minutes": 180,
+          "price": 0,
+          "booking_tip": "Latem autobus pełny; poza sezonem pusto.",
+          "source": null
+        },
+        {
+          "name": "Kolacja w porcie",
+          "what": "Ryby i owoce morza w knajpie w okolicy via Regina Elena.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Porto Cervo lub Capo Coda Cavallo",
+      "stops": [
+        {
+          "name": "Autobus do Porto Cervo (ARST)",
+          "what": "Marina i butiki Costa Smeralda, ok. 1 godz. jazdy; latem co kilka godzin.",
+          "minutes": 120,
+          "price": 4.0,
+          "booking_tip": "Sprawdź rozkład ARST/Turmo; w niedzielę kursów jest mało.",
+          "source": null
+        },
+        {
+          "name": "Plaża Liscia Ruja lub Pevero",
+          "what": "Piaszczysta zatoka ok. 5 km od Porto Cervo, krystaliczna woda.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót i spacer po Olbii",
+          "what": "Lunch w pizzerii przed lotniskiem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Culurgiones (pierożki ziemniaczano-miętowe) lub malloreddus (ok. 11-14 EUR)",
+    "Porceddu (pieczone prosię) i pecorino sardo (ok. 14-18 EUR)",
+    "Seadas (ciasto z serem i miodem) na deser (ok. 5 EUR)",
+    "Owoce morza na porcie (ok. 25-35 EUR dla dwojga)"
+  ],
+  "free": [
+    "Plaża Pittulongu (wejście wolne)",
+    "Spacer po Corso Umberto",
+    "Bazylika San Simplicio (wejście wolne)",
+    "Widok na zatokę z mola"
+  ],
+  "tips": [
+    "Na Sardynii bez wynajęcia auta można zobaczyć głównie okolice Olbii; autobusy ARST do Porto Cervo kursują rzadko, zwłaszcza w niedziele.",
+    "Plaże prywatne przy Porto Cervo bywają płatne; leżak ok. 25-40 EUR.",
+    "W niedzielę wiele sklepów jest zamkniętych, ale kawiarnie działają.",
+    "Latem rezerwuj stolik; ceny w Porto Cervo są wysokie, jedz w Olbii."
+  ],
+  "budget_per_person": {
+    "entries": 9.0,
+    "transit": 10.0,
+    "food": 60.0,
+    "note": "2 dni, bez noclegu i lotów; ceny autobusów i muzeów orientacyjne, nie potwierdzono"
+  }
+}

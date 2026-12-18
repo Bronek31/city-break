@@ -1,0 +1,148 @@
+{
+  "iata": "RAK",
+  "airport_name": "Marrakesz",
+  "target_city": "Marrakesz",
+  "country": "Maroko",
+  "currency": "MAD",
+  "checked": "2026-12",
+  "intro": "Czerwone miasto z medyną, suk, ogrodami i placem Jemaa el-Fnaa: egzotyka niedaleko Europy. Gwarno, intensywnie i bardzo taniej.",
+  "season_note": "Najlepiej marzec-maj oraz październik-listopad; w lipcu-sierpniu bywa nawet 40°C. Zimą (grudzień-luty) w dzień ciepło, a wieczory chłodne.",
+  "transfer": {
+    "how": "Autobus linii 19 z lotniska do Jemaa el-Fnaa",
+    "minutes": 25,
+    "price": 30.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.thetraveler.org/marrakech-airport-bus-19-guide-route-price-mistakes/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; medynę zwiedza się pieszo, petit taxi w mieście ok. 20-40 MAD",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 15.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 45.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 260.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Medyna i pałace",
+      "stops": [
+        {
+          "name": "Jemaa el-Fnaa - plac",
+          "what": "Główny plac z zaklinaczami węży, straganami i sokami; rano spokojny.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Medresa Ben Jusuf",
+          "what": "Najpiękniejsza szkoła koraniczna z kafelkami i rzeźbionym stiukiem.",
+          "minutes": 45,
+          "price": 50.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pałac Bahia",
+          "what": "Pałac z XIX w. z dziedzińcami, mozaikami i ogrodami.",
+          "minutes": 60,
+          "price": 70.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Grobowce Saadytów",
+          "what": "Mauzoleum z XVI w. z marmurowymi kolumnami.",
+          "minutes": 45,
+          "price": 70.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Suki w medynie i kolacja na tarasie",
+          "what": "Targowanie obowiązkowe; kolacja na dachu z widokiem na plac.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": "Ceny w sukach negocjuj: zaczynaj od 30-40% pierwszej oferty.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Ogród Majorelle i powrót",
+      "stops": [
+        {
+          "name": "Ogród Majorelle",
+          "what": "Kobaltowy ogród Yves Saint Laurenta, kaktusy i fontanny; bilety online ratują przed kolejką.",
+          "minutes": 75,
+          "price": 150.0,
+          "booking_tip": "Kup bilet online, w niedzielę rano kolejki.",
+          "source": null
+        },
+        {
+          "name": "Muzeum Yves Saint Laurent",
+          "what": "Sąsiednie muzeum mody; bilet łączny z ogrodem ok. 300 MAD.",
+          "minutes": 60,
+          "price": 150.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Spacer po dzielnicy Guéliz",
+          "what": "Nowoczesne Marrakesz: kawiarnie, galerie, targ.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Autobus 19 na lotnisko",
+          "what": "Zapas czasu: korki bywają duże.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Tajine z jagnięciną lub kurczakiem (ok. 70-110 MAD)",
+    "Couscous w piątek (ok. 80-120 MAD)",
+    "Sok z pomarańczy na Jemaa el-Fnaa (ok. 10-15 MAD)",
+    "Herbata miętowa (ok. 10-20 MAD)"
+  ],
+  "free": [
+    "Plac Jemaa el-Fnaa",
+    "Spacer po medynie",
+    "Ogrody Menara",
+    "Widok z dachu kawiarni"
+  ],
+  "tips": [
+    "Transfer: autobus 19 kosztuje ok. 30 MAD, bilet u kierowcy; taxi z lotniska to ok. 100-150 MAD, ustal cenę przed jazdą.",
+    "Unikaj nieoficjalnych przewodników na ulicy; oszustwa bywają codziennością.",
+    "Przygotuj gotówkę w MAD; karty działają w droższych lokalach.",
+    "Ubieraj się skromnie (ramiona i kolana).",
+    "W piątek wiele miejsc zamkniętych w południe na modlitwę."
+  ],
+  "budget_per_person": {
+    "entries": 340.0,
+    "transit": 120.0,
+    "food": 380.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x 30 MAD (źródło: przewodnik 2026); ceny wejść szacunkowe, nie potwierdzone oficjalnie"
+  }
+}

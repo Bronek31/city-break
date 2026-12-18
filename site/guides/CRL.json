@@ -1,0 +1,139 @@
+{
+  "iata": "CRL",
+  "airport_name": "Charleroi",
+  "target_city": "Bruksela",
+  "country": "Belgia",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Lotnisko Charleroi leży ok. 50 km od Brukseli, ale to najtańsza opcja; w Brukseli czekają Grand-Place, gofry, piwo i muzea komiksu.",
+  "season_note": "Zimą ok. 2-7 °C, pochmurno; część atrakcji ma krótsze godziny, ale muzea są czynne.",
+  "transfer": {
+    "how": "Autobus Flibco z lotniska do Bruxelles-Midi",
+    "minutes": 60,
+    "price": 17.9,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.brusselstimes.com/belgium/617157/how-to-get-to-charleroi-airport-for-cheap/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24-godzinny STIB",
+      "price": 9.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,33 l w barze",
+      "price": 3.8,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 50.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Grand-Place i Mont des Arts",
+      "stops": [
+        {
+          "name": "Grand-Place",
+          "what": "Barokowy rynek, najładniejszy wieczorem.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Manneken Pis i Jeanneke Pis",
+          "what": "Szybkie zdjęcie przy fontannach.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Galeries Royales Saint-Hubert",
+          "what": "Zadaszone pasaże z czekoladą i księgarniami.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Instrumentów Muzycznych (MIM)",
+          "what": "Ciekawe i tanie muzeum, taras z widokiem.",
+          "minutes": 90,
+          "price": 15.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Magritte Museum lub Muzeum Komiksu",
+          "what": "Do wyboru: surrealizm albo komiks.",
+          "minutes": 120,
+          "price": 12.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Atomium i Europa",
+      "stops": [
+        {
+          "name": "Atomium",
+          "what": "Symbol Brukseli, wnętrza i widok z góry.",
+          "minutes": 90,
+          "price": 16.0,
+          "booking_tip": "Bilety online na godzinę wejścia.",
+          "source": null
+        },
+        {
+          "name": "Parc du Cinquantenaire",
+          "what": "Park z łukiem triumfalnym.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Dzielnica Europejska",
+          "what": "Parlament Europejski – zewnątrz.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Frytki z majonezem ok. 4 €",
+    "Gofry brukselskie ok. 4-6 €",
+    "Moules-frites ok. 20 € za porcję",
+    "Piwo trapistów w Delirium ok. 5-7 €"
+  ],
+  "free": [
+    "Grand-Place",
+    "Fontanna Manneken Pis",
+    "Parc du Cinquantenaire",
+    "Spacery po Sablon"
+  ],
+  "tips": [
+    "Autobus Flibco dojeżdża do Midi; ostatnie autobusy odjeżdżają wieczorem, planuj powrót na lotnisko z wyprzedzeniem.",
+    "Pociąg SNCB + TEC to ok. 16,80 €, ale wolniej.",
+    "Pierwsza niedziela miesiąca – darmowe wejścia do wielu muzeów Brukseli.",
+    "Dziennik STIB jest potrzebny tylko jeśli korzystasz z metra."
+  ],
+  "budget_per_person": {
+    "entries": 43.0,
+    "transit": 18.0,
+    "food": 60.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

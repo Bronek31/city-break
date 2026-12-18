@@ -1,0 +1,138 @@
+{
+  "iata": "GOT",
+  "airport_name": "Göteborg-Landvetter",
+  "target_city": "Göteborg",
+  "country": "Szwecja",
+  "currency": "SEK",
+  "checked": "2026-12",
+  "intro": "Spokojniejszy brat Sztokholmu: kanały, hala rybna, drewniana dzielnica Haga i bardzo dobre kawiarnie. Zwarte miasto, wszystko blisko.",
+  "season_note": "Zimą ciemno i mokro; w listopadzie-grudniu jarmark w parku Liseberg, poza tym park jest zamknięty.",
+  "transfer": {
+    "how": "Autobus Flygbussarna do centrum (Korsvägen / dworzec)",
+    "minutes": 30,
+    "price": 119.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h Västtrafik",
+      "price": 125.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 42.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 85.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 650.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i Haga",
+      "stops": [
+        {
+          "name": "Feskekôrka",
+          "what": "Hala rybna w kształcie kościoła; sprawdź godziny, bywa remont lub zamknięcie.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Haga",
+          "what": "Najstarsza dzielnica z drewnianymi domami, kawiarniami i cynamonowymi bułkami.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Skansen Kronan",
+          "what": "Fort na wzgórzu z widokiem na miasto; wejście do środka sezonowo.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Göteborgs Konstmuseum",
+          "what": "Główne muzeum sztuki: skandynawscy mistrzowie i klasyka.",
+          "minutes": 90,
+          "price": 100.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rejs Paddan",
+          "what": "Godzinny rejs kanałami; zimą rzadziej, sprawdź kursy.",
+          "minutes": 50,
+          "price": 200.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Park i dzielnica Linné",
+      "stops": [
+        {
+          "name": "Slottsskogen",
+          "what": "Duży park z darmowym zoo (zwierzęta skandynawskie).",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Linnégatan",
+          "what": "Ulica kawiarni, sklepów vintage i ceglanych kamienic.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Universeum",
+          "what": "Muzeum nauki z akwarium i tropikalną częścią; przy złej pogodzie dobre na pół dnia.",
+          "minutes": 120,
+          "price": 285.0,
+          "booking_tip": "Bilet online bywa tańszy",
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Räksmörgås (kanapka z krewetkami) ok. 150-180 SEK",
+    "Bułka kardamonowa kardemummabulle ok. 40 SEK",
+    "Zupa rybna lub ryby przy Feskekôrka ok. 200 SEK"
+  ],
+  "free": [
+    "Haga i Linnégatan",
+    "Slottsskogen i zoo",
+    "Nabrzeże i porty",
+    "Hala Saluhallen Kungstorget"
+  ],
+  "tips": [
+    "Bilety na komunikację kupisz w aplikacji Västtrafik.",
+    "Liseberg zimą jest otwarty tylko w okresie świątecznym, sprawdź kalendarz.",
+    "W Szwecji prawie nie używa się gotówki: karta wystarczy.",
+    "Zwiedzaj w dzień, bo ciemno robi się od 15:00."
+  ],
+  "budget_per_person": {
+    "entries": 585.0,
+    "transit": 250.0,
+    "food": 1264.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

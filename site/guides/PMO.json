@@ -1,0 +1,139 @@
+{
+  "iata": "PMO",
+  "airport_name": "Palermo-Falcone Borsellino",
+  "target_city": "Palermo",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Sycylijska stolica mieszanki arabskiej, normańskiej i barokowej, z wyjątkowym jedzeniem ulicznym. Chaotyczne, głośne i bardzo fotogeniczne.",
+  "season_note": "Zimą ok. 12-16 st., czasem deszcz; mniej turystów, a zabytki mogą mieć krótsze godziny.",
+  "transfer": {
+    "how": "Autobus Prestia e Comandè do Palermo Centrale",
+    "minutes": 50,
+    "price": 6.3,
+    "per": "osoba, w jedną stronę",
+    "source": "https://bluekeys.it/blog/prestia-e-comande-palermo-airport-bus"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet na autobus miejski (centrum piesze; ok. 1,40 za przejazd)",
+      "price": 1.4,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa przy barze",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w trattorii, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum historyczne",
+      "stops": [
+        {
+          "name": "Quattro Canti i Fontanna Pretoria",
+          "what": "Barokowe skrzyżowanie i plac pełen rzeźb.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra w Palermo",
+          "what": "Mieszanka stylów normańskiego i arabskiego; dach i groby królewskie płatne.",
+          "minutes": 60,
+          "price": 7.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Palazzo dei Normanni i Cappella Palatina",
+          "what": "Złote mozaiki bizantyjskie, najlepsza atrakcja miasta.",
+          "minutes": 90,
+          "price": 15.0,
+          "booking_tip": "W niedzielę część kaplicy bywa zamknięta na msze",
+          "source": null
+        },
+        {
+          "name": "Ballarò",
+          "what": "Targ uliczny z jedzeniem: panelle, sfincione i arancine.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Teatro Massimo",
+          "what": "Największy teatr operowy Włoch; zwiedzanie z przewodnikiem.",
+          "minutes": 45,
+          "price": 10.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Monreale",
+      "stops": [
+        {
+          "name": "Katedra w Monreale",
+          "what": "Złote mozaiki z całej Biblii, jeden z najpiękniejszych kościołów świata.",
+          "minutes": 60,
+          "price": 4.0,
+          "booking_tip": "Autobus 389 z Piazza Indipendenza, ok. 40 min",
+          "source": null
+        },
+        {
+          "name": "Klasztor w Monreale",
+          "what": "Krużganek z ponad 200 kolumnami.",
+          "minutes": 30,
+          "price": 7.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Wzgórze Monreale",
+          "what": "Panorama na Palermo i zatokę.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Arancina ok. 2-3 EUR",
+    "Panelle i crocchè ok. 1,5 EUR",
+    "Pane con la milza ok. 3-4 EUR",
+    "Cannoli ok. 3 EUR"
+  ],
+  "free": [
+    "Quattro Canti i Pretoria",
+    "Targ Ballarò i Capo",
+    "Spacer nad morzem Foro Italico",
+    "Katedra z zewnątrz"
+  ],
+  "tips": [
+    "Autobus z lotniska zatrzymuje się przy dworcu Centrale; sprawdź ostatnie kursy.",
+    "Pilnuj torby na targach.",
+    "W niedzielę niektóre zabytki mają krótsze godziny.",
+    "Pociąg Trinacria Express z lotniska kosztuje ok. 5,90 EUR, ale jeździ rzadziej."
+  ],
+  "budget_per_person": {
+    "entries": 43.0,
+    "transit": 2.8,
+    "food": 74.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

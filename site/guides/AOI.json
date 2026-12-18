@@ -1,0 +1,35 @@
+{
+  "iata": "AOI",
+  "airport_name": "Ankona",
+  "target_city": "Ankona",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Portowe miasto Marche nad Adriatykiem: łuk Trajana, katedra na wzgórzu i dzika zatoka Portonovo tuż obok. Mało turystów, dużo ryb i dobre ceny.",
+  "season_note": "Najlepiej maj–wrzesień (plaże i Conero). Zimą miasto jest spokojne, część knajp w Portonovo zamknięta, ale centrum działa.",
+  "transfer": {"how": "Pociąg regionalny ze stacji Castelferretti (naprzeciw terminala) do Ankona; kilkuminutowy spacer + ok. 20 min jazdy", "minutes": 25, "price": 2.6, "per": "osoba, w jedną stronę", "source": "https://www.cestee.com/airport/ancona-aoi/transport"},
+  "costs": {
+    "transit_day": {"label": "bilet dobowy na autobusy miejskie Conerobus (szacunek)", "price": 3.5, "source": null},
+    "coffee": {"label": "caffè przy barze", "price": 1.2, "source": null},
+    "beer": {"label": "piwo 0,4–0,5 l w barze", "price": 5.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 45.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Wzgórze Guasco i port", "stops": [
+      {"name": "Piazza del Plebiscito i Corso Mazzini", "what": "Reprezentacyjny plac z fontanną oraz główna ulica handlowa.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Cattedrale di San Ciriaco", "what": "Romańsko-bizantyjska katedra na wzgórzu z widokiem na port.", "minutes": 60, "price": 0, "booking_tip": "Zamknięta w porze obiadowej (ok. 12–15).", "source": null},
+      {"name": "Museo Archeologico Nazionale delle Marche", "what": "Zbiory z epoki żelaza i okresu picenów, w Palazzo Ferretti.", "minutes": 90, "price": 5.0, "booking_tip": "Pierwsza niedziela miesiąca bezpłatnie; bilet łączony z amfiteatrem ok. 8 EUR.", "source": "https://cultura.gov.it/luogo/museo-archeologico-nazionale-delle-marche"},
+      {"name": "Anfiteatro Romano", "what": "Rzymski amfiteatr z I w. n.e., zwiedzanie z opieką muzeum.", "minutes": 45, "price": 3.0, "booking_tip": "Wejście zwykle w bilecie łączonym z muzeum (8 EUR); sprawdź godziny otwarcia.", "source": "https://cultura.gov.it/evento/sabato-23-maggio-2026-notte-europea-dei-musei-al-m-a-n-marche"},
+      {"name": "Arco di Traiano i Mole Vanvitelliana", "what": "Rzymski łuk w porcie oraz pięciokątny lazaret z XVIII w.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Passetto lub Portonovo", "stops": [
+      {"name": "Passetto", "what": "Promenada nad morzem, schody w skale i Fontana dei Cavalli, plaża miejska.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Parco del Cardeto", "what": "Park z latarnią i widokiem na zatokę i port.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Portonovo (Park Conero)", "what": "Zatoka z żwirową plażą i romańskim kościołem Santa Maria; dojazd autobusem (poza sezonem rzadziej).", "minutes": 120, "price": 0, "booking_tip": "Sprawdź kursy linii do Portonovo: zimą często brak; wtedy zastępczo Cittadella i Pinacoteca.", "source": null}
+    ]}
+  ],
+  "food": ["Stoccafisso all'anconitana: ok. 13–16 EUR", "Moscioli (małże z Portonovo) w sosie: ok. 10–14 EUR", "Brodetto (zupa rybna): ok. 15–18 EUR", "Piadina lub panino na szybko: 5–7 EUR"],
+  "free": ["Katedra San Ciriaco", "Passetto i plaże miejskie", "Łuk Trajana i port", "Spacer po Corso Garibaldi"],
+  "tips": ["Lotnisko ma stację Castelferretti kilka minut od terminala; pociągi jeżdżą co ok. 20–30 min w dzień, wieczorem rzadziej.", "Pierwsza niedziela miesiąca: muzea państwowe (np. MAN Marche) bezpłatne.", "Bilety kolejowe kup w automacie i skasuj przed jazdą.", "Port: wieczorem sporo ruchu promów do Grecji i Chorwacji: strefa portu jest bezpieczna, ale pusta po zmroku."],
+  "budget_per_person": {"entries": 8.0, "transit": 7.0, "food": 65.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 2,6 EUR w jedną stronę); Portonovo +ok. 3 EUR"}
+}

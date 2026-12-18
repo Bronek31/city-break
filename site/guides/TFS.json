@@ -1,0 +1,131 @@
+{
+  "iata": "TFS",
+  "airport_name": "Teneryfa Południe",
+  "target_city": "Playa de las Américas / Costa Adeje",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Wyspa z wulkanem Teide, klifami Los Gigantes i ciepłem przez cały rok. Baza: Playa de las Américas / Costa Adeje, blisko lotniska i wielu atrakcji.",
+  "season_note": "Zimą 19-22 °C na południu, ale Teide może być w śniegu; pogoda bywa zmienna, wiatr w Teide.",
+  "transfer": {
+    "how": "Autobus Titsa z lotniska do Playa de las Américas (linie 343/711)",
+    "minutes": 40,
+    "price": 3.7,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "ok. 4 przejazdy autobusem Titsa (z kartą Ten+)",
+      "price": 6.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa (cortado)",
+      "price": 1.8,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 42.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Teide",
+      "stops": [
+        {
+          "name": "Autobus lub wynajęte auto do Parku Narodowego Teide",
+          "what": "Ok. 1,5 h w jedną stronę; najlepsza opcja to wynajem auta na dzień (ok. 30-50 €).",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kolejka linowa na Teide",
+          "what": "Wjazd do 3555 m; widok na wyspy.",
+          "minutes": 120,
+          "price": 45.0,
+          "booking_tip": "Rezerwuj online z wyprzedzeniem; wiatr bywa przyczyną zamknięcia.",
+          "source": null
+        },
+        {
+          "name": "Roques de García",
+          "what": "Szlak wśród skał, ok. 3 km.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Parador i punkt widokowy",
+          "what": "Przystanek na zdjęcia.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Los Gigantes i wybrzeże",
+      "stops": [
+        {
+          "name": "Masca (wąwóz lub widok z punktu)",
+          "what": "Wioska w górach; zejście wymaga rezerwacji.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Los Gigantes",
+          "what": "Klify i port.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Playa de la Arena",
+          "what": "Czarna plaża.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Papas arrugadas z mojo ok. 5-6 €",
+    "Pescado fresco ok. 16-22 €",
+    "Tapas ok. 4-6 €",
+    "Kolacja w Costa Adeje ok. 18-25 € za osobę"
+  ],
+  "free": [
+    "Plaże w Los Cristianos",
+    "Punkty widokowe w Parku Teide",
+    "Spacer klifami w Los Gigantes",
+    "Promenada Playa de las Américas"
+  ],
+  "tips": [
+    "Bez auta Teide i Masca są trudne – rozważ wynajem samochodu lub wycieczkę zorganizowaną.",
+    "Wjazd kolejką na Teide wymaga rezerwacji i dobrej pogody.",
+    "Ceny autobusów Titsa sprawdź w aplikacji – karta Ten+ obniża je.",
+    "Wejście na sam szczyt wymaga osobnej zgody (permit)."
+  ],
+  "budget_per_person": {
+    "entries": 45.0,
+    "transit": 12.0,
+    "food": 60.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

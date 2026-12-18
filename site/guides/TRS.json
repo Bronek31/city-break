@@ -1,0 +1,141 @@
+{
+  "iata": "TRS",
+  "airport_name": "Triest-Friuli Venezia Giulia",
+  "target_city": "Triest",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Triest to habsburski port nad Adriatykiem z gigantycznym Piazza Unità i historycznymi kawiarniami; mniej tłoczny niż Wenecja, z zamkiem Miramare tuż obok. Lotnisko jest ok. 35 km od centrum.",
+  "season_note": "Zimą 3-9 °C i silny wiatr bora; miasto działa normalnie, ale zamek Miramare ma krótsze godziny.",
+  "transfer": {
+    "how": "Autobus linii 51 z lotniska do centrum Triestu",
+    "minutes": 50,
+    "price": 4.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy Trieste Trasporti",
+      "price": 4.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i zamek San Giusto",
+      "stops": [
+        {
+          "name": "Piazza Unità d'Italia",
+          "what": "Największy plac nad morzem w Europie, otoczony pałacami.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Molo Audace i Canal Grande",
+          "what": "Spacer po nabrzeżu i kanale z kościołem św. Antoniego.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Teatro Romano",
+          "what": "Rzymski amfiteatr w środku miasta.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Castello di San Giusto i katedra",
+          "what": "Zamek z widokiem i katedra św. Justyna.",
+          "minutes": 90,
+          "price": 6.0,
+          "booking_tip": "Cena orientacyjna (zamek); katedra bezpłatnie.",
+          "source": null
+        },
+        {
+          "name": "Caffè San Marco",
+          "what": "Historyczna kawiarnia literacka.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Miramare",
+      "stops": [
+        {
+          "name": "Castello di Miramare",
+          "what": "Biały zamek Maksymiliana nad zatoką; dojazd autobusem lub pociągiem.",
+          "minutes": 120,
+          "price": 15.0,
+          "booking_tip": "Cena orientacyjna; sprawdź godziny zimą.",
+          "source": null
+        },
+        {
+          "name": "Park Miramare",
+          "what": "Ogród na cyplu wokół zamku.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót na lotnisko",
+          "what": "Bus 51 do lotniska ok. 50 min.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Jota (zupa z fasolą i kapustą), ok. 8 €",
+    "Buffet triesteński: gotowana szynka z chrzanem i kiszoną kapustą, ok. 8-10 €",
+    "Ćevapi i dania bałkańskie w osteriach, ok. 8 €",
+    "Caffè nero (espresso) lub capo in b (z mlekiem w szklance), ok. 1,3 €"
+  ],
+  "free": [
+    "Piazza Unità",
+    "Molo Audace",
+    "Teatro Romano",
+    "Spacer w Barcola",
+    "Canal Grande"
+  ],
+  "tips": [
+    "Cena i czas autobusu 51 są orientacyjne; sprawdź rozkład, w weekendy kursuje rzadziej.",
+    "Bora to silny zimowy wiatr - trzymaj się z dala od nabrzeża przy ostrzeżeniach.",
+    "Buffet triesteński to najtańszy ciepły obiad w mieście.",
+    "Kawa: 'nero' = espresso, 'capo' = z mlekiem.",
+    "Zamek Miramare ma krótsze godziny zimą."
+  ],
+  "budget_per_person": {
+    "entries": 21.0,
+    "transit": 9.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; ceny wstępów szacunkowe"
+  }
+}

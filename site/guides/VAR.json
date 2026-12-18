@@ -1,0 +1,145 @@
+{
+  "iata": "VAR",
+  "airport_name": "Warna",
+  "target_city": "Warna",
+  "country": "Bułgaria",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Czarnomorska stolica Bułgarii: Park Morski, plaże, rzymskie łaźnie i muzeum ze złotem z nekropolii. Tanio.",
+  "season_note": "Maj–wrzesień na plażę; zimą spokojnie, ale muzea i miasto działają.",
+  "transfer": {
+    "how": "Autobus miejski nr 409 z lotniska do centrum",
+    "minutes": 25,
+    "price": 1.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://visit.varna.bg/en/public-transport-in-varna.html"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy (3,91 lv, tj. ok. 2 EUR)",
+      "price": 2.0,
+      "source": "https://visit.varna.bg/en/public-transport-in-varna.html"
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 2.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 25.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i Park Morski",
+      "stops": [
+        {
+          "name": "Muzeum Archeologiczne",
+          "what": "Złoto z nekropolii warneńskiej, najstarsze obrobione złoto świata.",
+          "minutes": 75,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rzymskie Termy",
+          "what": "Ruiny łaźni z II w.",
+          "minutes": 45,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra Wniebowzięcia",
+          "what": "Prawosławna katedra w centrum.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Park Morski",
+          "what": "Duży park nad morzem, ogród botaniczny.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Plaża Warna",
+          "what": "Szeroka plaża miejska.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Aladzha i Morze",
+      "stops": [
+        {
+          "name": "Klasztor Aladzha",
+          "what": "Skalny klasztor w lesie, ok. 17 km, dojazd autobusem lub taksówką.",
+          "minutes": 90,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Dolfinarium",
+          "what": "Kilka pokazów.",
+          "minutes": 60,
+          "price": 8,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Spacer promenadą",
+          "what": "Czas na lunch.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót na lotnisko",
+          "what": "Autobus 409.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Banitsa i boza – ok. 2 EUR",
+    "Tarator i kebabcze – ok. 7 EUR",
+    "Ryba z grilla – ok. 10 EUR",
+    "Lutenica – ok. 2 EUR"
+  ],
+  "free": [
+    "Park Morski",
+    "Plaża",
+    "Rzymskie Termy z zewnątrz"
+  ],
+  "tips": [
+    "Od 1 stycznia 2026 Bułgaria płaci w EUR.",
+    "Bilet przez aplikację bywa tańszy.",
+    "Autobus 409 kursuje do centrum, dobrze działa."
+  ],
+  "budget_per_person": {
+    "entries": 21,
+    "transit": 4,
+    "food": 35,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; bilety muzeów szacunkowe"
+  }
+}

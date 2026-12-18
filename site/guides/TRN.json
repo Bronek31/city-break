@@ -1,0 +1,145 @@
+{
+  "iata": "TRN",
+  "airport_name": "Turyn-Caselle",
+  "target_city": "Turyn",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Eleganckie miasto arkad, muzeów i kawiarni z Alpami w tle. Najlepsze Muzeum Egipskie poza Kairem.",
+  "season_note": "Cały rok; wiosna i jesień najprzyjemniejsze, zimą chłodno, ale muzea otwarte.",
+  "transfer": {
+    "how": "Autobus Arriva z lotniska do Porta Nuova/Porta Susa (cena w źródłach: 6,5 EUR)",
+    "minutes": 40,
+    "price": 6.5,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.aeroportoditorino.it/en/tomove/parking-transport/by-bus"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy GTT (szacunek)",
+      "price": 5.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Muzea i arkady",
+      "stops": [
+        {
+          "name": "Museo Egizio",
+          "what": "Druga na świecie kolekcja egipska; plan 2-3 h.",
+          "minutes": 150,
+          "price": 18,
+          "booking_tip": "Kup online, w niedzielę może być tłoczno.",
+          "source": null
+        },
+        {
+          "name": "Piazza Castello i Palazzo Reale",
+          "what": "Plac z pałacem Sabaudzkim.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mole Antonelliana",
+          "what": "Symbol Turynu; winda panoramiczna.",
+          "minutes": 60,
+          "price": 9,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Via Roma i arkady",
+          "what": "Spacer, aperitivo.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kolacja w centrum",
+          "what": "Piemoncka kuchnia.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Wzgórza",
+      "stops": [
+        {
+          "name": "Monte dei Cappuccini",
+          "what": "Widok na Alpy i miasto.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Park Valentino",
+          "what": "Spacer nad Padem, zamek Valentino.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Wizyta w kawiarni historycznej",
+          "what": "Bicerin w Al Bicerin lub Caffè Mulassano.",
+          "minutes": 45,
+          "price": 6,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót na lotnisko",
+          "what": "Zapas czasu.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Bicerin (kawa, czekolada, śmietanka) – ok. 6 EUR",
+    "Agnolotti del plin – ok. 12 EUR",
+    "Vitello tonnato – ok. 10 EUR",
+    "Aperitivo z bufetem – ok. 10 EUR"
+  ],
+  "free": [
+    "Arkady Via Po",
+    "Park Valentino",
+    "Monte dei Cappuccini"
+  ],
+  "tips": [
+    "Muzeum Egipskie rezerwuj online.",
+    "Muzea często bezpłatne w pierwszą niedzielę miesiąca (sprawdź).",
+    "W niedzielę część sklepów zamknięta."
+  ],
+  "budget_per_person": {
+    "entries": 27,
+    "transit": 13,
+    "food": 55,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny muzeów i GTT szacunkowe"
+  }
+}

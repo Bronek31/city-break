@@ -1,0 +1,141 @@
+{
+  "iata": "SUF",
+  "airport_name": "Lamezia Terme (Kalabria)",
+  "target_city": "Tropea",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Lotnisko SUF leży w środku Kalabrii, więc docelowo jedziemy do Tropea - perły wybrzeża Tyrreńskiego z klifami i starym miastem, ok. 1 h autobusem lub pociągiem. Zimą spokojnie, ale nie na plażowanie.",
+  "season_note": "Zimą 9-15 °C; wiele restauracji i kwater w Tropea jest zamkniętych poza sezonem, plaże puste.",
+  "transfer": {
+    "how": "Autobus lub pociąg z lotniska/Lamezia Centrale do Tropea (szacunek; sprawdź rozkład)",
+    "minutes": 80,
+    "price": 6.5,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "przejazdy lokalne (miasteczko piesze; autobus do Capo Vaticano ok. 3 €)",
+      "price": 3.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Tropea",
+      "stops": [
+        {
+          "name": "Corso Vittorio Emanuele i centro storico",
+          "what": "Średniowieczna starówka z kamiennymi pałacami.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra Normańska",
+          "what": "Katedra z XII w. z kamiennym ołtarzem.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Santa Maria dell'Isola",
+          "what": "Klasztor na skale nad morzem - ikona Tropea.",
+          "minutes": 60,
+          "price": 2.0,
+          "booking_tip": "Cena orientacyjna; zimą bywa zamknięty.",
+          "source": null
+        },
+        {
+          "name": "Plaża Rotonda i klify",
+          "what": "Spacer wzdłuż klifów.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Belvedere di Piazza Ercole",
+          "what": "Widok na Stromboli w pogodny dzień.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Capo Vaticano i powrót",
+      "stops": [
+        {
+          "name": "Capo Vaticano",
+          "what": "Latarnia i klify, krótki trekking do punktów widokowych.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": "Autobus lokalny ok. 3 €, zimą rzadko - sprawdź rozkład.",
+          "source": null
+        },
+        {
+          "name": "Cipolla rossa i sklepiki",
+          "what": "Zakupy czerwonej cebuli i 'nduja.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Lunch i powrót na lotnisko",
+          "what": "Wyjedź tak, by być na SUF min. 2,5 h przed lotem (dojazd 1-1,25 h).",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "'Nduja (pikantna smarowana kiełbasa) na grzance, ok. 5-7 €",
+    "Fileja z sugo di 'nduja, ok. 9-11 €",
+    "Cipolla rossa di Tropea w sałatce, ok. 6-8 €",
+    "Tartufo di Pizzo (lody), ok. 3-4 €"
+  ],
+  "free": [
+    "Plaża Rotonda i klify",
+    "Belvedere z widokiem na Stromboli",
+    "Katedra Normańska",
+    "Spacer po starówce",
+    "Capo Vaticano (punkty widokowe)"
+  ],
+  "tips": [
+    "Zimą część kwater i barów w Tropea jest zamknięta - sprawdź nocleg i obiad z wyprzedzeniem.",
+    "Transport z lotniska kursuje rzadko; dokładny rozkład sprawdź przed rezerwacją lotu.",
+    "Alternatywa: Pizzo (bliżej lotniska, mniej atrakcji).",
+    "Planuj zapas czasu - kalabryjskie autobusy się spóźniają.",
+    "Cena dojazdu i czas to szacunek, nie zweryfikowany."
+  ],
+  "budget_per_person": {
+    "entries": 2.0,
+    "transit": 13.0,
+    "food": 50.0,
+    "note": "2 dni, bez noclegu i lotów; dojazd lotnisko-Tropea liczony w transferze"
+  }
+}

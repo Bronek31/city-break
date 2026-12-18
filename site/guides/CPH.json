@@ -1,0 +1,158 @@
+{
+  "iata": "CPH",
+  "airport_name": "Kopenhaga-Kastrup",
+  "target_city": "Kopenhaga",
+  "country": "Dania",
+  "currency": "DKK",
+  "checked": "2026-12",
+  "intro": "Kopenhaga jest czysta, kompaktowa i rowerowa, z Nyhavn, pałacami i designem; metro z lotniska jest w centrum w kwadrans. To drogie miasto, więc w budżecie trzeba wybierać świadomie.",
+  "season_note": "Zimą 0-5 °C, wcześnie ciemno; Tivoli bywa otwarte w świątecznej edycji, sprawdź terminy; muzea otwarte.",
+  "transfer": {
+    "how": "Metro M2 z lotniska do Kongens Nytorv (bilet 3 strefy)",
+    "minutes": 15,
+    "price": 30.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://m.dk/en/travel-with-the-metro/from-copenhagen-airport-to-copenhagen-central-station-the-easiest-way-to-travel/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "City Pass 24 h (strefy 1-4)",
+      "price": 100.0,
+      "source": "https://m.dk/en/travel-with-the-metro/from-copenhagen-airport-to-copenhagen-central-station-the-easiest-way-to-travel/"
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 45.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 60.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 550.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i Tivoli",
+      "stops": [
+        {
+          "name": "Nyhavn",
+          "what": "Kolorowe kamienice nad kanałem i zabytkowe statki.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Amalienborg i Marmurowy Kościół",
+          "what": "Rezydencja królewska, zmiana warty w południe.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rosenborg Castle",
+          "what": "Renesansowy zamek z klejnotami koronnymi w parku Kongens Have.",
+          "minutes": 75,
+          "price": 125.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Rundetaarn (Okrągła Wieża)",
+          "what": "Spiralna rampa do obserwatorium z widokiem na Stare Miasto.",
+          "minutes": 30,
+          "price": 40.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Tivoli Gardens",
+          "what": "Zabytkowy park rozrywki, wieczorem oświetlony; sezonowo jarmark.",
+          "minutes": 150,
+          "price": 230.0,
+          "booking_tip": "Wejście bez karuzel; ceny zależne od daty, kup online.",
+          "source": "https://www.tivoli.dk/en/billetter-og-tivolikort/entre"
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Christiansborg i Christiania",
+      "stops": [
+        {
+          "name": "Christiansborg - wieża",
+          "what": "Najwyższa wieża Kopenhagi z darmowym widokiem na miasto.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": "Wstęp bezpłatny, kontrola bezpieczeństwa.",
+          "source": null
+        },
+        {
+          "name": "Nationalmuseet (Muzeum Narodowe)",
+          "what": "Wikingowie i historia Danii.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": "Wstęp bezpłatny.",
+          "source": null
+        },
+        {
+          "name": "Torvehallerne",
+          "what": "Hala targowa ze smørrebrød i kawą.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Christiania",
+          "what": "Wolne Miasto Christiania; na Pusher Street nie fotografuj.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mała Syrenka i Kastellet",
+          "what": "Spacer wzdłuż portu do posągu i XVII-wiecznej twierdzy.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Smørrebrød (kanapka na ciemnym chlebie) w Torvehallerne, ok. 70-110 DKK za sztukę",
+    "Pølse (hot dog) z budki, ok. 35-45 DKK",
+    "Wypieki wienerbrød, ok. 30-40 DKK",
+    "Kawa i bułka w piekarni, ok. 70 DKK"
+  ],
+  "free": [
+    "Nyhavn",
+    "Christiansborg - wieża widokowa",
+    "Nationalmuseet",
+    "Mała Syrenka",
+    "Christiania",
+    "Kastellet"
+  ],
+  "tips": [
+    "Metro M2 jeździ całą dobę, w dzień co kilka minut.",
+    "Copenhagen Card opłaca się dopiero przy kilku płatnych wejściach.",
+    "Płać kartą, gotówka jest rzadkością.",
+    "Ceny alkoholu i jedzenia są wysokie; lunch w hali targowej jest tańszy niż restauracja.",
+    "Sprawdź, czy Tivoli jest otwarte w Twoim terminie (sezonowe edycje)."
+  ],
+  "budget_per_person": {
+    "entries": 395.0,
+    "transit": 100.0,
+    "food": 450.0,
+    "note": "2 dni, bez noclegu i lotów; Rosenborg, Rundetaarn, Tivoli"
+  }
+}

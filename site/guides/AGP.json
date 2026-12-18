@@ -1,0 +1,149 @@
+{
+  "iata": "AGP",
+  "airport_name": "Malaga-Costa del Sol",
+  "target_city": "Malaga",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Malaga to zwarte, w pełni piesze centrum z arabską Alcazabą, muzeami Picassa i świetnymi tapas. Zimą bywa tu 16-18 °C i słońce, więc to jeden z lepszych kierunków na grudniowy czy lutowy weekend.",
+  "season_note": "Zimą w dzień zwykle 16-19 °C, wieczorami chłodniej; plaża raczej na spacer, nie na kąpiel. Wszystko w centrum działa normalnie.",
+  "transfer": {
+    "how": "Pociąg C1 z lotniska do stacji Málaga Centro-Alameda (alternatywa: autobus Line A, ok. 4 €, 20 min)",
+    "minutes": 15,
+    "price": 1.8,
+    "per": "osoba, w jedną stronę",
+    "source": "https://blog.wego.com/malaga-airport-to-city-centre/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "2 przejazdy autobusem EMT (centrum jest piesze, bilet dobowy zwykle zbędny)",
+      "price": 3.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.4,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Alcazaba, teatr rzymski i muzea",
+      "stops": [
+        {
+          "name": "Teatr rzymski i Alcazaba",
+          "what": "Ruiny teatru rzymskiego u stóp wzgórza, potem arabska twierdza z ogrodami i widokiem na port.",
+          "minutes": 120,
+          "price": 7.0,
+          "booking_tip": "Bilet łączony Alcazaba + Gibralfaro kosztuje 10 €.",
+          "source": "https://alcazabaygibralfaro.malaga.eu/en/visits/price-list-and-visiting-hours"
+        },
+        {
+          "name": "Zamek Gibralfaro",
+          "what": "Mury zamku nad miastem i najlepsza panorama Malagi (opcjonalnie, tańszy w bilecie łączonym).",
+          "minutes": 60,
+          "price": 3.0,
+          "booking_tip": "Cena = 10 € bilet łączony minus 7 € Alcazaba.",
+          "source": "https://alcazabaygibralfaro.malaga.eu/en/visits/price-list-and-visiting-hours"
+        },
+        {
+          "name": "Muzeum Picassa (Museo Picasso)",
+          "what": "Ok. 200 prac artysty urodzonego w Maladze, w renesansowym pałacu.",
+          "minutes": 90,
+          "price": 12.0,
+          "booking_tip": "Kup bilet online, żeby ominąć kolejkę.",
+          "source": null
+        },
+        {
+          "name": "Plaza de la Constitución i Calle Larios",
+          "what": "Główny plac i reprezentacyjna ulica Starego Miasta.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra w Maladze",
+          "what": "Niedokończona katedra zwana La Manquita (jednoręka); wejście na dachy daje widok na miasto.",
+          "minutes": 60,
+          "price": 10.0,
+          "booking_tip": "Cena orientacyjna; sprawdź godziny na miejscu.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Targ, port i plaża",
+      "stops": [
+        {
+          "name": "Mercado de Atarazanas",
+          "what": "Hala targowa z mauretańską bramą: owoce morza, szynka, oliwki.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muelle Uno i port",
+          "what": "Promenada portowa z palmami i widokiem na Gibralfaro.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Centre Pompidou Málaga",
+          "what": "Filia paryskiego muzeum w kolorowym szklanym sześcianie nad portem.",
+          "minutes": 75,
+          "price": 9.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Plaża La Malagueta",
+          "what": "Spacer miejską plażą i lunch w chiringuito (espeto de sardinas).",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Espeto de sardinas (grillowane sardynki na patyku) w chiringuito na plaży, ok. 10-12 € za porcję",
+    "Salmorejo (gęsta zimna zupa pomidorowa) w barze w centrum, ok. 5-7 €",
+    "Pescaíto frito (smażone ryby) w tawernach koło Atarazanas, ok. 12 € za półmisek",
+    "Tostada con tomate y aceite na śniadanie, ok. 2,5-3,5 € z kawą"
+  ],
+  "free": [
+    "Teatr rzymski (wejście bezpłatne)",
+    "Spacer po Calle Larios i Plaza de la Merced (miejsce urodzin Picassa)",
+    "Panorama z Mirador de la Alcazabilla",
+    "Plaża La Malagueta i promenada portowa",
+    "Mercado de Atarazanas"
+  ],
+  "tips": [
+    "Alcazaba i Gibralfaro mają w niedzielę darmowe wejścia w wybranych godzinach (dawniej od 14:00); sprawdź aktualne godziny na stronie przed wyjazdem.",
+    "Pociąg C1 z lotniska jedzie co ok. 20 min, bilet kupisz w automacie na stacji.",
+    "Centrum jest zwarte, komunikacja miejska prawie niepotrzebna.",
+    "W dni powszednie menu del día jest tańsze niż wieczorna kolacja.",
+    "Zimą wieczorem zabierz ciepłą warstwę, wiatr od morza jest zimny."
+  ],
+  "budget_per_person": {
+    "entries": 41.0,
+    "transit": 6.0,
+    "food": 70.0,
+    "note": "2 dni, bez noclegu i lotów; wejścia: Alcazaba+Gibralfaro, Picasso, Pompidou, katedra"
+  }
+}

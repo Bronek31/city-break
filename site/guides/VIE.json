@@ -1,0 +1,139 @@
+{
+  "iata": "VIE",
+  "airport_name": "Wiedeń-Schwechat",
+  "target_city": "Wiedeń",
+  "country": "Austria",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Cesarskie pałace, kawiarnie z tradycją i świetne muzea. Wiedeń jest czysty, bezpieczny i dobrze zorganizowany do weekendowego zwiedzania.",
+  "season_note": "Zimą ok. 0-5 st., jarmarki w grudniu; w niedzielę większość sklepów jest zamknięta.",
+  "transfer": {
+    "how": "Pociąg S7 z lotniska do Wien Mitte (CAT kosztuje 14,90 EUR i przez remont może nie dojeżdżać do Wien Mitte)",
+    "minutes": 25,
+    "price": 4.4,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.cityairporttrain.com/en/prices"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h Wiener Linien",
+      "price": 8.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa Melange w kawiarni",
+      "price": 4.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 5.2,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 65.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare miasto i Hofburg",
+      "stops": [
+        {
+          "name": "Stephansdom",
+          "what": "Gotycka katedra na środku starego miasta; wieża południowa płatna.",
+          "minutes": 45,
+          "price": 6.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Graben i Kohlmarkt",
+          "what": "Elegancka ulica handlowa prowadząca do Hofburga.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Hofburg i Muzeum Sisi",
+          "what": "Apartamenty cesarskie i muzeum cesarzowej Sisi.",
+          "minutes": 120,
+          "price": 18.0,
+          "booking_tip": "Bilet kombinowany online",
+          "source": null
+        },
+        {
+          "name": "Naschmarkt",
+          "what": "Targ z jedzeniem; w soboty pchli targ.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kawiarnia (np. Café Central)",
+          "what": "Kawa i ciasto w tradycyjnej kawiarni.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Schönbrunn",
+      "stops": [
+        {
+          "name": "Pałac Schönbrunn",
+          "what": "Letnia rezydencja Habsburgów, wnętrza z trasą Imperial Tour.",
+          "minutes": 120,
+          "price": 29.0,
+          "booking_tip": "Bilet online na godzinę",
+          "source": null
+        },
+        {
+          "name": "Ogrody Schönbrunn",
+          "what": "Spacer do Gloriette; wstęp do ogrodów darmowy.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Karlsplatz i Karlskirche",
+          "what": "Barokowy kościół i plac, kilka minut metrem.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Wiener Schnitzel ok. 16-22 EUR",
+    "Sachertorte ok. 6-8 EUR",
+    "Würstel przy stoisku ok. 5-6 EUR",
+    "Apfelstrudel ok. 5-6 EUR"
+  ],
+  "free": [
+    "Stephansdom (wnętrze)",
+    "Ogrody Schönbrunn",
+    "Spacer po Ringu",
+    "Volksgarten i Burggarten"
+  ],
+  "tips": [
+    "CAT jedzie z lotniska, ale od sierpnia 2026 przez remont może nie dojeżdżać do Wien Mitte; sprawdź status.",
+    "Dzieci do 15 lat jadą CAT za darmo.",
+    "W niedzielę sklepy zamknięte; muzea i kawiarnie otwarte.",
+    "Vienna City Card bywa opłacalna przy 3+ atrakcjach."
+  ],
+  "budget_per_person": {
+    "entries": 53.5,
+    "transit": 16.0,
+    "food": 127.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

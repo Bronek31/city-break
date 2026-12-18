@@ -1,0 +1,142 @@
+{
+  "iata": "BGY",
+  "airport_name": "Bergamo Orio al Serio (Mediolan-Bergamo)",
+  "target_city": "Bergamo",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Z lotniska BGY jest ok. 15-25 min do Bergamo, więc zostajemy tu, a nie jedziemy do Mediolanu (to +1 h w jedną stronę i ok. 8-10 €). Średniowieczna Città Alta na wzgórzu, otoczona weneckimi murami, to jedno z najładniejszych małych miast Włoch.",
+  "season_note": "Zimą 2-8 °C, często mgła, za to mało turystów; jarmarki świąteczne zwykle do początku stycznia. Wszystko w mieście otwarte.",
+  "transfer": {
+    "how": "Autobus ATB linii 1 z lotniska do dworca w Bergamo (stamtąd funikular lub bus do Città Alta)",
+    "minutes": 25,
+    "price": 2.6,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.atb.bergamo.it/en/atb-network/tourism-in-bergamo/airport-bus"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy ATB (cała sieć + funikular)",
+      "price": 5.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Città Alta",
+      "stops": [
+        {
+          "name": "Funikular do Città Alta",
+          "what": "Zabytkowy funikular łączy dolne miasto z wysokim; obowiązuje bilet ATB.",
+          "minutes": 15,
+          "price": 0,
+          "booking_tip": "Wliczony w bilet ATB.",
+          "source": null
+        },
+        {
+          "name": "Piazza Vecchia i Palazzo della Ragione",
+          "what": "Serce miasta; Le Corbusier nazwał ten plac jednym z najpiękniejszych w Europie.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Torre Civica (Campanone)",
+          "what": "Wieża z windą z widokiem na dachy i równinę Lombardii.",
+          "minutes": 30,
+          "price": 5.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Bazylika Santa Maria Maggiore i Cappella Colleoni",
+          "what": "Romański kościół z barokowym wnętrzem i renesansowa kaplica kondotiera Colleoniego.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": "Wstęp do bazyliki bezpłatny (datek mile widziany).",
+          "source": null
+        },
+        {
+          "name": "Mury weneckie i Rocca",
+          "what": "Spacer po murach UNESCO i widok z Rocca; funikular San Vigilio na wzgórze obok.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Dolne miasto i galeria",
+      "stops": [
+        {
+          "name": "Sentierone i Città Bassa",
+          "what": "Główny deptak dolnego miasta i spacer do Piazza Matteotti.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Accademia Carrara",
+          "what": "Jedna z najlepszych pinakotek Włoch (Botticelli, Raphael, Lotto) w małym mieście.",
+          "minutes": 90,
+          "price": 12.0,
+          "booking_tip": "Cena orientacyjna; zamknięta we wtorki.",
+          "source": null
+        },
+        {
+          "name": "Lunch z polentą",
+          "what": "Polenta e osei i casoncelli w trattorii w Città Alta.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Casoncelli alla bergamasca (pierogi z masłem i boczkiem), ok. 10-12 € w trattorii",
+    "Polenta taragna z serem formai de mut, ok. 10 €",
+    "Polenta e osei (słodkie ciasteczka z Bergamo) w cukierni, ok. 2-3 €",
+    "Stracciatella (lody wymyślone w Bergamo), ok. 3 €"
+  ],
+  "free": [
+    "Mury weneckie (UNESCO)",
+    "Piazza Vecchia",
+    "Santa Maria Maggiore (wejście do bazyliki)",
+    "Widok z San Vigilio",
+    "Passeggiata po Sentierone"
+  ],
+  "tips": [
+    "Mediolan (autobus 8-10 €, ok. 1 h): Duomo, Galleria, Navigli - warte pół dnia, ale kosztem Bergamo.",
+    "Bilet ATB 24 h opłaca się, jeśli kilka razy jedziesz funikularem i autobusem.",
+    "Autobus na lotnisko kursuje co ok. 15-20 min do późnego wieczora.",
+    "Accademia Carrara bywa zamknięta w poniedziałki/wtorki - sprawdź przed wyjazdem.",
+    "W Città Alta restauracje przy głównym placu są droższe, schodź w boczne uliczki.",
+    "Zaplanuj dojazd na lotnisko min. 3 h przed lotem: BGY bywa zatłoczone."
+  ],
+  "budget_per_person": {
+    "entries": 17.0,
+    "transit": 9.0,
+    "food": 60.0,
+    "note": "2 dni, bez noclegu i lotów"
+  }
+}

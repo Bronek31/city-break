@@ -1,0 +1,139 @@
+{
+  "iata": "MXP",
+  "airport_name": "Mediolan-Malpensa",
+  "target_city": "Mediolan",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Moda, Duomo i aperitivo nad kanałami. Mediolan jest droższy niż reszta Włoch, ale największe atrakcje leżą blisko siebie.",
+  "season_note": "Zimą ok. 3-8 st. i mgła; w grudniu jarmarki i iluminacje.",
+  "transfer": {
+    "how": "Pociąg Malpensa Express do Milano Cadorna lub Centrale (autobus kosztuje ok. 10 EUR, ale jedzie dłużej)",
+    "minutes": 45,
+    "price": 15.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.malpensaexpress.it/en/tickets/travel-documents/prices/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h ATM",
+      "price": 7.6,
+      "source": "https://www.milanofree.it/milano/trasporti/metropolitana-di-milano-linee-orari-e-biglietti-2026.html"
+    },
+    "coffee": {
+      "label": "kawa przy barze",
+      "price": 1.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 6.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 55.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Duomo i Castello",
+      "stops": [
+        {
+          "name": "Duomo di Milano",
+          "what": "Marmurowa katedra; wejście na tarasy daje widok z bliska na iglice.",
+          "minutes": 90,
+          "price": 17.0,
+          "booking_tip": "Tarasy: bilet na oficjalnej stronie, schodami taniej niż windą",
+          "source": null
+        },
+        {
+          "name": "Galleria Vittorio Emanuele II",
+          "what": "Zabytkowy pasaż z mozaikami i kawiarniami.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Teatr La Scala i muzeum",
+          "what": "Muzeum teatru z kostiumami i widokiem na salę.",
+          "minutes": 45,
+          "price": 12.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Castello Sforzesco",
+          "what": "Zamek z dziedzińcem i parkiem Sempione; muzea płatne osobno, dziedziniec darmowy.",
+          "minutes": 90,
+          "price": 5.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Navigli",
+          "what": "Wieczorne aperitivo wzdłuż kanałów.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Ostatnia Wieczerza i Brera",
+      "stops": [
+        {
+          "name": "Ostatnia Wieczerza",
+          "what": "Fresk Leonarda w Santa Maria delle Grazie; tylko z rezerwacją.",
+          "minutes": 30,
+          "price": 15.0,
+          "booking_tip": "Rezerwuj z kilkutygodniowym wyprzedzeniem, miejsca znikają szybko",
+          "source": null
+        },
+        {
+          "name": "Dzielnica Brera",
+          "what": "Uliczki z galeriami i kawiarniami.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pinacoteca di Brera",
+          "what": "Galeria malarstwa włoskiego (Caravaggio, Rafael).",
+          "minutes": 75,
+          "price": 15.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Risotto alla milanese ok. 14-18 EUR",
+    "Cotoletta alla milanese ok. 16-22 EUR",
+    "Aperitivo z bufetem ok. 10-14 EUR",
+    "Panzerotti Luini ok. 3 EUR"
+  ],
+  "free": [
+    "Galleria i plac Duomo",
+    "Dziedziniec Castello Sforzesco i park Sempione",
+    "Navigli",
+    "Kościół San Maurizio"
+  ],
+  "tips": [
+    "Ostatnia Wieczerza: bilety rezerwuj minimum 1-2 miesiące naprzód.",
+    "Papierowe bilety ATM zniknęły od 2026; płać kartą lub aplikacją.",
+    "Malpensa Express w niedzielę wieczorem bywa tłoczny.",
+    "Do Duomo i kościołów wymagane zakryte ramiona i kolana."
+  ],
+  "budget_per_person": {
+    "entries": 64.0,
+    "transit": 15.2,
+    "food": 101.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

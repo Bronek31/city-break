@@ -1,0 +1,138 @@
+{
+  "iata": "FAO",
+  "airport_name": "Faro (Algarve)",
+  "target_city": "Faro",
+  "country": "Portugalia",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Miasteczko z białymi uliczkami, murami starego miasta i laguną Ria Formosa; wygodna baza na Algarve nawet poza sezonem plażowym.",
+  "season_note": "Zimą ok. 15-17 st., ale pogodnie; promy na wyspy i część knajp pracują rzadziej.",
+  "transfer": {
+    "how": "Autobus miejski nr 16 z lotniska do centrum Faro",
+    "minutes": 20,
+    "price": 2.25,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "miasto jest piesze; jeden przejazd autobusem miejskim",
+      "price": 2.25,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa (bica/galão) przy barze",
+      "price": 0.9,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 2.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w tasce, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare miasto i laguna",
+      "stops": [
+        {
+          "name": "Arco da Vila i Cidade Velha",
+          "what": "Brama do murów starego miasta, białe uliczki i bocianie gniazda na wieżach.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Sé de Faro (katedra) i wieża",
+          "what": "Katedra z barokowym wnętrzem i widokiem na lagunę ze szczytu wieży.",
+          "minutes": 45,
+          "price": 3.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Igreja do Carmo i Capela dos Ossos",
+          "what": "Kaplica ze ścianami z ludzkich kości.",
+          "minutes": 30,
+          "price": 3.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Marina i Jardim Manuel Bivar",
+          "what": "Spacer nad wodą, kawa w ogródkach.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Museu Municipal",
+          "what": "Dawny klasztor z rzymską mozaiką.",
+          "minutes": 45,
+          "price": 2.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Ria Formosa",
+      "stops": [
+        {
+          "name": "Praia de Faro",
+          "what": "Plaża i wydmy po drugiej stronie laguny (autobus 16, ok. 20 min); zimą na spacer.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mercado Municipal",
+          "what": "Lokalne jedzenie przed wyjazdem na lotnisko.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rua de Santo António",
+          "what": "Handlowa ulica w dolnej części miasta.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Cataplana z owoców morza (dla dwojga) ok. 30-40 EUR",
+    "Pastel de nata ok. 1,2 EUR",
+    "Grillowane sardynki ok. 8-10 EUR",
+    "Danie dnia (prato do dia) ok. 8-10 EUR"
+  ],
+  "free": [
+    "Cidade Velha",
+    "Marina i nabrzeże",
+    "Praia de Faro",
+    "Punkty widokowe na lagunę"
+  ],
+  "tips": [
+    "Autobus nr 16 jeździ też na Praia de Faro: sprawdź tablicę z kierunkiem, by nie pojechać w złą stronę.",
+    "Pociąg do Tavira (ok. 40 min, kilka EUR) to alternatywa na Dzień 2, jeśli wolisz inne miasto.",
+    "W niedzielę część sklepów jest zamknięta."
+  ],
+  "budget_per_person": {
+    "entries": 8.5,
+    "transit": 4.5,
+    "food": 64.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

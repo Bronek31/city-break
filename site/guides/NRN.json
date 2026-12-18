@@ -1,0 +1,140 @@
+{
+  "iata": "NRN",
+  "airport_name": "Düsseldorf-Weeze",
+  "target_city": "Düsseldorf",
+  "country": "Niemcy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Lotnisko Weeze leży ok. 80 km od Düsseldorfu przy holenderskiej granicy. Na weekend celem jest Düsseldorf: Altstadt zwana 'najdłuższym barem świata', nabrzeże Renu, Königsallee i muzea; alternatywnie Kolonia, ale to kolejna godzina drogi.",
+  "season_note": "Cały rok; najlepsze maj-wrzesień (spacery nad Renem). Zimą jarmarki bożonarodzeniowe (listopad-grudzień) i krótkie dni; w karnawale (luty) miasto żyje pod znakiem Alaaf/Helau.",
+  "transfer": {
+    "how": "Autobus Airport Express z Weeze do Düsseldorf Hbf",
+    "minutes": 75,
+    "price": 13.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "Tagesticket Preisstufe A (Düsseldorf), kilka osób może wybrać wariant 5-osobowy",
+      "price": 9.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 3.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.2,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 50.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Altstadt, Ren i Medienhafen",
+      "stops": [
+        {
+          "name": "Altstadt i Marktplatz",
+          "what": "Wąskie uliczki, Rathaus i pomnik Jana Wellema; kamienna zabudowa i dziesiątki pubów.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Brauerei Zum Uerige lub Schumacher (Altbier)",
+          "what": "Tradycyjny browar z piwem Altbier w pubie; piwo nalewane 0,25 l na bieżąco.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": "Kelner stawia kolejne piwo, dopóki nie przykryjesz szklanki podkładką.",
+          "source": null
+        },
+        {
+          "name": "Rheinuferpromenade i Rheinturm",
+          "what": "Spacer nad Renem; wieża telewizyjna z tarasem widokowym.",
+          "minutes": 75,
+          "price": 12.0,
+          "booking_tip": "Bilet online jest tańszy; taras czynny do ok. 22:00.",
+          "source": null
+        },
+        {
+          "name": "Medienhafen i Gehry-Bauten",
+          "what": "Nowoczesna architektura w dawnym porcie: budynki Franka Gehry'ego.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Königsallee (Kö)",
+          "what": "Elegancka aleja ze sklepami i kanałem Kö-Graben.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Muzea i Hofgarten",
+      "stops": [
+        {
+          "name": "Kunstsammlung NRW (K20 lub K21)",
+          "what": "Muzeum sztuki XX w.: Klee, Picasso, Beuys.",
+          "minutes": 90,
+          "price": 15.0,
+          "booking_tip": "W pierwsze niedziele miesiąca wstęp bywa tańszy; sprawdź kalendarz.",
+          "source": null
+        },
+        {
+          "name": "Hofgarten i Schloss Jägerhof",
+          "what": "Zielony park w centrum, kawiarnia i spacer przed wyjazdem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Lunch na Immermannstraße (japońska dzielnica)",
+          "what": "Düsseldorf ma największą japońską społeczność w Niemczech: ramen, sushi i sklepy.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Himmel un Ähd (kaszanka z jabłkami i puree) lub Rheinischer Sauerbraten (ok. 14-20 EUR)",
+    "Altbier w Uerige ok. 3,50-4,20 EUR za 0,25-0,3 l (nie 0,5)",
+    "Ramen na Immermannstraße (ok. 12-15 EUR)",
+    "Currywurst z frytkami (ok. 6-9 EUR)"
+  ],
+  "free": [
+    "Spacer nad Renem",
+    "Medienhafen (architektura)",
+    "Hofgarten",
+    "Altstadt"
+  ],
+  "tips": [
+    "Weeze to małe lotnisko; ostatni autobus do lotniska jedzie zwykle ok. 21-22, sprawdź powrotny rozkład po locie wieczornym.",
+    "Przy 2 osobach w Düsseldorfie warto kupić Tagesticket 1-5 osób (ok. 20 EUR za grupę) - taniej niż 2 pojedyncze.",
+    "Kolonia z Weeze to dodatkowa godzina-półtorej drogi; na 2 dni nie warto.",
+    "Piwo Altbier: zamawiasz 'kolejne' aż do podkładki.",
+    "Płatności kartą są powszechne, ale mniejsze puby nadal wolą gotówkę."
+  ],
+  "budget_per_person": {
+    "entries": 27.0,
+    "transit": 36.0,
+    "food": 70.0,
+    "note": "2 dni, Düsseldorf, bez noclegu i lotów; transfer 2x ok. 13 EUR (cena nieoficjalna, ok. 75 min jazdy)"
+  }
+}

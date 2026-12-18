@@ -1,0 +1,157 @@
+{
+  "iata": "OSL",
+  "airport_name": "Oslo (Gardermoen)",
+  "target_city": "Oslo",
+  "country": "Norwegia",
+  "currency": "NOK",
+  "checked": "2026-12",
+  "intro": "Nowoczesna stolica nad fiordem: Opera z dachem do spacerów, rzeźby Vigelanda, muzea i nabrzeże Aker Brygge. Drogo, ale wiele atrakcji jest za darmo.",
+  "season_note": "Maj-wrzesień najlepsze (długie dni, ciepło); zimą krótkie dni, ale narty i łyżwy i jarmarki. Lato to czas na wyspy w fiordzie, zimą skup się na muzeach.",
+  "transfer": {
+    "how": "Pociąg Vy L12 (regionalny) z Gardermoen do Oslo S; Flytoget szybszy, ale ok. 2x droższy",
+    "minutes": 25,
+    "price": 129.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.visitoslo.com/transport/transport-airport/oslo-gardermoen"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h Ruter (strefa 1)",
+      "price": 190.0,
+      "source": "https://ruter.no/en/about-our-tickets/ticket-prices.md"
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 45.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 110.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 750.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum, Opera i fiord",
+      "stops": [
+        {
+          "name": "Opera w Oslo - dach",
+          "what": "Wejście na biały dach budynku z widokiem na fiord; wnętrze bezpłatnie.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Muncha",
+          "what": "Nowe muzeum nad fiordem, na górnych piętrach 'Krzyk' i obrazy Muncha.",
+          "minutes": 90,
+          "price": 200.0,
+          "booking_tip": "Kupuj bilety online na wybrany slot; w niedziele wcześnie tłok.",
+          "source": null
+        },
+        {
+          "name": "Twierdza Akershus",
+          "what": "Zamek z XIII w., teren i mury wolne; widoki na port.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Aker Brygge i Tjuvholmen",
+          "what": "Nabrzeże z restauracjami i galeriami, spacer wzdłuż fiordu.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Park Frogner z rzeźbami Vigelanda",
+          "what": "Setki rzeźb Gustava Vigelanda, najlepiej wieczorem lub rano.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kolacja w Grünerløkka",
+          "what": "Kawiarnie, vintage i hipsterska dzielnica nad rzeką Akerselva.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Muzea na Bygdøy lub Holmenkollen",
+      "stops": [
+        {
+          "name": "Muzeum Fram",
+          "what": "Statek polarny Fram z wyprawy Nansena i Amundsena, na półwyspie Bygdøy.",
+          "minutes": 75,
+          "price": 150.0,
+          "booking_tip": "Dojazd promem z Aker Brygge latem (komunikacja Ruter) lub autobusem 30.",
+          "source": null
+        },
+        {
+          "name": "Muzeum Kon-Tiki",
+          "what": "Tratwa Thora Heyerdahla; koło Fram, można połączyć.",
+          "minutes": 45,
+          "price": 150.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Holmenkollen - skocznia",
+          "what": "Widok na Oslo ze skoczni, metro linii 1 ok. 25 min; zewnętrzny widok jest bezpłatny.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": "Muzeum narciarskie i skocznia ok. 200 NOK; można pominąć.",
+          "source": null
+        },
+        {
+          "name": "Lunch i powrót na lotnisko",
+          "what": "Zjedz coś prostego i jedź pociągiem Vy L12.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Kjøttkaker (kotlety mielone z sosem) lub fårikål (ok. 200-260 NOK)",
+    "Wafel z brązowym serem brunost lub cynamonowe bułeczki skillingsboller (ok. 40-60 NOK)",
+    "Hot dog w kiosku (ok. 50 NOK) jako tani lunch",
+    "Mathallen Oslo - food hall w Vulkan, główne dania ok. 150-250 NOK"
+  ],
+  "free": [
+    "Dach Opery",
+    "Park Vigelanda (Frogner)",
+    "Twierdza Akershus (teren)",
+    "Spacer wzdłuż Akerselva",
+    "Widok z Ekebergparken"
+  ],
+  "tips": [
+    "Tańsze od Flytoget jest regionalne Vy L12 (ok. 129 NOK i 25 min).",
+    "Oslo Pass obejmuje komunikację i wiele muzeów; opłaca się przy 3+ płatnych miejscach (ok. 495 NOK/24 h).",
+    "Alkohol jest drogi, piwo w pubie ok. 110 NOK; w sklepach Vinmonopolet i markety są tańsze (piwo do 4,7% w sklepie).",
+    "Muzea często zamykają się w poniedziałek; sprawdzaj godziny przed wyjazdem.",
+    "Płatności kartą wszędzie; gotówka prawie niepotrzebna."
+  ],
+  "budget_per_person": {
+    "entries": 380.0,
+    "transit": 450.0,
+    "food": 600.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x 129 NOK + bilet 24 h 190 NOK (cena wg przewodników 2026, nieoficjalna)"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "iata": "PUY",
+  "airport_name": "Pula",
+  "target_city": "Pula",
+  "country": "Chorwacja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Miasto rzymskich zabytków na końcu Istrii: potężna Arena, Forum, łuk Sergiuszów i plaże w okolicy. Na 2 dni wystarczy spacer, a ceny są niższe niż w Dalmacji.",
+  "season_note": "Sezon: maj-wrzesień (najlepsze plaże czerwiec-wrzesień). Zimą pogoda bywa deszczowa i część knajp jest zamknięta, ale zabytki są dostępne; w lipcu festiwale w Arenie.",
+  "transfer": {
+    "how": "Autobus lotniskowy lub miejski do centrum Puli (dojazd ok. 10 km)",
+    "minutes": 20,
+    "price": 4.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; centrum zwiedza się pieszo (autobus pojedynczy ok. 1,5 EUR)",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.6,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Rzymska Pula",
+      "stops": [
+        {
+          "name": "Arena w Puli",
+          "what": "Jeden z najlepiej zachowanych rzymskich amfiteatrów; wnętrza i podziemia z wystawą oliwy.",
+          "minutes": 75,
+          "price": 12.0,
+          "booking_tip": "Latem zwiedzanie rano lub po południu, bo w upał brak cienia.",
+          "source": null
+        },
+        {
+          "name": "Forum i Świątynia Augusta",
+          "what": "Centralny plac z rzymską świątynią z I w.; wejście do świątyni płatne.",
+          "minutes": 30,
+          "price": 3.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Złota Brama i Łuk Sergiuszów",
+          "what": "Rzymski łuk triumfalny z I w. p.n.e. przy wejściu do starego miasta.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pula - Kaštel i Muzeum Historyczne Istrii",
+          "what": "Weneckie forteca z widokiem na miasto.",
+          "minutes": 75,
+          "price": 5.0,
+          "booking_tip": "Sprawdź godziny w sezonie.",
+          "source": null
+        },
+        {
+          "name": "Port i promenada Riva",
+          "what": "Kolacja z widokiem na dźwigi stoczni Uljanik.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Półwysep Kamenjak lub plaże Verudela",
+      "stops": [
+        {
+          "name": "Park przyrody Kamenjak",
+          "what": "Dzikie klify i zatoczki ok. 10 km od Puli; wejście płatne, dojazd autobusem do Premantury.",
+          "minutes": 150,
+          "price": 6.0,
+          "booking_tip": "Latem autobus rzadko; sprawdź rozkład.",
+          "source": null
+        },
+        {
+          "name": "Plaża Verudela lub Stoja",
+          "what": "Miejskie plaże ok. 15 min od centrum.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót i lunch",
+          "what": "Uliczki starego miasta i jedzenie przed lotniskiem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Fuži z truflami lub ombolo (ok. 12-18 EUR)",
+    "Čevapi lub pljeskavica (ok. 8-10 EUR)",
+    "Kałamarnice lub ryba z grilla (ok. 15-25 EUR)",
+    "Istrijski sir i prosciutto (ok. 8-12 EUR)"
+  ],
+  "free": [
+    "Spacer po starym mieście",
+    "Widok na Arenę z zewnątrz",
+    "Plaże miejskie",
+    "Złota Brama"
+  ],
+  "tips": [
+    "Lotnisko Pula jest małe, a autobus miejski kursuje rzadko; sprawdź godziny lub weź taksówkę (ok. 25 EUR).",
+    "W lipcu i sierpniu wiele atrakcji jest zatłoczonych; Arena najlepiej rano.",
+    "W niedzielę sklepy zamknięte; kawiarnie i restauracje czynne.",
+    "Płatności kartą w większości miejsc, ale poza centrum bywa gotówka."
+  ],
+  "budget_per_person": {
+    "entries": 20.0,
+    "transit": 10.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 4 EUR (niepotwierdzone); ceny wejść orientacyjne (Arena ok. 11-12 USD wg listingów)"
+  }
+}

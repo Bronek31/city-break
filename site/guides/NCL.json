@@ -1,0 +1,56 @@
+{
+  "iata": "NCL",
+  "airport_name": "Newcastle",
+  "target_city": "Newcastle upon Tyne",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Miasto mostów nad Tyne, imprezowy Quayside i muzea za darmo; do tego morska miejscowość Tynemouth pociągiem Metra. Lotnisko jest połączone z centrum metrem.",
+  "season_note": "Zimą 2-7°C, wiatr od morza i krótki dzień; promenada w Tynemouth bywa wietrzna, ale piękna. Jarmark bożonarodzeniowy kończy się z początkiem roku.",
+  "transfer": {"how": "Metro Tyne and Wear z lotniska do Monument", "minutes": 25, "price": 2.5, "per": "osoba, w jedną stronę (cap 2,50 GBP przy płatności zbliżeniowej)", "source": "https://www.hellorayo.co.uk/hits-radio/newcastle/news/tyne-wear-metro-single-ticket-price-cap"},
+  "costs": {
+    "transit_day": {"label": "dzienny cap na Metro przy płatności zbliżeniowej (Pop Pay as You Go)", "price": 5.0, "source": "https://www.nexus.org.uk/metro-day-ticket"},
+    "coffee": {"label": "flat white w kawiarni", "price": 3.2, "source": null},
+    "beer": {"label": "piwo 0,5 l (pint) w pubie", "price": 5.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 38.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Centrum i Quayside", "stops": [
+      {"name": "Grey's Monument i Grainger Town", "what": "Georgiańskie ulice Graingera i pomnik hrabiego Greya; ładne fasady i kawiarnie.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Grainger Market", "what": "Wiktoriański targ z tanim jedzeniem, Marks & Spencer Penny Bazaar i stoiska z kawą.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Castle Keep i Black Gate", "what": "Normański donżon z XII w. nad torami z dachem na widok miasta.", "minutes": 60, "price": 9.0, "booking_tip": "Cena orientacyjna; sprawdź godziny zimą.", "source": null},
+      {"name": "Newcastle Cathedral", "what": "Gotycka katedra z prostą wieżą; wstęp bezpłatny.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Quayside i mosty (Tyne Bridge, Millennium Bridge)", "what": "Spacer nad rzeką, most Millennium obracający się co jakiś czas i widok na Baltic.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "BALTIC Centre for Contemporary Art", "what": "Darmowa galeria sztuki w dawnym młynie; taras widokowy na rzekę.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Tynemouth i Angel", "stops": [
+      {"name": "Metro do Tynemouth", "what": "Linia żółta do Tynemouth ok. 35-40 min; weekendowy targ na dworcu z pamiątkami i jedzeniem.", "minutes": 40, "price": 0, "booking_tip": "Zabierz kartę zbliżeniową; cap dobowy jest tańszy niż pojedyncze bilety.", "source": null},
+      {"name": "Tynemouth Priory i Castle", "what": "Ruiny średniowiecznego klasztoru na klifie nad morzem; w zimie krótszy dzień.", "minutes": 75, "price": 8.0, "booking_tip": "Cena orientacyjna; sprawdź godziny i otwarcie zimą.", "source": null},
+      {"name": "Plaża Longsands i promenada", "what": "Szeroka piaszczysta plaża, spacer pod wiatr i herbata w kawiarni.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Angel of the North (opcjonalnie)", "what": "20-metrowa rzeźba Gormleya; dojazd autobusem z Gateshead lub taksówką, na dojazd potrzebny zapas czasu.", "minutes": 60, "price": 0, "booking_tip": "Autobus 21 lub 21A z centrum; jeśli brakuje czasu, pomiń.", "source": null}
+    ]}
+  ],
+  "food": [
+    "Stottie (lokalna płaska bułka) z szynką i groszkiem: ok. 4-6 GBP",
+    "Pease pudding i Geordie panacalty w pubie: ok. 10-14 GBP",
+    "Fish and chips w Tynemouth (Longsands): ok. 10-13 GBP",
+    "Greggs sausage roll: ok. 1,20 GBP",
+    "Kawa i ciasto w kawiarni: ok. 6-7 GBP"
+  ],
+  "free": [
+    "BALTIC",
+    "Great North Museum: Hancock (wstęp bezpłatny z dobrowolną opłatą za wystawy)",
+    "Katedra Newcastle",
+    "Quayside i mosty",
+    "Plaża w Tynemouth",
+    "Angel of the North"
+  ],
+  "tips": [
+    "Płać kartą zbliżeniową w Metro - dzienny cap ogranicza wydatki do ok. 5 GBP.",
+    "Dwukrotnie sprawdź godziny Tynemouth Priory zimą.",
+    "Metro z lotniska jedzie co kilka minut; z Monument do centrum 2 minuty pieszo.",
+    "Pod wieczór w weekendy Quayside jest głośny i zatłoczony - dobry nastrój, ale rezerwuj stolik.",
+    "Ceny płatnych atrakcji są szacunkowe."
+  ],
+  "budget_per_person": {"entries": 17.0, "transit": 5.0, "food": 35.0, "note": "2 dni, bez noclegu i lotów, bez transferu lotnisko-centrum; ceny atrakcji szacunkowe"}
+}

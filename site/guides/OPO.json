@@ -1,0 +1,149 @@
+{
+  "iata": "OPO",
+  "airport_name": "Porto-Francisco Sá Carneiro",
+  "target_city": "Porto",
+  "country": "Portugalia",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Porto to wąskie uliczki Ribeiry, kolorowe azulejos, most Eiffela i piwnice portwajnu; metro z lotniska jest w centrum po ok. 30 min. Tanio na jedzenie i wino.",
+  "season_note": "Zimą 8-14 °C, często deszcz; mniej tłumów, ale weź parasol.",
+  "transfer": {
+    "how": "Metro linia E (fioletowa) z lotniska do centrum (strefa Z4 + karta Andante)",
+    "minutes": 30,
+    "price": 2.9,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.portugalexpert.de/en/metro-porto-andante-card/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "Andante Tour 1 dzień (metro, bus, tramwaj)",
+      "price": 7.75,
+      "source": "https://www.portugalexpert.de/en/metro-porto-andante-tour-card/"
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 1.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 35.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i Ribeira",
+      "stops": [
+        {
+          "name": "Livraria Lello",
+          "what": "Księgarnia z neogotyckimi schodami.",
+          "minutes": 30,
+          "price": 8.0,
+          "booking_tip": "Cena orientacyjna; kup bilet online.",
+          "source": null
+        },
+        {
+          "name": "Torre dos Clérigos",
+          "what": "Barokowa wieża z widokiem na całe miasto.",
+          "minutes": 45,
+          "price": 8.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Estação de São Bento",
+          "what": "Dworzec z azulejos w holu - wejście darmowe.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Catedral da Sé i Ribeira",
+          "what": "Katedra na wzgórzu i nadbrzeże rzeki Douro.",
+          "minutes": 75,
+          "price": 3.0,
+          "booking_tip": "Cena orientacyjna (krużganki).",
+          "source": null
+        },
+        {
+          "name": "Most Dom Luís I",
+          "what": "Przejście górnym pokładem z panoramą Douro.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Gaia i portwajn",
+      "stops": [
+        {
+          "name": "Vila Nova de Gaia - piwnice portwajnu",
+          "what": "Degustacja w piwnicach po drugiej stronie Douro.",
+          "minutes": 120,
+          "price": 15.0,
+          "booking_tip": "Cena orientacyjna za degustację.",
+          "source": null
+        },
+        {
+          "name": "Teleférico de Gaia",
+          "what": "Kolej linowa z widokiem na rzekę.",
+          "minutes": 20,
+          "price": 7.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Palácio da Bolsa",
+          "what": "Dawna giełda z Salą Arabską.",
+          "minutes": 50,
+          "price": 14.0,
+          "booking_tip": "Cena orientacyjna; zwiedzanie z przewodnikiem.",
+          "source": null
+        },
+        {
+          "name": "Mercado do Bolhão",
+          "what": "Odnowiony targ z lokalnymi produktami.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Francesinha (kanapka z mięsem i serem w sosie), ok. 10-13 €",
+    "Bacalhau à Brás, ok. 9-12 €",
+    "Pastel de nata, ok. 1,2-1,5 €",
+    "Tripas à moda do Porto, ok. 8-10 €"
+  ],
+  "free": [
+    "Ribeira i nabrzeże",
+    "Most Dom Luís I",
+    "Stacja São Bento",
+    "Jardim do Morro (zachód słońca)",
+    "Mercado do Bolhão"
+  ],
+  "tips": [
+    "Kup kartę Andante (ok. 0,60 €) i ładuj bilety; metro jeździ do ok. 1:00.",
+    "Piwnice portwajnu w niedzielę mogą być otwarte krócej.",
+    "Nocleg najlepiej w Baixa, blisko São Bento.",
+    "Porto.CARD nie obejmuje już transportu - opłaca się tylko przy wielu muzeach.",
+    "Wzgórza są strome - wygodne buty."
+  ],
+  "budget_per_person": {
+    "entries": 40.0,
+    "transit": 10.0,
+    "food": 50.0,
+    "note": "2 dni, bez noclegu i lotów; ceny wstępów szacunkowe"
+  }
+}

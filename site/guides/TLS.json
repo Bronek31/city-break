@@ -1,0 +1,35 @@
+{
+  "iata": "TLS",
+  "airport_name": "Tuluza",
+  "target_city": "Tuluza",
+  "country": "Francja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Różowe miasto z ceglanymi kościołami, nabrzeżem Garonny i Cité de l'espace. Spokojny, studencki klimat i dobre targi.",
+  "season_note": "Zimą 3-11 stopni, często pochmurno. Niedziela: część sklepów zamknięta, ale targi i atrakcje działają.",
+  "transfer": {"how": "Tramwaj T2 z lotniska do Arènes, potem metro A do Capitole", "minutes": 35, "price": 1.9, "per": "osoba, w jedną stronę", "source": "https://www.toulouse.aeroport.fr/en/transports/public-transport"},
+  "costs": {
+    "transit_day": {"label": "bilet 24 h Tisséo (szacunek)", "price": 5.4, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 2.0, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 5.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w bistro, bez alkoholu", "price": 50.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare miasto", "stops": [
+      {"name": "Capitole i Salle des Illustres", "what": "Ratusz z bogato zdobionymi salami, wstęp bezpłatny.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Bazylika Saint-Sernin", "what": "Największy zachowany kościół romański w Europie.", "minutes": 45, "price": 3.0, "booking_tip": "Wstęp do nawy bezpłatny, krypta płatna; cena szacunkowa.", "source": null},
+      {"name": "Couvent des Jacobins", "what": "Gotycki klasztor z słynnym filarem palmowym.", "minutes": 60, "price": 5.0, "booking_tip": "Cena szacunkowa.", "source": null},
+      {"name": "Les Abattoirs", "what": "Muzeum sztuki nowoczesnej nad Garonną.", "minutes": 75, "price": 8.0, "booking_tip": "Cena szacunkowa.", "source": null},
+      {"name": "Pont Neuf i nabrzeże Garonny", "what": "Spacer wzdłuż rzeki, dobre światło o zachodzie słońca.", "minutes": 45, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Kosmos lub rynek", "stops": [
+      {"name": "Marché Victor Hugo", "what": "Targ z serami i wyrobami z Południowego Zachodu.", "minutes": 60, "price": 0, "booking_tip": "Rano, w niedzielę może być krócej.", "source": null},
+      {"name": "Cité de l'espace", "what": "Park kosmiczny z rakietą Ariane 5 i planetarium, ok. 15 minut autobusem.", "minutes": 210, "price": 29.0, "booking_tip": "Dwie osoby, bilet online; zimą krótsze godziny, sprawdź.", "source": "https://www.cite-espace.com/billets/billet-1-jour/"},
+      {"name": "Canal du Midi", "what": "Spokojny spacer wzdłuż kanału z platanami.", "minutes": 60, "price": 0, "booking_tip": "Zamiast Cité, jeśli wolisz krótszy plan.", "source": null}
+    ]}
+  ],
+  "food": ["Cassoulet w bistro, ok. 16-20 EUR", "Saucisse de Toulouse z frytkami, ok. 12-14 EUR", "Pain au chocolat, ok. 1,5 EUR", "Fromage i wino na targu, ok. 10-15 EUR"],
+  "free": ["Capitole", "Bazylika Saint-Sernin (nawa)", "Spacer po nabrzeżu", "Canal du Midi", "Jardin des Plantes"],
+  "tips": ["Navette lotniskowa kosztuje 9-9,50 EUR, tramwaj T2 jest wyraźnie tańszy.", "Z Cité de l'espace trzeba wyjechać wcześnie, jeśli powrót jest wczesnym popołudniem.", "Zimą dzień kończy się ok. 17:30.", "Uważaj na niedzielne godziny otwarcia sklepów."],
+  "budget_per_person": {"entries": 45.0, "transit": 8.0, "food": 55.0, "note": "2 dni, bez noclegu i lotów; Cité de l'espace wlicza się w entries"}
+}

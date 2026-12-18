@@ -1,0 +1,145 @@
+{
+  "iata": "TSF",
+  "airport_name": "Treviso",
+  "target_city": "Wenecja",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Lotnisko Treviso obsługuje Wenecję: autobus ATVO dowozi do Piazzale Roma w ok. godzinę. Plan jest na Wenecję, a Treviso można zostawić na inny raz.",
+  "season_note": "Kwiecień–czerwiec i wrzesień–październik; latem tłumy, zimą mgła i acqua alta, ale taniej.",
+  "transfer": {
+    "how": "Autobus ATVO z lotniska Treviso do Piazzale Roma (źródła podają 12–14 EUR)",
+    "minutes": 70,
+    "price": 12.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://europeforvisitors.com/venice/articles/treviso_airport_bus_to_venice.htm"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet vaporetto 24 h (szacunek)",
+      "price": 25.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 50.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Wenecja klasyczna",
+      "stops": [
+        {
+          "name": "Piazza San Marco i Bazylika",
+          "what": "Ikoniczny plac, wejście do bazyliki wymaga rezerwacji.",
+          "minutes": 60,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pałac Dożów",
+          "what": "Największa atrakcja miasta.",
+          "minutes": 120,
+          "price": 30,
+          "booking_tip": "Kup online, bilet obejmuje kilka muzeów w pakiecie.",
+          "source": null
+        },
+        {
+          "name": "Most Rialto",
+          "what": "Spacer, targ rybny rano.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Dzielnica Dorsoduro i Zattere",
+          "what": "Mniej turystów, widok na Giudeccę.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Wieczór w bacari",
+          "what": "Cicchetti i wino.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Burano",
+      "stops": [
+        {
+          "name": "Vaporetto do Burano",
+          "what": "Kolorowe domy, przejazd ok. 45 min.",
+          "minutes": 60,
+          "price": 9.5,
+          "booking_tip": "Bilet 24 h może się bardziej opłacać.",
+          "source": null
+        },
+        {
+          "name": "Burano spacer",
+          "what": "Fotogeniczne uliczki.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Murano",
+          "what": "Szkło weneckie.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót do Piazzale Roma",
+          "what": "Dojazd na lotnisko, planuj 2 h.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Cicchetti – ok. 1,5-3 EUR za sztukę",
+    "Sarde in saor – ok. 8 EUR",
+    "Spritz – ok. 3,5-5 EUR",
+    "Risotto di mare – ok. 14 EUR"
+  ],
+  "free": [
+    "Wenecja o świcie",
+    "Dorsoduro",
+    "Burano ulice"
+  ],
+  "tips": [
+    "Opłata wstępowa do Wenecji w wybrane dni (sprawdź kalendarz).",
+    "Weneckie hotele drogie, noclegi w Mestre taniej.",
+    "Ostatni autobus na Treviso kończy kurs wcześnie, sprawdź."
+  ],
+  "budget_per_person": {
+    "entries": 35,
+    "transit": 14,
+    "food": 70,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny wejść i ATVO do potwierdzenia"
+  }
+}

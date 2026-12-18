@@ -1,0 +1,35 @@
+{
+  "iata": "VLC",
+  "airport_name": "Walencja",
+  "target_city": "Walencja",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Słoneczne miasto z średniowieczną Lonja, wielkim parkiem w dawnym korycie rzeki i futurystyczną Ciudad de las Artes. Miejsce narodzin paelli.",
+  "season_note": "Zimą 8-17 stopni, często słonecznie, plaża tylko do spaceru. Niedzielę wiele sklepów ma zamkniętą.",
+  "transfer": {"how": "Metro linii 3 lub 5 z lotniska do centrum", "minutes": 25, "price": 4.8, "per": "osoba, w jedną stronę", "source": "https://megapass.com/es/blog/valencia-public-transport-tickets-passes-prices"},
+  "costs": {
+    "transit_day": {"label": "bilet 24 h Metrovalencia strefa A (szacunek)", "price": 5.0, "source": null},
+    "coffee": {"label": "kawa przy barze", "price": 1.6, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 3.8, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 40.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare Miasto", "stops": [
+      {"name": "Mercado Central", "what": "Secesyjna hala targowa z owocami, szynką i owocami morza.", "minutes": 60, "price": 0, "booking_tip": "W niedzielę zamknięta, więc zajrzyj w sobotę rano.", "source": null},
+      {"name": "Lonja de la Seda", "what": "Gotycka giełda jedwabiu z UNESCO.", "minutes": 45, "price": 2.0, "booking_tip": "Cena szacunkowa, w niedzielę bywa darmowa.", "source": null},
+      {"name": "Katedra i wieża Miguelete", "what": "Katedra z rzekomym Świętym Graalem i widok z wieży.", "minutes": 75, "price": 9.0, "booking_tip": "Cena szacunkowa.", "source": null},
+      {"name": "Plaza de la Virgen i Torres de Serranos", "what": "Główny plac i średniowieczna brama miejska.", "minutes": 45, "price": 2.0, "booking_tip": "Wieże płatne, cena szacunkowa; wejście na szczyt z widokiem.", "source": null},
+      {"name": "Barrio del Carmen", "what": "Dzielnica barów, graffiti i knajp na wieczór.", "minutes": 75, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Ciudad de las Artes i Turia", "stops": [
+      {"name": "Jardín del Turia", "what": "Wielki park w dawnym korycie rzeki, dojście do Ciudad de las Artes.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Ciudad de las Artes y las Ciencias", "what": "Futurystyczny kompleks architekta Calatravy, z zewnątrz za darmo.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Oceanogràfic", "what": "Największe akwarium w Europie.", "minutes": 180, "price": 39.45, "booking_tip": "Kup bilet online, zimą zamyka się ok. 18:00.", "source": "https://www.taquilla.com/valencia/oceanografic-valencia"}
+    ]}
+  ],
+  "food": ["Paella valenciana, ok. 15-20 EUR za osobę", "Horchata z fartons, ok. 4-5 EUR", "Bocadillo z tortillą, ok. 4 EUR", "Menú del día w tygodniu, ok. 12-15 EUR"],
+  "free": ["Jardín del Turia", "Mercado Central (wejście)", "Plaza de la Virgen", "Ciudad de las Artes z zewnątrz", "Plaża Malvarrosa"],
+  "tips": ["Bilet z lotniska wymaga karty SUMA (ok. 1 EUR), możesz dzielić ją we dwoje.", "Centrum jest zwarte, dzienny bilet zwykle niepotrzebny.", "Paellę jedz w lokalu, nie przy plaży, bo tam drożej i gorzej.", "Niedziela: część sklepów zamknięta, atrakcje działają."],
+  "budget_per_person": {"entries": 52.0, "transit": 8.0, "food": 50.0, "note": "2 dni, bez noclegu i lotów"}
+}

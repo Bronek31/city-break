@@ -1,0 +1,149 @@
+{
+  "iata": "GRO",
+  "airport_name": "Barcelona-Girona (Girona Costa Brava)",
+  "target_city": "Girona",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Lotnisko Girona leży ok. 12 km od Girony, ale od Barcelony dzieli je ok. 100 km. Na 2 dni budżetowo lepiej zostać w Gironie: średniowieczne Stare Miasto, mury, Żydowska dzielnica i kolorowe domy nad rzeką Onyar, a przy tym spokojniej i taniej niż Barcelona.",
+  "season_note": "Najlepiej kwiecień-czerwiec i wrzesień-październik; w lipcu-sierpniu gorąco. Zimą chłodno, ale miasto działa normalnie. W maju trwa festiwal kwiatów Temps de Flors.",
+  "transfer": {
+    "how": "Autobus linii 607 z lotniska na dworzec Girona (Estació), stamtąd 10 min pieszo do Starego Miasta",
+    "minutes": 25,
+    "price": 2.85,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; miasto zwiedza się pieszo (pojedynczy autobus ok. 1,5 EUR)",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.6,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 38.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Miasto, mury i Żydowska dzielnica",
+      "stops": [
+        {
+          "name": "Katedra w Gironie i schody",
+          "what": "Barokowe schody (90 stopni) i największa gotycka nawa na świecie; wejście do katedry z klasztorem i muzeum.",
+          "minutes": 60,
+          "price": 7.0,
+          "booking_tip": "Bilet kupisz na miejscu; w niedzielę rano katedra bywa zamknięta dla turystów.",
+          "source": null
+        },
+        {
+          "name": "Dzielnica żydowska (El Call)",
+          "what": "Wąskie uliczki, jedna z najlepiej zachowanych średniowiecznych dzielnic żydowskich w Europie.",
+          "minutes": 50,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Passeig Arqueològic i mury miejskie",
+          "what": "Spacer po murach z widokiem na dachy i Pireneje; wejście od Katedry lub Sant Feliu.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kościół i bazylika Sant Feliu",
+          "what": "Gotycka bazylika ze sarkofagami rzymskimi, wejście zwykle darmowe lub symboliczne.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Domy nad Onyar i Most Eiffla",
+          "what": "Kolorowa fasada nad rzeką, most Pont de les Peixateries Velles zaprojektowany przez warsztat Eiffla.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Wieczorny spacer po Rambla i Plaça de la Independència",
+          "what": "Kolacja w tapas barze na Placu Niepodległości lub w Barri Vell.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Banyoles lub Muzeum Kina i powrót",
+      "stops": [
+        {
+          "name": "Muzeum Kina (Museu del Cinema)",
+          "what": "Kolekcja przedkinowych urządzeń i historia filmu, dobre na wolny poranek.",
+          "minutes": 75,
+          "price": 7.0,
+          "booking_tip": "W niedziele zwykle otwarte do 15:00.",
+          "source": null
+        },
+        {
+          "name": "Jardins de la Francesa i park Devesa",
+          "what": "Zielone tereny nad rzeką, miejsce na spokojną kawę przed lotniskiem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Ostatnie zakupy na Carrer Santa Clara i lunch",
+          "what": "Krótki spacer po handlowej ulicy i ostatnie tapas.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Truita de bacallà albo butifarra z fasolą (ok. 8-14 EUR) w tradycyjnej knajpie",
+    "Ensaïmada albo xuixo (pączek z kremem) z cukierni Rocambolesc (ok. 3-4 EUR)",
+    "Menú del dia w dni robocze 13-16 EUR; w weekend zwykle droższe",
+    "Tapas i pintxos na Plaça de la Independència (ok. 3-5 EUR sztuka)"
+  ],
+  "free": [
+    "Mury miejskie Passeig Arqueològic",
+    "Dzielnica żydowska od zewnątrz",
+    "Domy nad Onyar",
+    "Ogrody Jardins de la Francesa",
+    "Spacer wzdłuż rzeki"
+  ],
+  "tips": [
+    "Barcelona to 100 km i ok. 1 h 15 min autobusem Sagalés za ok. 20-22 EUR w jedną stronę - przy 2 dniach nie opłaca się; zostajemy w Gironie.",
+    "Girona jest na tyle mała, że obejdzie się bez komunikacji miejskiej.",
+    "Jeśli bardzo chcesz Barcelonę, rozważ bilet na pociąg Renfe (ok. 10-15 EUR) z dworca Girona, ale to dodatkowe 2x 1,5 h w weekend.",
+    "Kolejka do Katedry w niedzielę rano; sprawdź godziny przed wylotem.",
+    "Ceny w kawiarniach na Rambla i przy Katedrze są wyższe; jedz w bocznych uliczkach."
+  ],
+  "budget_per_person": {
+    "entries": 14.0,
+    "transit": 6.0,
+    "food": 55.0,
+    "note": "2 dni, Girona, bez noclegu i lotów; transfer 2x 2,85 EUR; ceny orientacyjne, źródło transferu niepotwierdzone"
+  }
+}

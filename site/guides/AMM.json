@@ -1,0 +1,34 @@
+{
+  "iata": "AMM",
+  "airport_name": "Amman (Queen Alia)",
+  "target_city": "Amman",
+  "country": "Jordania",
+  "currency": "JOD",
+  "checked": "2026-12",
+  "intro": "Stolica Jordanii rozłożona na wzgórzach: rzymski amfiteatr, cytadela, bazary i bardzo tani hummus. Zupełnie inny świat niż Europa, bez przesadnej turystyki.",
+  "season_note": "Najlepiej marzec–maj i wrzesień–listopad. Latem upał, zimą chłodno i może padać, ale city break działa przez cały rok. Weekend w Jordanii to piątek i sobota: w piątek rano wiele miejsc jest zamkniętych.",
+  "transfer": {"how": "Autobus Airport Express (Sariyah) z lotniska (ok. 35 km) do 7th Circle / dworca; potem taksówka lub Uber/Careem do centrum", "minutes": 60, "price": 3.5, "per": "osoba, w jedną stronę", "source": "https://airconnect.live/en/airports/amman-airport-transport-guide"},
+  "costs": {
+    "transit_day": {"label": "kilka przejazdów Uber/Careem lub taksówką po mieście (brak sensownego biletu dobowego)", "price": 6.0, "source": null},
+    "coffee": {"label": "kawa turecka lub herbata", "price": 1.5, "source": null},
+    "beer": {"label": "piwo 0,33 l (Amstel/Petra) w barze", "price": 4.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 18.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Cytadela i śródmieście", "stops": [
+      {"name": "Cytadela (Jabal al-Qala'a)", "what": "Świątynia Herkulesa, pałac Umajjadów i widok na całe miasto; w środku małe muzeum archeologiczne.", "minutes": 100, "price": 3.0, "booking_tip": "Cena orientacyjna; weź paszport/kopię.", "source": "https://etravelsim.com/he-in/blogs/updates/jordan-travel-budget-7-day-trip-cost-in-2026"},
+      {"name": "Rzymski amfiteatr i Odeon", "what": "Amfiteatr z II w. na 6000 osób oraz mały Odeon obok.", "minutes": 60, "price": 2.0, "booking_tip": "Cena orientacyjna.", "source": null},
+      {"name": "Suk i Hashemite Plaza", "what": "Bazar, meczet Króla Husajna i tani street food; Hashem to klasyk na falafel i hummus.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Rainbow Street", "what": "Deptak z kawiarniami i tarasami; dobry na kolację i wieczór.", "minutes": 120, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Muzeum i Jabal al-Weibdeh", "stops": [
+      {"name": "Muzeum Jordańskie (Jordan Museum)", "what": "Najlepsze muzeum kraju: zwoje znad Morza Martwego i posągi z Ain Ghazal.", "minutes": 120, "price": 5.0, "booking_tip": "Cena orientacyjna.", "source": null},
+      {"name": "Jabal al-Weibdeh", "what": "Dzielnica ze street artem, kawiarniami i galeriami, wygodna na spacer.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Kunafa w Habibah (lub Al-Quds)", "what": "Słodki serowy deser, symbol Ammanu; kolejka jest normą.", "minutes": 30, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": ["Falafel i hummus w Hashem: ok. 2–4 JOD na osobę", "Mansaf (jagnięcina z ryżem w jogurcie): ok. 7–10 JOD", "Kunafa: ok. 1–2 JOD", "Mensaf i grill w lepszych restauracjach: 8–12 JOD za danie"],
+  "free": ["Hashemite Plaza i suk", "Rainbow Street", "Jabal al-Weibdeh i murale", "Widok z Cytadeli (sam widok bez wejścia do wnętrz bywa płatny)"],
+  "tips": ["Obywatele Polski kupują wizę na lotnisku za 40 JOD (jednokrotna). Jordan Pass (od ok. 70 JOD) zwalnia z wizy tylko przy min. 3 nocach: przy weekendzie się nie opłaca.", "Wiza jest wliczona w pole entries poniżej; sprawdź aktualne zasady na stronie MSZ przed podróżą.", "W Ammanie jeździ się Uberem lub Careem: taniej niż taksówką z taksometrem, wcześniej sprawdź cenę w aplikacji.", "Autobus z lotniska kursuje co ok. 30 min, ale ostatnie kursy zależą od lotów: sprawdź godziny przed wylotem.", "Ubierz się skromnie (ramiona i kolana), szczególnie wchodząc do meczetów.", "Z półdniowym zapasem: Jerash (ok. 50 km) lub Morze Martwe bywają możliwe tylko z transportem prywatnym, w 2 dni raczej nie."],
+  "budget_per_person": {"entries": 50.0, "transit": 8.0, "food": 35.0, "note": "2 dni, bez noclegu i lotów; entries zawierają wizę 40 JOD; bez transferu z lotniska (3,5 JOD w jedną stronę)"}
+}

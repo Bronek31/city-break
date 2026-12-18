@@ -1,0 +1,139 @@
+{
+  "iata": "VCE",
+  "airport_name": "Wenecja-Marco Polo",
+  "target_city": "Wenecja",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Miasto na wodzie, które trzeba zobaczyć choć raz; mało jest tak ładnego i tak drogiego. Poza sezonem jest cicho i najlepiej.",
+  "season_note": "Zimą 3-9 °C, mgła i acqua alta możliwa; za to mało turystów. Karnawał w lutym.",
+  "transfer": {
+    "how": "Autobus ACTV/ATVO z lotniska do Piazzale Roma",
+    "minutes": 25,
+    "price": 10.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24-godzinny ACTV",
+      "price": 25.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze (przy ladzie)",
+      "price": 1.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,4 l w barze",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 55.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: San Marco i Rialto",
+      "stops": [
+        {
+          "name": "Rialto i targ rybny",
+          "what": "Most i targ, rano najlepszy klimat.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Bazylika św. Marka",
+          "what": "Złote mozaiki; wejście z rezerwacją.",
+          "minutes": 45,
+          "price": 3.0,
+          "booking_tip": "Rezerwacja online za 3 €, omija kolejkę.",
+          "source": null
+        },
+        {
+          "name": "Pałac Dożów",
+          "what": "Najważniejsza atrakcja miasta, sale i więzienie.",
+          "minutes": 120,
+          "price": 30.0,
+          "booking_tip": "Bilet w cenie ok. 30 € (łączony z innymi muzeami); rezerwuj online.",
+          "source": null
+        },
+        {
+          "name": "Most Westchnień",
+          "what": "Widok z mostu obok pałacu.",
+          "minutes": 15,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Dzielnica Castello i Giardini",
+          "what": "Spokojniejsza, mniej turystów.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Dorsoduro i wyspy",
+      "stops": [
+        {
+          "name": "Gallerie dell'Accademia",
+          "what": "Weneckie malarstwo.",
+          "minutes": 90,
+          "price": 15.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Santa Maria della Salute",
+          "what": "Barokowy kościół nad Kanałem.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rejs vaporetto Kanałem Grande",
+          "what": "Linia 1 lub 2, widok na pałace.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Cicchetti – przekąski w barze ok. 2-3 €",
+    "Spritz ok. 4-5 €",
+    "Frittura mista ok. 15 €",
+    "Risotto z owocami morza ok. 16 €"
+  ],
+  "free": [
+    "Spacer po Dorsoduro",
+    "Wnętrza kościołów (część bezpłatna)",
+    "Most Rialto",
+    "Zachód słońca nad Zattere"
+  ],
+  "tips": [
+    "Opłata za wejście do Wenecji (access fee) obowiązuje w wybrane dni sezonu – sprawdź kalendarz.",
+    "Ceny autobusu z lotniska podawane bardzo różnie (10-40 €); sprawdź w ATVO i ACTV.",
+    "Wybierz bilet ACTV 24h tylko jeśli będziesz jeździć vaporetto wielokrotnie.",
+    "Nocleg w Mestre jest tańszy, ale dłużej dojeżdżasz."
+  ],
+  "budget_per_person": {
+    "entries": 48.0,
+    "transit": 50.0,
+    "food": 75.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

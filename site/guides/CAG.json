@@ -1,0 +1,35 @@
+{
+  "iata": "CAG",
+  "airport_name": "Cagliari",
+  "target_city": "Cagliari",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Stolica Sardynii na wzgórzach nad zatoką, z średniowieczną dzielnicą Castello, plażą Poetto i lagunami z flamingami. Lotnisko jest 5 minut pociągiem od centrum.",
+  "season_note": "Zimą 12-16 stopni, kąpiel odpada, ale spacery są przyjemne. W niedzielę wiele sklepów i część muzeów jest zamknięta.",
+  "transfer": {"how": "Pociąg regionalny Elmas Aeroporto - Cagliari", "minutes": 10, "price": 1.3, "per": "osoba, w jedną stronę", "source": "https://www.inyourpocket.com/italy/cagliari/venues/cagliari-elmas-airport"},
+  "costs": {
+    "transit_day": {"label": "bilet dobowy na komunikację miejską CTM (szacunek)", "price": 3.5, "source": null},
+    "coffee": {"label": "kawa przy barze", "price": 1.2, "source": null},
+    "beer": {"label": "piwo 0,4 l w barze", "price": 4.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w trattorii, bez alkoholu", "price": 40.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Castello i stare miasto", "stops": [
+      {"name": "Bastione di Saint Remy", "what": "Taras widokowy z marmurowymi schodami nad miastem.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Dzielnica Castello i katedra", "what": "Wąskie uliczki, mury obronne i katedra Santa Maria.", "minutes": 75, "price": 0, "booking_tip": "Wstęp do katedry bezpłatny, strój zakrywający ramiona.", "source": null},
+      {"name": "Torre dell'Elefante i Torre di San Pancrazio", "what": "Dwie średniowieczne wieże obronne z widokiem.", "minutes": 45, "price": 4.0, "booking_tip": "Cena szacunkowa.", "source": null},
+      {"name": "Narodowe Muzeum Archeologiczne", "what": "Kolekcja nuragijska, w tym brązowe figurki.", "minutes": 75, "price": 5.0, "booking_tip": "Cena szacunkowa, w niedzielę może być otwarte krócej.", "source": null},
+      {"name": "Via Roma i port", "what": "Spacer pod arkadami i obiad w pobliżu targu.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Targ, plaża i laguna", "stops": [
+      {"name": "Mercato di San Benedetto", "what": "Duży targ z rybami i lokalnymi serami, najlepiej rano.", "minutes": 60, "price": 0, "booking_tip": "W niedzielę zamknięty, więc zajrzyj w sobotę rano.", "source": null},
+      {"name": "Plaża Poetto", "what": "Kilka kilometrów piasku, zimą spacer promenadą.", "minutes": 75, "price": 0, "booking_tip": "Dojazd autobusem PF lub PQ, ok. 20 minut.", "source": null},
+      {"name": "Laguna Molentargius", "what": "Park ze słonymi stawami i flamingami.", "minutes": 75, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": ["Culurgiones (pierogi ziemniaczano-serowe), ok. 10-12 EUR", "Malloreddus alla campidanese, ok. 10 EUR", "Fregola z owocami morza, ok. 14 EUR", "Seadas (słodki pieróg z serem i miodem), ok. 5 EUR"],
+  "free": ["Bastione di Saint Remy", "Spacer po Castello", "Plaża Poetto", "Laguna Molentargius", "Via Roma"],
+  "tips": ["Pociąg z lotniska jeździ co 20-30 minut, sprawdź ostatni wieczorem.", "Bilety kupuj w automacie na stacji lub w aplikacji, nie w pociągu.", "W niedzielę większość sklepów i lokali jest zamknięta lub otwiera się późno.", "Zimą dzień jest krótki, plan zacznij od Castello rano."],
+  "budget_per_person": {"entries": 9.0, "transit": 7.0, "food": 45.0, "note": "2 dni, bez noclegu i lotów"}
+}

@@ -1,0 +1,131 @@
+{
+  "iata": "SNN",
+  "airport_name": "Shannon",
+  "target_city": "Limerick",
+  "country": "Irlandia",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Shannon to brama na zachód Irlandii; baza w Limerick to średniowieczny zamek, irlandzkie puby i łatwy wypad do zamku Bunratty. Klimat spokojny, pubowy.",
+  "season_note": "Zimą ok. 5-9 st., deszcz i krótkie dni; Klify Moher wymagają samochodu lub wycieczki.",
+  "transfer": {
+    "how": "Autobus Bus Éireann 343 z lotniska do Limerick",
+    "minutes": 40,
+    "price": 6.8,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "miasto jest piesze; osobny bilet nie jest potrzebny",
+      "price": 0.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.3,
+      "source": null
+    },
+    "beer": {
+      "label": "pinta w pubie",
+      "price": 6.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w pubie, bez alkoholu",
+      "price": 60.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Limerick",
+      "stops": [
+        {
+          "name": "King John's Castle",
+          "what": "Normański zamek nad rzeką Shannon z multimedialną wystawą.",
+          "minutes": 90,
+          "price": 16.0,
+          "booking_tip": "Bilety online bywają tańsze",
+          "source": null
+        },
+        {
+          "name": "St Mary's Cathedral",
+          "what": "Najstarszy budynek w mieście (XII w.), z drewnianymi stallami.",
+          "minutes": 40,
+          "price": 6.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Hunt Museum",
+          "what": "Kolekcja sztuki i starożytności w dawnym urzędzie celnym.",
+          "minutes": 75,
+          "price": 10.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Treaty Stone i Thomond Bridge",
+          "what": "Kamień traktatu z 1691 r. i most nad rzeką.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pub z muzyką na żywo",
+          "what": "Wieczór w jednym z pubów w centrum; muzyka bywa w weekendy.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Bunratty",
+      "stops": [
+        {
+          "name": "Bunratty Castle i Folk Park",
+          "what": "Zamek z XV w. i wioska z zabytkowymi domami; leży przy trasie do lotniska.",
+          "minutes": 150,
+          "price": 21.0,
+          "booking_tip": "Zimą krótsze godziny, sprawdź przed wyjazdem",
+          "source": null
+        },
+        {
+          "name": "Durty Nelly's",
+          "what": "Słynny pub obok zamku, dobry na lunch.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Irish stew ok. 16-20 EUR",
+    "Fish and chips ok. 15 EUR",
+    "Pinta Guinnessa ok. 6,5 EUR",
+    "Śniadanie full Irish ok. 12-15 EUR"
+  ],
+  "free": [
+    "Treaty Stone",
+    "People's Park",
+    "Milk Market (piątek-niedziela)",
+    "Nabrzeże rzeki Shannon"
+  ],
+  "tips": [
+    "Wybrano Limerick, nie Galway ani Klify Moher: z Shannon nie ma dobrego transportu publicznego na Klify; wycieczka z Limerick lub Galway to ok. 40-60 EUR i cały dzień, więc nie mieści się w planie.",
+    "Autobus 343 kursuje całą dobę, ale sprawdź rozkład obowiązujący od stycznia 2026.",
+    "Klify Moher: samo wejście ok. 8-9 EUR online, jeśli ktoś ma auto.",
+    "Pogoda zmienia się szybko; zabierz kurtkę przeciwdeszczową."
+  ],
+  "budget_per_person": {
+    "entries": 53.0,
+    "transit": 0,
+    "food": 115.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "iata": "ALC",
+  "airport_name": "Alicante-Elche",
+  "target_city": "Alicante",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Kompaktowe miasto nad morzem z zamkiem na skale, promenadą palmową i plażą w centrum. Wszystko zrobisz pieszo, a tapas są tanie.",
+  "season_note": "Zimą ok. 16-18 °C i dużo słońca, kąpiel odpada, ale na promenadzie i w zamku jest świetnie. Rejsy na Tabarcę w zimie kursują rzadziej.",
+  "transfer": {
+    "how": "Autobus C-6 z lotniska do centrum (Plaza Puerta del Mar / Luceros)",
+    "minutes": 25,
+    "price": 4.7,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "ok. 4 pojedyncze przejazdy TRAM/autobusem (miasto zwiedza się pieszo)",
+      "price": 6.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa (cortado) w barze",
+      "price": 1.8,
+      "source": null
+    },
+    "beer": {
+      "label": "caña / piwo 0,3-0,5 l",
+      "price": 3.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 38.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare miasto, zamek i port",
+      "stops": [
+        {
+          "name": "Mercado Central",
+          "what": "Hala targowa z owocami, szynką i barami; dobre śniadanie na stojąco.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Barrio de Santa Cruz",
+          "what": "Kolorowe, strome uliczki pod zamkiem, dużo punktów na zdjęcia.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Castillo de Santa Bárbara",
+          "what": "Zamek na górze z widokiem na całe miasto i zatokę; wejście darmowe, na górę windą lub pieszo.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": "Winda z Playa del Postiguet jest darmowa, ale bywa kolejka; pieszo ok. 25 min z Santa Cruz.",
+          "source": null
+        },
+        {
+          "name": "Concatedral de San Nicolás",
+          "what": "Skromna, ładna katedra w środku starego miasta.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Explanada de España i port",
+          "what": "Falista mozaikowa promenada wśród palm, zachód słońca nad portem.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Plaża, muzeum lub wyspa",
+      "stops": [
+        {
+          "name": "Playa del Postiguet",
+          "what": "Miejska plaża pod zamkiem; zimą spacer i kawa przy wodzie.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "MARQ – Muzeum Archeologiczne",
+          "what": "Dobrze zrobione muzeum prowincji; jeśli lubicie muzea, warto.",
+          "minutes": 90,
+          "price": 3.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rambla Méndez Núñez i Plaza Luceros",
+          "what": "Spacer deptakiem i sklepy przed lunchem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rejs na Isla de Tabarca (opcjonalnie)",
+          "what": "Wyspa z rybnymi knajpkami i snorkelingiem; ok. 3 h z rejsem, zimą tylko kilka kursów.",
+          "minutes": 180,
+          "price": 18.0,
+          "booking_tip": "Sprawdź rozkład rejsów tego dnia; zimą mniej połączeń.",
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Arroz a banda lub paella z owocami morza ok. 16-20 € za osobę",
+    "Tapas w barach koło Mercado Central: 2-4 € za porcję",
+    "Turrón i horchata – regionalne słodycze, ok. 3 €",
+    "Menú del día w dni robocze ok. 13-15 € (w weekend mniej lokali)"
+  ],
+  "free": [
+    "Zamek Santa Bárbara (wejście i winda)",
+    "Plaża Postiguet",
+    "Spacer Explanadą",
+    "Kościoły i uliczki Santa Cruz",
+    "Widok z Mirador de Santa Bárbara"
+  ],
+  "tips": [
+    "Cena autobusu C-6 podawana różnie (3,85 vs 4,70 €) – sprawdź w Vectalia przed wyjazdem.",
+    "TRAM jest wygodny wzdłuż wybrzeża, ale w mieście jedziesz głównie pieszo.",
+    "Hiszpanie jedzą obiad po 14:00, kolacja po 20:30 – wcześniej kuchnie często zamknięte.",
+    "W niedzielę część sklepów jest zamknięta, ale bary i promenada działają."
+  ],
+  "budget_per_person": {
+    "entries": 21.0,
+    "transit": 12.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

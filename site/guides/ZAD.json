@@ -1,0 +1,145 @@
+{
+  "iata": "ZAD",
+  "airport_name": "Zadar",
+  "target_city": "Zadar",
+  "country": "Chorwacja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Zadar to Organy Morskie, Pozdrowienie Słońcu, rzymskie forum i wąskie uliczki Starego Miasta. Mała skala, wszystko pieszo.",
+  "season_note": "Maj–wrzesień na plażę; zimą cicho, ale Stare Miasto i muzea działają.",
+  "transfer": {
+    "how": "Autobus Liburnija z lotniska do centrum, bagaż w cenie",
+    "minutes": 20,
+    "price": 5.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://zadar-airport.hr/en/public-transport"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy: brak, Stare Miasto pieszo",
+      "price": 0.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.8,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Miasto",
+      "stops": [
+        {
+          "name": "Forum Romanum i Kościół św. Donata",
+          "what": "Rzymskie forum i rotunda IX w.",
+          "minutes": 45,
+          "price": 4,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra św. Anastazji",
+          "what": "Wieża dzwonnicy z widokiem.",
+          "minutes": 45,
+          "price": 4,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Archeologiczne",
+          "what": "Zbiory od epoki kamienia po średniowiecze.",
+          "minutes": 60,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Organy Morskie i Pozdrowienie Słońcu",
+          "what": "Instrument muzyczny grający falami i świetlna instalacja.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Zachód słońca nad morzem",
+          "what": "Najlepszy w mieście.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Nin lub plaża",
+      "stops": [
+        {
+          "name": "Autobus do Ninu",
+          "what": "Miasteczko solne z plażą, ok. 20 min.",
+          "minutes": 40,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Plaża Kraljičina w Ninie",
+          "what": "Płytka plaża.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Wyspa Ugljan (prom)",
+          "what": "Krótka wyprawa promem.",
+          "minutes": 60,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót i lotnisko",
+          "what": "Planuj bufor.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Zadarski pršut i ser – ok. 10 EUR",
+    "Ryba z grilla – ok. 15 EUR",
+    "Maraschino – ok. 4 EUR",
+    "Burek – ok. 2 EUR"
+  ],
+  "free": [
+    "Organy Morskie",
+    "Pozdrowienie Słońcu",
+    "Stare Miasto"
+  ],
+  "tips": [
+    "Bilet wstępu do kilku obiektów kupisz łącznie jako Zadar Card.",
+    "Lotnisko jest 8 km od miasta.",
+    "Ceny w sezonie rosną."
+  ],
+  "budget_per_person": {
+    "entries": 17,
+    "transit": 8,
+    "food": 50,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny wejść szacunkowe"
+  }
+}

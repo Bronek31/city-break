@@ -1,0 +1,35 @@
+{
+  "iata": "CDT",
+  "airport_name": "Castellón (Walencja)",
+  "target_city": "Walencja",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Lotnisko Castellón leży ok. 70 km od Walencji, ale to Walencja jest powodem wyjazdu: Stare Miasto, plaża, Miasto Sztuki i Nauki i najlepsza paella w Hiszpanii. Castellón de la Plana jest ładnym, ale małym miastem na jeden spacer.",
+  "season_note": "Najlepiej marzec–czerwiec i wrzesień–listopad. Latem upał, zimą ok. 15 °C i słońce; Walencja jest dobra cały rok.",
+  "transfer": {"how": "Autobus z lotniska Castellón do dworca autobusowego w Walencji (dock 24); kursy dopasowane do lotów", "minutes": 80, "price": 26.0, "per": "osoba, w jedną stronę", "source": "https://aeroportcastello.com/en/?p=2435"},
+  "costs": {
+    "transit_day": {"label": "kilka przejazdów metrem/autobusem (centrum na piechotę; szacunek)", "price": 5.0, "source": null},
+    "coffee": {"label": "café con leche przy barze", "price": 1.6, "source": null},
+    "beer": {"label": "caña / piwo 0,5 l w barze", "price": 3.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 50.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare Miasto", "stops": [
+      {"name": "Plaza de la Virgen i katedra", "what": "Barokowa katedra z kielichem Graala i widokiem z wieży Miguelete.", "minutes": 75, "price": 8.0, "booking_tip": "Wieża Miguelete to ok. 2 EUR dodatkowo; cena katedry według blogów, sprawdź na catedraldevalencia.es.", "source": "https://tourismattractions.net/spain/valencia-attractions-ticket-prices"},
+      {"name": "Mercado Central", "what": "Secesyjna hala targowa, świetna na lunch i sery.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "La Lonja de la Seda", "what": "Gotycka giełda jedwabiu z listy UNESCO.", "minutes": 45, "price": 2.0, "booking_tip": "Cena orientacyjna; niedziela często taniej.", "source": "https://tourismattractions.net/spain/valencia-attractions-ticket-prices"},
+      {"name": "Barrio del Carmen i Torres de Serranos", "what": "Wąskie uliczki, murale i brama miejska z widokiem.", "minutes": 90, "price": 2.0, "booking_tip": "Cena orientacyjna; niedziela często bezpłatnie.", "source": null},
+      {"name": "Kolacja w okolicy Plaza del Tossal", "what": "Tapas i horchata na koniec dnia.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Turia i plaża", "stops": [
+      {"name": "Jardín del Turia", "what": "Dawne koryto rzeki zamienione w 9-kilometrowy park, wygodny spacer lub rower.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Ciudad de las Artes y las Ciencias (z zewnątrz)", "what": "Futurystyczny kompleks Calatravy; wejście do środka jest drogie, z zewnątrz darmowo.", "minutes": 60, "price": 0, "booking_tip": "Oceanogràfic ok. 33,70 EUR (blog 2026); opcja, jeśli nie żałujesz budżetu.", "source": null},
+      {"name": "Playa de la Malvarrosa i paella", "what": "Szeroka plaża i klasyczna paella valenciana w knajpie przy promenadzie.", "minutes": 150, "price": 0, "booking_tip": "Paella dla 2 osób ok. 30–40 EUR.", "source": null}
+    ]}
+  ],
+  "food": ["Paella valenciana (dla 2 os.): ok. 30–40 EUR", "Horchata z fartons: ok. 4 EUR", "Bocadillo lub tapa: 4–7 EUR", "Menú del día w tygodniu: 13–16 EUR"],
+  "free": ["Mercado Central", "Jardín del Turia", "Plaża Malvarrosa", "Ciudad de las Artes y las Ciencias z zewnątrz"],
+  "tips": ["Transfer z lotniska to największy koszt tego wyjazdu: bus 26 EUR w jedną stronę (52 EUR tam i z powrotem). Taniej, ale wolniej: wahadło do stacji Torreblanca (1,65 EUR) + pociąg Cercanías do Walencji ok. 8–10 EUR, łącznie ok. 1,5–2 h; rozkład wahadła jest rzadki.", "Kursy autobusu z lotniska są dopasowane do lotów: kup bilet online na autosmediterraneo.com/aeropuertos.", "Castellón de la Plana (bus 12 EUR): mały rynek, wieża El Fadrí, plaża Gurugú: opcja dla spokoju, ale mało atrakcji na 2 dni.", "Bilet na Oceanogràfic bez stania w kolejce kup z wyprzedzeniem.", "Obiad w Hiszpanii serwują ok. 14–16: w sobotę rezerwuj paellę."],
+  "budget_per_person": {"entries": 12.0, "transit": 6.0, "food": 60.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (26 EUR w jedną stronę!)"}
+}

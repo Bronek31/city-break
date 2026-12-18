@@ -1,0 +1,141 @@
+{
+  "iata": "EIN",
+  "airport_name": "Eindhoven",
+  "target_city": "Amsterdam",
+  "country": "Holandia",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Eindhoven ma głównie design i muzea techniczne, więc na weekend celujemy w Amsterdam: pociąg z Eindhoven Centraal jedzie ok. 1 h 25 min. Kanały, Rijksmuseum i klimat, ale dojazd zjada sporą część czasu i budżetu.",
+  "season_note": "Zimą 2-7 °C i wiatr; kolejki do muzeów krótsze, ale Anne Frank House wyprzedane z wyprzedzeniem.",
+  "transfer": {
+    "how": "Autobus 400 z lotniska do Eindhoven Centraal + pociąg NS do Amsterdam Centraal (razem)",
+    "minutes": 115,
+    "price": 30.8,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.breng.nl/en/shop/e-tickets/eindhoven-airport-express-single-trip"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet GVB 24 h (tramwaj/metro/bus w Amsterdamie)",
+      "price": 9.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 3.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 6.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 60.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Muzea i kanały",
+      "stops": [
+        {
+          "name": "Dam i okolice",
+          "what": "Plac Dam, Pałac Królewski i Nieuwe Kerk z zewnątrz.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Rijksmuseum",
+          "what": "Rembrandt, Vermeer i „Straż nocna”; najlepsze muzeum Holandii.",
+          "minutes": 150,
+          "price": 25.0,
+          "booking_tip": "Obowiązkowy bilet z godziną online.",
+          "source": "https://www.rijksmuseum.nl/en/general-information/opening-hours-and-prices"
+        },
+        {
+          "name": "Vondelpark",
+          "what": "Spacer po parku obok muzeów.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Jordaan i kanały",
+          "what": "Wąskie uliczki, kawiarnie, sklepy z serami.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Van Gogh i powrót",
+      "stops": [
+        {
+          "name": "Van Gogh Museum",
+          "what": "Największa kolekcja prac Van Gogha.",
+          "minutes": 120,
+          "price": 25.0,
+          "booking_tip": "Obowiązkowa rezerwacja z godziną; ceny wg źródeł 25-27 €.",
+          "source": null
+        },
+        {
+          "name": "Bloemenmarkt i Singel",
+          "what": "Pływający targ kwiatowy i spacer wzdłuż kanału.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Anne Frank House (jeśli uda się bilet)",
+          "what": "Muzeum w kryjówce Anny Frank.",
+          "minutes": 60,
+          "price": 16.5,
+          "booking_tip": "Bilety znikają tygodnie wcześniej; bez rezerwacji nie licz na wejście.",
+          "source": null
+        },
+        {
+          "name": "Powrót na EIN",
+          "what": "Pociąg + autobus 400; zaplanuj ok. 2,5 h do odlotu.",
+          "minutes": 115,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Stroopwafel na świeżo z targu, ok. 3-4 €",
+    "Haring (śledź) z budki, ok. 4-5 €",
+    "Bitterballen w pubie, ok. 8-10 € za 8 szt.",
+    "Frytki z sosem, ok. 4,5 €"
+  ],
+  "free": [
+    "Spacer po kanałach Jordaan",
+    "Vondelpark",
+    "Dam i Nieuwe Kerk z zewnątrz",
+    "Bloemenmarkt",
+    "Dzielnica De Pijp"
+  ],
+  "tips": [
+    "Alternatywa: zostań w Eindhoven (Van Abbemuseum, Strijp-S) - taniej, ale mniej atrakcji.",
+    "Pociąg Eindhoven-Amsterdam to ok. 25-26 € w jedną stronę; ceny bywają rozbieżne.",
+    "Autobus 400 jedzie co kilkanaście minut; cena wg źródeł 4,6-5,2 €.",
+    "Dojazd to ok. 2 h w każdą stronę - realnie masz ok. 1,5 dnia w Amsterdamie.",
+    "Sprawdź ostatni niedzielny pociąg do Eindhoven przed rezerwacją lotu."
+  ],
+  "budget_per_person": {
+    "entries": 66.0,
+    "transit": 9.0,
+    "food": 70.0,
+    "note": "2 dni, bez noclegu i lotów; bez dojazdu lotnisko-Amsterdam (jest w transferze)"
+  }
+}

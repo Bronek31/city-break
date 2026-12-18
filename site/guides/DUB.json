@@ -1,0 +1,35 @@
+{
+  "iata": "DUB",
+  "airport_name": "Dublin",
+  "target_city": "Dublin",
+  "country": "Irlandia",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Zwarta stolica z pubami, muzykiem na żywo, Trinity College i browarem Guinnessa. Dużo darmowych muzeów, ale ceny jedzenia i piwa są wysokie.",
+  "season_note": "Zimą 3-9 stopni, często deszcz i krótki dzień. Atrakcje w budynkach działają normalnie, pod koniec grudnia bywają krótsze godziny.",
+  "transfer": {"how": "Autobus Aircoach lub Airlink 747 do centrum", "minutes": 35, "price": 8.0, "per": "osoba, w jedną stronę", "source": "https://www.dublintourism.org/dublin-airport-to-city-centre/"},
+  "costs": {
+    "transit_day": {"label": "Leap Visitor Card 24 h (szacunek)", "price": 10.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 3.8, "source": null},
+    "beer": {"label": "pinta piwa w pubie (poza Temple Bar)", "price": 6.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 60.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Centrum i Trinity", "stops": [
+      {"name": "Trinity College i Book of Kells", "what": "Najsłynniejszy rękopis Irlandii i biblioteka Long Room.", "minutes": 90, "price": 26.0, "booking_tip": "Kup bilet online z góry, w weekend kolejki są długie.", "source": "https://www.tcd.ie/visitors/book-of-kells/tickets/"},
+      {"name": "Grafton Street i St Stephen's Green", "what": "Ulica z muzykami ulicznymi i miejski park.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Chester Beatty Library", "what": "Rękopisy i sztuka z całego świata, wstęp bezpłatny.", "minutes": 75, "price": 0, "booking_tip": "W niedzielę otwarte od południa, sprawdź godziny.", "source": null},
+      {"name": "Dublin Castle", "what": "Dawna siedziba władz brytyjskich, zwiedzanie komnat.", "minutes": 60, "price": 8.0, "booking_tip": "Cena szacunkowa.", "source": null},
+      {"name": "Temple Bar wieczorem", "what": "Muzyka na żywo w pubach, ale drogo.", "minutes": 90, "price": 0, "booking_tip": "Piwo bywa po 8-9 EUR, lepsze ceny kilka ulic dalej.", "source": null}
+    ]},
+    {"title": "Dzień 2: Guinness i więzienie", "stops": [
+      {"name": "Kilmainham Gaol", "what": "Więzienie z historią irlandzkiej niepodległości.", "minutes": 90, "price": 8.0, "booking_tip": "Bilety kończą się szybko, rezerwuj z kilkutygodniowym wyprzedzeniem.", "source": null},
+      {"name": "Guinness Storehouse", "what": "Muzeum browaru i widok z Gravity Bar z kuflem w cenie.", "minutes": 120, "price": 30.0, "booking_tip": "Ceny zależą od dnia, od ok. 20 EUR w tygodniu; kup online, bilet na miejscu droższy.", "source": "https://www.guinness-storehouse.com/en/booking"},
+      {"name": "Spacer po Phoenix Park", "what": "Ogromny park miejski z jeleniami, dojazd tramwajem lub autobusem.", "minutes": 60, "price": 0, "booking_tip": "Jeśli czas pozwala, w przeciwnym razie zrezygnuj.", "source": null}
+    ]}
+  ],
+  "food": ["Fish and chips, ok. 14-16 EUR", "Irish stew w pubie, ok. 16-18 EUR", "Pełne irlandzkie śniadanie, ok. 12-15 EUR", "Kanapka z sokiem i kawą w kawiarni na lunch, ok. 10-12 EUR"],
+  "free": ["National Gallery of Ireland", "National Museum of Ireland (archeologia)", "Chester Beatty Library", "St Stephen's Green", "Phoenix Park"],
+  "tips": ["Atrakcje jak Kilmainham Gaol i Book of Kells rezerwuj z wyprzedzeniem.", "Centrum jest zwarte i da się obejść pieszo, komunikacja potrzebna głównie do Guinnessa i Kilmainham.", "Aircoach jedzie całą dobę, Airlink 747 rzadziej w nocy.", "W pubach płaci się przy barze, napiwek nie jest obowiązkowy."],
+  "budget_per_person": {"entries": 72.0, "transit": 20.0, "food": 75.0, "note": "2 dni, bez noclegu i lotów; transit = lokalne bilety, bez lotniska"}
+}

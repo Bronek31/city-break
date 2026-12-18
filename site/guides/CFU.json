@@ -1,0 +1,35 @@
+{
+  "iata": "CFU",
+  "airport_name": "Korfu",
+  "target_city": "Korfu (Kerkyra)",
+  "country": "Grecja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Weneckie miasto na liście UNESCO z fortecami, wąskimi uliczkami i greckimi smakami. Lotnisko jest tuż przy mieście, więc prawie nie tracisz czasu na dojazd.",
+  "season_note": "Najlepiej maj–październik (plaże, kąpiel). W grudniu–marcu stare miasto jest spokojne, ale wieje i pada; część knajp zamknięta.",
+  "transfer": {"how": "Autobus miejski linii 15 z lotniska (ok. 3 km) do centrum, przystanek San Rocco", "minutes": 20, "price": 1.3, "per": "osoba, w jedną stronę", "source": "https://www.airporttransferportal.com/ai/airports/cfu"},
+  "costs": {
+    "transit_day": {"label": "bilet dobowy na autobusy miejskie (centrum na piechotę)", "price": 5.0, "source": "https://visit.corfu.gr/parking-areas-in-corfu-town/corfu-city-bus/"},
+    "coffee": {"label": "freddo espresso w kawiarni", "price": 3.0, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 4.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej tawernie, bez alkoholu", "price": 40.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare miasto", "stops": [
+      {"name": "Spianada i Liston", "what": "Największy plac w Grecji i arkady wzorowane na Rue de Rivoli.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Stara Forteca (Palaio Frourio)", "what": "Wenecka cytadela na cyplu z widokiem na miasto i wybrzeże Albanii.", "minutes": 90, "price": 6.0, "booking_tip": "W zimie godziny krótsze; cena orientacyjna.", "source": "https://travel.coingate.com/travel-guides/greece/corfu/10-top-places-to-visit-in-corfu-greece"},
+      {"name": "Kościół Agios Spyridon", "what": "Kościół z relikwiami świętego opiekuna wyspy, darmowy.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Muzeum Sztuki Azjatyckiej", "what": "Zbiory z Japonii, Chin i Indii w pałacu św. Michała i Jerzego.", "minutes": 60, "price": 6.0, "booking_tip": "Cena orientacyjna, sprawdź godziny: nie czynne w poniedziałki.", "source": null},
+      {"name": "Kampielo i Weneckie uliczki", "what": "Spacer plątaniną uliczek, kolacja w jednej z taweren.", "minutes": 120, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Kanoni i Mon Repos", "stops": [
+      {"name": "Park Mon Repos", "what": "Park i letnia rezydencja Kapodistriasa, darmowy spacer pod cyprysami.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Kanoni i Vlacherna", "what": "Klasyczny widok na klasztor Vlacherna i Wyspę Myszy tuż obok pasa startowego.", "minutes": 75, "price": 0, "booking_tip": "Samoloty lądują nad głowami: dobre miejsce na zdjęcia.", "source": null},
+      {"name": "Achilleion", "what": "Pałac cesarzowej Sisi z ogrodami i widokiem na zatokę (opcja, jeśli starczy czasu).", "minutes": 90, "price": 10.0, "booking_tip": "Źródła podają od 4 do 10 EUR; sprawdź przed wejściem. Dojazd busem ok. 30 min.", "source": null}
+    ]}
+  ],
+  "food": ["Pastitsada (makaron z wołowiną po korfiocku): ok. 11–13 EUR", "Sofrito: ok. 12–14 EUR", "Gyros w pita: ok. 3,5–4 EUR", "Likier kumkwatowy i koktajl ginger beer: 3–4 EUR"],
+  "free": ["Spianada i Liston", "Mon Repos (park)", "Kanoni", "Stare miasto i zachód słońca z murów"],
+  "tips": ["Autobus linii 15 kursuje co 30 min w dzień; ostatnie kursy rozkładowe sprawdź na okres zimowy.", "Bilet kupuj w automacie lub kiosku, u kierowcy jest drożej (ok. 1,70 EUR).", "Zimą muzea zamykają się wcześniej; weź kurtkę przeciwdeszczową.", "Z wyspy do Albanii (Sarandë) jest prom na pół dnia: nie na ten weekend."],
+  "budget_per_person": {"entries": 22.0, "transit": 8.0, "food": 55.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 1,3 EUR w jedną stronę)"}
+}

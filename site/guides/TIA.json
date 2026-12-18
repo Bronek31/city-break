@@ -1,0 +1,140 @@
+{
+  "iata": "TIA",
+  "airport_name": "Tirana",
+  "target_city": "Tirana",
+  "country": "Albania",
+  "currency": "ALL",
+  "checked": "2026-12",
+  "intro": "Kolorowa stolica kontrastów: komunistyczne bunkry, kawiarnie w Blloku i bardzo tanie jedzenie. Mało turystów i duża frajda za małe pieniądze.",
+  "season_note": "Zimą ok. 8-12 st. i deszcz; kolejka na Dajti przy wietrze bywa zamknięta.",
+  "transfer": {
+    "how": "Autobus lotniskowy do centrum Tirany (rejon Skanderbega)",
+    "minutes": 35,
+    "price": 400.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.welcomepickups.com/tirana/airport-to-city/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "jeden przejazd autobusem miejskim (centrum piesze)",
+      "price": 40.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa (espresso) w kawiarni",
+      "price": 150.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 300.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w restauracji, bez alkoholu",
+      "price": 3000.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i bunkry",
+      "stops": [
+        {
+          "name": "Plac Skanderbega",
+          "what": "Główny plac z pomnikiem bohatera narodowego i kolorowymi budynkami.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Meczet Et'hem Beja",
+          "what": "Zabytkowy meczet z freskami; wejście bezpłatne, zakryj ramiona.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Wieża zegarowa",
+          "what": "Wejście na górę z widokiem na plac.",
+          "minutes": 20,
+          "price": 300.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Narodowe Muzeum Historii",
+          "what": "Mozaika na fasadzie i wystawa o dziejach Albanii.",
+          "minutes": 75,
+          "price": 500.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Bunk'Art 1",
+          "what": "Schron Envera Hodży zamieniony w muzeum komunizmu, kilka km od centrum.",
+          "minutes": 120,
+          "price": 800.0,
+          "booking_tip": "Autobus lub taxi z centrum",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Dajti i Blloku",
+      "stops": [
+        {
+          "name": "Dajti Ekspres",
+          "what": "Kolejka linowa na górę ponad Tiraną; widoki na miasto i góry.",
+          "minutes": 150,
+          "price": 2500.0,
+          "booking_tip": "Kursy zależą od wiatru, sprawdź przed wyjazdem",
+          "source": null
+        },
+        {
+          "name": "Blloku",
+          "what": "Dawna dzielnica elit z kawiarniami i barami.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Piramida Tirany",
+          "what": "Dawne muzeum Hodży, dziś otwarta przestrzeń.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Tavë kosi (jagnięcina z jogurtem) ok. 800-1200 ALL",
+    "Byrek na śniadanie ok. 150-200 ALL",
+    "Rakija w barze ok. 250 ALL",
+    "Fërgesë ok. 700-900 ALL"
+  ],
+  "free": [
+    "Plac Skanderbega",
+    "Piramida",
+    "Wielki Park Tirany",
+    "Blloku",
+    "Meczet Et'hem Beja"
+  ],
+  "tips": [
+    "Płatności głównie gotówką w lekach; wiele miejsc przyjmuje euro, ale po gorszym kursie.",
+    "Taksówka z lotniska ok. 2200 ALL (ok. 22 EUR); ustal cenę przed jazdą.",
+    "Bunk'Art 1 jest poza centrum, wlicz transport.",
+    "Ceny wejść są szacunkowe; sprawdź przy wejściu."
+  ],
+  "budget_per_person": {
+    "entries": 4100.0,
+    "transit": 80.0,
+    "food": 5700.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

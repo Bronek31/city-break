@@ -1,0 +1,34 @@
+{
+  "iata": "AAR",
+  "airport_name": "Aarhus",
+  "target_city": "Aarhus",
+  "country": "Dania",
+  "currency": "DKK",
+  "checked": "2026-12",
+  "intro": "Drugie miasto Danii: studencka, portowa, z świetnym muzeum sztuki i skansenem starego miasta. Spokojny, designerski klimat, wszystko w zasięgu spaceru.",
+  "season_note": "Najlepiej maj–wrzesień (plaże miejskie, ogródki, Moesgaard). Zimą jest ciemno i zimno, ale muzea i kawiarnie robią robotę.",
+  "transfer": {"how": "Autobus 925X (Aarhus Airport – Aarhus C), lotnisko leży ok. 40 km od miasta", "minutes": 50, "price": 128.0, "per": "osoba, w jedną stronę", "source": "https://midttrafik.dk/koreplaner/lufthavnsbusser/aarhus-airport"},
+  "costs": {
+    "transit_day": {"label": "2 przejazdy autobusem/tramwajem miejskim (brak taniego biletu dobowego, miasto głównie na piechotę)", "price": 48.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 42.0, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 62.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 500.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare miasto i skansen", "stops": [
+      {"name": "Aarhus Domkirke i Latinerkvarteret", "what": "Najdłuższa katedra w Danii i uliczki Dzielnicy Łacińskiej ze sklepikami i kawiarniami.", "minutes": 75, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Den Gamle By", "what": "Skansen z odtworzonym duńskim miastem z XVI–XX w., wejścia do domów i warsztatów.", "minutes": 150, "price": 195.0, "booking_tip": "Bilet online bywa tańszy; cena orientacyjna, sprawdź przed wyjazdem.", "source": null},
+      {"name": "Ogród Botaniczny (Botanisk Have)", "what": "Darmowy park i szklarnie obok Den Gamle By, dobre na odpoczynek.", "minutes": 40, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Åboulevarden", "what": "Promenada nad rzeką z barami; dobre miejsce na kolację.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Sztuka i nabrzeże", "stops": [
+      {"name": "ARoS Aarhus Kunstmuseum", "what": "Duże muzeum sztuki z tęczową kładką Your Rainbow Panorama na dachu.", "minutes": 150, "price": 200.0, "booking_tip": "Zniżka dla osób do 31 lat i studentów (ok. 150 DKK) po okazaniu legitymacji.", "source": "https://aros.dk/en/visit/opening-hours-and-prices"},
+      {"name": "Dokk1 i nabrzeże", "what": "Nowoczesna biblioteka i port; darmowy widok na wodę i Aarhus Ø.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Aarhus Ø i Isbjerget", "what": "Nowa dzielnica portowa z architekturą Isbjerget i miejskimi basenami w porcie.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": ["Smørrebrød na lunch: ok. 100–140 DKK za kanapkę", "Hot dog z budki (pølse): ok. 40–50 DKK", "Ciastko z cynamonem (kanelsnegl) w piekarni: ok. 35 DKK", "Aarhus Street Food (hala): dania ok. 100–150 DKK"],
+  "free": ["Katedra Aarhus Domkirke (wstęp wolny, datki mile widziane)", "Dzielnica Łacińska i Åboulevarden", "Ogród Botaniczny", "Dokk1 i spacer po porcie", "Plaża Bellevue/Moesgaard Strand (latem)"],
+  "tips": ["Moesgaard Museum (archeologia, człowiek z Grauballe) kosztuje ok. 195 DKK i leży 10 km od centrum: autobus 18; wymaga pół dnia, więc zwykle wybierz ARoS albo Moesgaard.", "Lotnisko jest daleko, a 925X kursuje dostosowany do lotów; sprawdź godziny odjazdu zanim zarezerwujesz powrót.", "Aarhus Card (od ok. 299 DKK za 24 h) opłaca się tylko, jeśli zrobisz 3+ płatne atrakcje; cenę sprawdź u visitaarhus.com.", "W Danii płaci się kartą wszędzie; gotówka jest rzadkością.", "Niedziela: część sklepów zamknięta lub krócej czynna, muzea otwarte."],
+  "budget_per_person": {"entries": 395.0, "transit": 48.0, "food": 750.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (128 DKK w jedną stronę)"}
+}

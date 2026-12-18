@@ -1,0 +1,216 @@
+"""Find weekend city breaks from home and write site/trips.json.
+
+Usage: uv run python -m citybreak.run [--weeks N]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import statistics
+import sys
+import tomllib
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+import requests
+
+from . import extras, ryanair
+from .costs import access_options, hours_on_site, nights
+from .windows import Window, free_windows
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "site" / "trips.json"
+GUIDES = ROOT / "site" / "guides"
+
+
+def load_transfers(pln: dict) -> dict:
+    """IATA -> airport-to-centre transfer from the city guides, in PLN per person one way."""
+    out = {}
+    for f in sorted(GUIDES.glob("*.json")):
+        try:
+            g = json.loads(f.read_text(encoding="utf-8"))
+            tr = g["transfer"]
+            rate = pln.get(g["currency"])
+            if rate is None or tr.get("price") is None:
+                continue
+            out[g["iata"]] = {"pln": round(tr["price"] * rate, 2), "minutes": tr.get("minutes") or 0,
+                              "target_city": g.get("target_city"), "how": tr.get("how")}
+        except (ValueError, KeyError, TypeError) as e:
+            print(f"guide {f.name} skipped: {e}")
+    return out
+
+
+def load_config() -> dict:
+    with open(ROOT / "config.toml", "rb") as f:
+        return tomllib.load(f)
+
+
+def fetch_window(origin: str, ap_cfg: dict, cfg: dict, w: Window,
+                 s: requests.Session, errors: list[str]) -> list[ryanair.Fare]:
+    """Query Ryanair for one airport and one free-time window."""
+    fastest = min(m["minutes"] for k, m in ap_cfg.items() if isinstance(m, dict) and "minutes" in m)
+    earliest_dep = w.leave_home + timedelta(minutes=fastest + cfg["airport_buffer"]["before_departure_min"])
+    kw = dict(currency=cfg["search"]["currency"], adults=cfg["search"]["adults"],
+              session=s, errors=errors)
+    min_hours = cfg["pearl"]["min_hours_on_site"]
+    fares: list[ryanair.Fare] = []
+    # The API returns only the cheapest round trip per destination, so ask for every
+    # (outbound day, return day) pair separately - otherwise a cheap one-night trip hides
+    # a better Fri->Sun one. Pairs that cannot give min_hours on site are skipped.
+    for out_day in pair_days(earliest_dep, w):
+        t_from = earliest_dep.time() if out_day == earliest_dep.date() else datetime.min.time()
+        for in_day in pair_days(earliest_dep, w, after=out_day):
+            span = datetime.combine(in_day, datetime.max.time()) - datetime.combine(out_day, t_from)
+            if span < timedelta(hours=min_hours):
+                continue
+            try:
+                fares += ryanair.round_trips(origin, out_day, out_day, in_day, in_day,
+                                             out_time_from=t_from.strftime("%H:%M"), **kw)
+            except (requests.RequestException, ValueError) as e:  # one bad call, keep the rest
+                errors.append(f"{origin} {out_day}->{in_day}: {e}")
+    return fares
+
+
+def pair_days(earliest_dep: datetime, w: Window, after: date | None = None) -> list[date]:
+    """Outbound days (earliest departure day .. day before the last free day) or,
+    with `after`, return days (after+1 .. last free day)."""
+    if after is None:
+        d, last = earliest_dep.date(), w.last_free - timedelta(days=1)
+    else:
+        d, last = after + timedelta(days=1), w.last_free
+    days = []
+    while d <= last:
+        days.append(d)
+        d += timedelta(days=1)
+    return days
+
+
+def build_trip(f: ryanair.Fare, ap_cfg: dict, cfg: dict, w: Window,
+               transfers: dict | None = None) -> dict | None:
+    adults = cfg["search"]["adults"]
+    feasible = [a for a in access_options(ap_cfg, cfg, f.out_dep, f.in_arr, adults)
+                if a.leave_home >= w.leave_home and a.back_home <= w.back_home]
+    if not feasible:
+        return None
+    acc = min(feasible, key=lambda a: a.cost_per_person)
+    n = nights(f.out_arr, f.in_dep)
+    pp = round(f.price / adults, 2)  # Ryanair returns the total for all passengers
+    tr = (transfers or {}).get(f.dest)
+    tr_pp = round(2 * tr["pln"], 2) if tr else 0.0           # there and back
+    tr_h = 2 * tr["minutes"] / 60 if tr else 0.0
+    return {
+        "id": f"{f.origin}-{f.dest}-{f.out_dep:%Y%m%d%H%M}-{f.in_dep:%Y%m%d%H%M}",
+        "carrier": f.carrier, "origin": f.origin, "origin_name": ap_cfg["name"],
+        "dest": f.dest, "city": f.city, "country": f.country,
+        "out_dep": f.out_dep.isoformat(), "out_arr": f.out_arr.isoformat(),
+        "in_dep": f.in_dep.isoformat(), "in_arr": f.in_arr.isoformat(),
+        "flights": list(f.flights),
+        "price_flights": pp,                       # per person
+        "scanned_for": adults,
+        "access": [{"mode": a.mode, "fixed": a.fixed, "per_person": a.per_person,
+                    "detail": a.detail, "leave_home": a.leave_home.isoformat(),
+                    "back_home": a.back_home.isoformat()} for a in feasible],
+        "access_mode": acc.mode, "access_cost": acc.cost_per_person, "access_detail": acc.detail,
+        "leave_home": acc.leave_home.isoformat(), "back_home": acc.back_home.isoformat(),
+        "transfer": ({"pp": tr_pp, "minutes": tr["minutes"], "how": tr["how"],
+                      "target_city": tr["target_city"]} if tr else None),
+        "total": round(pp + acc.cost_per_person + tr_pp, 2),  # per person, for `adults` travellers
+        "nights": n, "hours_on_site": round(hours_on_site(f.out_arr, f.in_dep) - tr_h, 1),
+        "window": {"from": w.first_free.isoformat(), "to": w.last_free.isoformat(),
+                   "long": w.is_long, "holidays": list(w.holiday_names)},
+        "check_in": (f.out_arr - timedelta(hours=5)).date().isoformat() if n else None,
+        "check_out": f.in_dep.date().isoformat() if n else None,
+    }
+
+
+def mark_pearls(trips: list[dict], cfg: dict) -> None:
+    p = cfg["pearl"]
+    # "Usual price" compares flight prices only: getting to KRK costs more than to KTW,
+    # and mixing that in would make KTW look cheap and KRK never a pearl.
+    by_dest: dict[str, list[float]] = {}
+    for t in trips:
+        by_dest.setdefault(t["dest"], []).append(t["price_flights"])
+    for t in trips:
+        med = statistics.median(by_dest[t["dest"]])
+        t["median_flights"] = round(med, 2)
+        t["median_n"] = len(by_dest[t["dest"]])
+        t["vs_median"] = round(t["price_flights"] / med, 2) if med else 1.0
+        reasons = []
+        if t["total"] > p["max_total_pln"]:
+            reasons.append("za drogo")
+        if t["hours_on_site"] < p["min_hours_on_site"]:
+            reasons.append("za krótko na miejscu")
+        if len(by_dest[t["dest"]]) >= 3 and t["vs_median"] > p["max_vs_median"]:
+            reasons.append("zwykła cena")
+        t["pearl"] = not reasons
+        t["not_pearl_because"] = reasons
+
+
+def dedupe(trips: list[dict]) -> list[dict]:
+    seen: dict[str, dict] = {}
+    for t in trips:
+        if t["id"] not in seen or t["total"] < seen[t["id"]]["total"]:
+            seen[t["id"]] = t
+    return list(seen.values())
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--weeks", type=int)
+    args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    cfg = load_config()
+    weeks = args.weeks or cfg["search"]["weeks_ahead"]
+    windows = free_windows(date.today(), weeks, cfg["work"]["start"], cfg["work"]["end"],
+                           now=datetime.now(), back_home_by=cfg["work"].get("back_home_by"))
+    s = requests.Session()
+    trips, errors = [], []
+    try:
+        fx = extras.rates(s)
+    except (requests.RequestException, ValueError, KeyError) as e:
+        fx = {"date": None, "pln": {"PLN": 1.0}}
+        errors.append(f"NBP rates: {e}")
+    try:
+        airports = extras.airports(cfg["airports"], s)
+    except (requests.RequestException, ValueError, KeyError) as e:
+        airports = {}
+        errors.append(f"routes: {e}")
+    transfers = load_transfers(fx["pln"])
+    print(f"{len(airports)} destinations, {len(transfers)} guides with transfer data")
+    for w in windows:
+        for origin, ap_cfg in cfg["airports"].items():
+            try:
+                fares = fetch_window(origin, ap_cfg, cfg, w, s, errors)
+            except (requests.RequestException, ValueError) as e:
+                errors.append(f"{origin} {w.first_free}: {e}")
+                continue
+            for f in fares:
+                t = build_trip(f, ap_cfg, cfg, w, transfers)
+                if t:
+                    trips.append(t)
+        print(f"{w.first_free}..{w.last_free}: {len(trips)} trips so far")
+    trips = dedupe(trips)
+    mark_pearls(trips, cfg)
+    trips.sort(key=lambda t: t["total"])
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(json.dumps({
+        "generated_at": datetime.now().isoformat(timespec="minutes"),
+        "windows": [{"from": w.first_free.isoformat(), "to": w.last_free.isoformat(),
+                     "long": w.is_long, "holidays": list(w.holiday_names)} for w in windows],
+        "errors": errors,
+        "scanned_for": cfg["search"]["adults"],
+        "pearl_rules": cfg["pearl"],
+        "rates": fx,
+        "origins": extras.origin_coords(),
+        "airports": airports,
+        "trips": trips,
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    pearls = [t for t in trips if t["pearl"]]
+    print(f"\n{len(trips)} trips, {len(pearls)} pearls, {len(errors)} errors -> {OUT}")
+    for t in pearls[:10]:
+        print(f"  {t['total']:>7.0f} zł  {t['city']:<14} {t['out_dep'][:16]} -> {t['in_dep'][:16]}"
+              f"  z {t['origin']} ({t['access_mode']})  {t['hours_on_site']}h")
+
+
+if __name__ == "__main__":
+    main()

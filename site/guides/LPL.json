@@ -1,0 +1,139 @@
+{
+  "iata": "LPL",
+  "airport_name": "Liverpool John Lennon",
+  "target_city": "Liverpool",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Miasto Beatlesów, doków i darmowych muzeów; ma dobre pub-y i wielkie portowe klimaty.",
+  "season_note": "Zimą ok. 3-8 °C, wietrznie i mokro; atrakcje wewnątrz muzeów to dobry wybór.",
+  "transfer": {
+    "how": "Autobus Arriva 86A z lotniska do Liverpool ONE",
+    "minutes": 35,
+    "price": 2.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://liverpoolairport.com/transport/bus"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "limit dzienny na autobusy (Arriva)",
+      "price": 5.6,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l (pint) w pubie",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 44.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Doki i Beatlesi",
+      "stops": [
+        {
+          "name": "Royal Albert Dock",
+          "what": "Ceglane doki z kawiarniami i muzeami.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "The Beatles Story",
+          "what": "Muzeum o Beatlesach w dokach.",
+          "minutes": 100,
+          "price": 22.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Museum of Liverpool",
+          "what": "Historia miasta, darmowe.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Pier Head i Three Graces",
+          "what": "Trzy zabytkowe budynki, spacer promenadą.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Cavern Club i Mathew Street",
+          "what": "Klub, w którym grali Beatlesi, wieczorem muzyka na żywo.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Katedry i Mersey",
+      "stops": [
+        {
+          "name": "Liverpool Cathedral",
+          "what": "Największa katedra Anglii; wieża widokowa płatna.",
+          "minutes": 75,
+          "price": 7.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Chinatown i Bold Street",
+          "what": "Dzielnica z jedzeniem i kawiarniami.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Prom Mersey Ferry",
+          "what": "Rejs po rzece z komentarzem.",
+          "minutes": 50,
+          "price": 12.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Scouse – tradycyjny gulasz ok. 10 £",
+    "Fish and chips ok. 11 £",
+    "Brunch na Bold St ok. 10 £",
+    "Piwo w pubie przy Mathew Street ok. 5 £"
+  ],
+  "free": [
+    "Museum of Liverpool",
+    "Walker Art Gallery",
+    "Royal Albert Dock",
+    "Muzeum Morza (zewnątrz)"
+  ],
+  "tips": [
+    "Zmniejszona częstotliwość 86A (ok. co 10 min) od lipca 2026.",
+    "Bilety limit dzienny działa przy płatności zbliżeniowej.",
+    "Mecz Liverpoolu – hotele drożeją; sprawdź terminarz.",
+    "Niedziela – wiele sklepów krócej."
+  ],
+  "budget_per_person": {
+    "entries": 41.0,
+    "transit": 11.2,
+    "food": 60.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

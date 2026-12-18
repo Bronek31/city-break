@@ -1,0 +1,141 @@
+{
+  "iata": "MLA",
+  "airport_name": "Malta",
+  "target_city": "Valletta",
+  "country": "Malta",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Valletta to miasto-forteca Joannitów z barokową katedrą i widokami na Wielki Port; zmieści się w 2 dni. Zimą łagodnie i mniej tłoczno.",
+  "season_note": "Zimą 12-17 °C, możliwy deszcz i wiatr; morze zimne, ale zwiedzanie wygodne.",
+  "transfer": {
+    "how": "Autobus X4 / TD4 z lotniska do Valletty",
+    "minutes": 25,
+    "price": 2.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.publictransport.com.mt/fares-and-tickets/"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "2 przejazdy autobusem w ciągu dnia (zimowa taryfa ok. 2 € za przejazd)",
+      "price": 4.0,
+      "source": "https://www.publictransport.com.mt/fares-and-tickets/"
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.8,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 2.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Valletta",
+      "stops": [
+        {
+          "name": "City Gate i Republic Street",
+          "what": "Główna ulica miasta z Pałacem Wielkiego Mistrza.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "St John's Co-Cathedral",
+          "what": "Barokowa katedra z Caravaggiem „Ścięcie Jana Chrzciciela”.",
+          "minutes": 75,
+          "price": 15.0,
+          "booking_tip": "Cena orientacyjna; bilet z audioprzewodnikiem.",
+          "source": null
+        },
+        {
+          "name": "Grand Master's Palace (State Rooms)",
+          "what": "Komnaty Wielkiego Mistrza z arrasami.",
+          "minutes": 60,
+          "price": 10.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Upper Barrakka Gardens",
+          "what": "Taras z widokiem na Trzy Miasta i południowa salwa z baterii.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": "Winda w dół do portu ok. 1 €.",
+          "source": null
+        },
+        {
+          "name": "Fort St Elmo i National War Museum",
+          "what": "Fort strzegący wejścia do portu i muzeum wojny.",
+          "minutes": 90,
+          "price": 10.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Trzy Miasta",
+      "stops": [
+        {
+          "name": "Prom do Birgu (Trzy Miasta)",
+          "what": "Łódka dgħajsa lub prom z Valletty; Birgu ma urokliwe uliczki.",
+          "minutes": 90,
+          "price": 3.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Fort St Angelo",
+          "what": "Joannicka forteca w Birgu.",
+          "minutes": 60,
+          "price": 10.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Strait Street i lunch",
+          "what": "Wąska ulica z barami i kawiarniami w Valletcie.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Pastizzi (ciastka z ricottą lub groszkiem), ok. 0,5-0,8 €",
+    "Fenek (królik) w winie, ok. 14-16 €",
+    "Ftira (maltański chleb z tuńczykiem), ok. 4-6 €",
+    "Kinnie (lokalny napój), ok. 1,5 €"
+  ],
+  "free": [
+    "Upper Barrakka Gardens",
+    "Lower Barrakka Gardens",
+    "Valletta Waterfront",
+    "Dziedziniec Pałacu Wielkiego Mistrza",
+    "Spacer po murach"
+  ],
+  "tips": [
+    "Zimą bilety autobusowe są tańsze (2 € vs 2,50 € latem) - sprawdź taryfę.",
+    "Heritage Malta oferuje bilety łączone na kilka obiektów.",
+    "W niedzielę część sklepów jest zamknięta.",
+    "Taxi z lotniska ok. 17-22 € - dla dwóch osób niewiele drożej niż autobus.",
+    "Ceny wstępu do obiektów szacunkowe - sprawdź przed wyjazdem."
+  ],
+  "budget_per_person": {
+    "entries": 48.0,
+    "transit": 6.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; St John's, Pałac, Fort St Elmo, Fort St Angelo"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "iata": "LPA",
+  "airport_name": "Gran Canaria",
+  "target_city": "Las Palmas",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Las Palmas łączy kolonialną Vegueta, plażę Las Canteras i luźny klimat; z lotniska to ok. 30 min autobusem. Zimą ok. 20-23 °C.",
+  "season_note": "Zimą zwykle 19-23 °C i słońce; woda ok. 20 °C, plaża jak najbardziej do spacerów, czasem do kąpieli.",
+  "transfer": {
+    "how": "Autobus Global linia 60 z lotniska do San Telmo / Santa Catalina",
+    "minutes": 30,
+    "price": 2.3,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.alsa.com/en/airports/gran-canaria"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "kilka przejazdów Guaguas Municipales (brak biletu dobowego; ok. 4 przejazdy)",
+      "price": 5.6,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.5,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 3.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Vegueta i plaża",
+      "stops": [
+        {
+          "name": "Plaza de Santa Ana i Katedra",
+          "what": "Kolonialny plac z katedrą; wejście na wieżę z widokiem.",
+          "minutes": 60,
+          "price": 3.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Casa de Colón",
+          "what": "Muzeum w domu gubernatora związane z Kolumbem.",
+          "minutes": 60,
+          "price": 4.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Mercado de Vegueta",
+          "what": "Targ z lokalnymi serami i owocami.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Calle Triana",
+          "what": "Deptak handlowy do Parque San Telmo.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Plaża Las Canteras",
+          "what": "Długa miejska plaża i zachód słońca na promenadzie.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Pueblo Canario i port",
+      "stops": [
+        {
+          "name": "Parque Doramas i Pueblo Canario",
+          "what": "Wioska w stylu kanaryjskim, wejście darmowe.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Museo Canario",
+          "what": "Archeologia i mumie Guanczów.",
+          "minutes": 60,
+          "price": 5.0,
+          "booking_tip": "Cena orientacyjna.",
+          "source": null
+        },
+        {
+          "name": "Castillo de la Luz",
+          "what": "Fort przy wejściu do portu.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Las Canteras - lunch",
+          "what": "Powrót nad ocean i lunch z widokiem.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Papas arrugadas con mojo (pomarszczone ziemniaki z ostrym sosem), ok. 5-7 €",
+    "Ropa vieja canaria, ok. 10-12 €",
+    "Świeża ryba na Las Canteras, ok. 15-20 €",
+    "Barraquito (kawa w warstwach), ok. 2,5 €"
+  ],
+  "free": [
+    "Plaża Las Canteras i promenada",
+    "Parque Doramas",
+    "Pueblo Canario",
+    "Plaza Santa Ana (z zewnątrz)",
+    "Calle Triana"
+  ],
+  "tips": [
+    "Autobus 60 jedzie co ok. 30 min, bilet kupisz u kierowcy.",
+    "Vegueta i Triana są piesze; do Las Canteras ok. 30 min pieszo lub autobusem.",
+    "Przejazdy Guaguas Municipales ok. 1,4 € - zwykle bilet dobowy nie jest potrzebny.",
+    "Rano chłodniej, weź lekką kurtkę.",
+    "Ceny muzeów szacunkowe - sprawdź przed wyjazdem."
+  ],
+  "budget_per_person": {
+    "entries": 12.0,
+    "transit": 8.0,
+    "food": 60.0,
+    "note": "2 dni, bez noclegu i lotów"
+  }
+}

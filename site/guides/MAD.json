@@ -1,0 +1,35 @@
+{
+  "iata": "MAD",
+  "airport_name": "Madryt",
+  "target_city": "Madryt",
+  "country": "Hiszpania",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Stolica z wielkimi muzeami, parkiem Retiro i wieczornym życiem na tapas. Niedzielny targ El Rastro to dobry początek ostatniego dnia.",
+  "season_note": "Zimą 3-12 stopni, słonecznie i sucho, ale chłodno rano i wieczorem. Wiele muzeów ma darmowe godziny.",
+  "transfer": {"how": "Metro linii 8 z lotniska do Nuevos Ministerios, potem przesiadka", "minutes": 35, "price": 5.0, "per": "osoba, w jedną stronę", "source": "https://www.metromadrid.es/en/viaja-en-metro/titulos-y-tarifas/aeropuerto"},
+  "costs": {
+    "transit_day": {"label": "Abono Turístico 1 dzień, strefa A (źródła podają 8,40-10 EUR)", "price": 8.4, "source": "https://crtm.es/billetes-y-tarifas/billetes-y-abonos/metro?idPestana=3&lang=en"},
+    "coffee": {"label": "kawa przy barze", "price": 1.8, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 4.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 45.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Stare miasto i pałac", "stops": [
+      {"name": "Puerta del Sol i Plaza Mayor", "what": "Centralne place Madrytu, kilka minut od siebie.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Palacio Real", "what": "Oficjalna rezydencja królewska, sale tronowe i zbrojownia.", "minutes": 90, "price": 14.0, "booking_tip": "Cena szacunkowa; bilet kup online, w środy dla obywateli UE bywa taniej.", "source": null},
+      {"name": "Mercado de San Miguel", "what": "Targ z tapas i pinchos, drogi ale klimatyczny.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Templo de Debod", "what": "Egipska świątynia z widokiem na zachód słońca.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Gran Vía wieczorem", "what": "Główna aleja z teatrami i neonami.", "minutes": 60, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Targ, Prado i Retiro", "stops": [
+      {"name": "El Rastro", "what": "Niedzielny targ staroci i rzeczy używanych w La Latina.", "minutes": 75, "price": 0, "booking_tip": "Działa do ok. 15:00, uważaj na kieszonkowców.", "source": null},
+      {"name": "Museo del Prado", "what": "Velázquez, Goya i inni mistrzowie hiszpańscy.", "minutes": 120, "price": 15.0, "booking_tip": "Wstęp bezpłatny w wybrane godziny wieczorne, sprawdź; bilet online oszczędza kolejki.", "source": "https://lamaletainquieta.com/museo-del-prado/"},
+      {"name": "Park Retiro", "what": "Jezioro, Pałac Kryształowy i spokojne aleje.", "minutes": 75, "price": 0, "booking_tip": null, "source": null}
+    ]}
+  ],
+  "food": ["Bocadillo de calamares, ok. 5-7 EUR", "Churros z czekoladą, ok. 5-6 EUR", "Tortilla de patatas, ok. 3-4 EUR za pincho", "Menú del día w tygodniu, ok. 13-16 EUR (w weekend rzadko)"],
+  "free": ["Park Retiro", "Templo de Debod", "Plaza Mayor", "El Rastro", "Wybrane godziny w Prado i Reina Sofía"],
+  "tips": ["Dodatek za lotnisko to 3 EUR, nie obowiązuje przy niektórych biletach turystycznych, sprawdź przed zakupem.", "Madryt jest dobrze zwiedzalny pieszo, bilet dobowy bywa niepotrzebny.", "Kolacje zaczynają się późno, ok. 21:00.", "Uważaj na kieszonkowców na Puerta del Sol i w metrze."],
+  "budget_per_person": {"entries": 29.0, "transit": 10.0, "food": 55.0, "note": "2 dni, bez noclegu i lotów"}
+}

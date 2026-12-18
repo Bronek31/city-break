@@ -1,0 +1,148 @@
+{
+  "iata": "BLQ",
+  "airport_name": "Bolonia-Guglielmo Marconi",
+  "target_city": "Bolonia",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Miasto portyków, wież i kuchni uważanej za najlepszą we Włoszech. Studenckie, żywe i mniej turystyczne niż Florencja.",
+  "season_note": "Zimą mgliście i chłodno, ale portyki chronią przed deszczem.",
+  "transfer": {
+    "how": "Autobus Aerobus BLQ na dworzec Bologna Centrale (alternatywa: kolejka Marconi Express, 7 min, ok. 9,20 EUR)",
+    "minutes": 25,
+    "price": 6.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet na komunikację (centrum jest piesze; bilet 24 h ok. 6 EUR)",
+      "price": 6.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa przy barze",
+      "price": 1.4,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w trattorii, bez alkoholu",
+      "price": 50.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum i wieże",
+      "stops": [
+        {
+          "name": "Piazza Maggiore i bazylika San Petronio",
+          "what": "Główny plac, wnętrze ogromnej bazyliki (wejście bezpłatne) i fontanna Neptuna.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Quadrilatero",
+          "what": "Uliczki ze straganami i sklepami z mortadelą, parmezanem i makaronem; lunch na stojąco.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Archiginnasio i Teatro Anatomico",
+          "what": "Dawny uniwersytet z drewnianym teatrem anatomicznym z 1637 r.",
+          "minutes": 40,
+          "price": 3.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Due Torri (wieża Asinelli)",
+          "what": "Wejście na 97 m, widok na czerwone dachy; schodów jest 498.",
+          "minutes": 45,
+          "price": 5.0,
+          "booking_tip": "Rezerwacja online obowiązkowa, wejścia na konkretną godzinę",
+          "source": null
+        },
+        {
+          "name": "Santo Stefano",
+          "what": "Zespół siedmiu połączonych kościołów, spokojny i nastrojowy.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Portyk i wzgórze",
+      "stops": [
+        {
+          "name": "Portyk do Madonna di San Luca",
+          "what": "Najdłuższy portyk świata (3,8 km, 666 łuków) prowadzący na wzgórze; spacer pod górę ok. 60 min.",
+          "minutes": 120,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Santuarium Madonna di San Luca",
+          "what": "Widok na miasto i Apeniny; kościół na szczycie.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Via Zamboni i dzielnica uniwersytecka",
+          "what": "Studenckie uliczki, księgarnie i street art.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Mercato delle Erbe",
+          "what": "Hala targowa z jedzeniem; dobry lunch przed powrotem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Tagliatelle al ragù (nie spaghetti bolognese!) ok. 10-12 EUR",
+    "Tortellini in brodo ok. 10-12 EUR",
+    "Kanapka z mortadelą ok. 5-7 EUR",
+    "Piadina ok. 4-6 EUR"
+  ],
+  "free": [
+    "Piazza Maggiore, San Petronio",
+    "Portyk di San Luca",
+    "Santo Stefano",
+    "Okienko na kanał przy Via Piella",
+    "Giardini Margherita"
+  ],
+  "tips": [
+    "Wieża Asinelli: rezerwuj online z kilkudniowym wyprzedzeniem.",
+    "Aerobus: sprawdź godziny, ostatnie kursy po północy są ograniczone.",
+    "Część knajp zamyka się w niedzielę wieczorem lub w poniedziałek.",
+    "Podczas targów (Fiera) ceny noclegów skaczą."
+  ],
+  "budget_per_person": {
+    "entries": 8.0,
+    "transit": 12.0,
+    "food": 92.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

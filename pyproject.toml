@@ -1,0 +1,19 @@
+[project]
+name = "city-break"
+version = "0.1.0"
+description = "Weekend city breaks from Katowice: cheap direct flights, door-to-door cost"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "holidays>=0.111",
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

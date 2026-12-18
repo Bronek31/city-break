@@ -1,0 +1,145 @@
+{
+  "iata": "TPS",
+  "airport_name": "Trapani-Birgi",
+  "target_city": "Trapani",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Sycylijskie miasto między morzem a solniskami, z dojazdem kolejką linową do Erice. Dobre miejsce na krótki wypad.",
+  "season_note": "Kwiecień–czerwiec i wrzesień–październik; lato gorące i tłoczne, zima spokojna i bez plaży.",
+  "transfer": {
+    "how": "Autobus lotniskowy do centrum Trapani (ok. 15 km)",
+    "minutes": 25,
+    "price": 5.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dobowy: brak, bilet na autobus miejski ok. 1,2 EUR",
+      "price": 1.2,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Trapani i Erice",
+      "stops": [
+        {
+          "name": "Stare Miasto Trapani",
+          "what": "Barokowe kościoły, Corso Vittorio Emanuele i port.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katedra św. Wawrzyńca",
+          "what": "Barokowa katedra.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Funivia do Erice",
+          "what": "Kolejka linowa z widokiem na morze.",
+          "minutes": 25,
+          "price": 12,
+          "booking_tip": "Bilet powrotny, sprawdź godziny i wiatr.",
+          "source": null
+        },
+        {
+          "name": "Erice",
+          "what": "Średniowieczne miasteczko na górze, zamek Wenus.",
+          "minutes": 120,
+          "price": 5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Zachód słońca nad solniskami",
+          "what": "Powrót do Trapani i spacer.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Solniska i Mozia",
+      "stops": [
+        {
+          "name": "Saline di Nubia",
+          "what": "Solniska i muzeum soli.",
+          "minutes": 60,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Muzeum Soli",
+          "what": "Mała wystawa przy młynie.",
+          "minutes": 30,
+          "price": 3,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Lungomare Trapani",
+          "what": "Promenada nad morzem.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Obiad i powrót na lotnisko",
+          "what": "Kuskus rybny na pożegnanie.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Kuskus rybny – ok. 12 EUR",
+    "Pesto trapanese – ok. 9 EUR",
+    "Arancini – ok. 3 EUR",
+    "Cannoli – ok. 3 EUR"
+  ],
+  "free": [
+    "Stare Miasto",
+    "Solniska",
+    "Promenada"
+  ],
+  "tips": [
+    "Lotnisko Birgi jest dalej, planuj zapas czasu na dojazd.",
+    "Wiatr potrafi zatrzymać kolejkę do Erice.",
+    "Bilet na autobus kup w kiosku."
+  ],
+  "budget_per_person": {
+    "entries": 23,
+    "transit": 6,
+    "food": 55,
+    "note": "2 dni, bez noclegu i lotów; ceny orientacyjne; ceny wejść szacunkowe"
+  }
+}

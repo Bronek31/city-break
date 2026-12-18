@@ -1,0 +1,147 @@
+{
+  "iata": "PEG",
+  "airport_name": "Perugia (Sant'Egidio)",
+  "target_city": "Perugia",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Wzgórzowe miasto średniowieczne w sercu Umbrii: Corso Vannucci, Fontanna Maggiore, podziemne Rocca Paolina i czekolada Perugina. Blisko do Asyżu pociągiem.",
+  "season_note": "Cały rok; wiosna (kwiecień-czerwiec) i wczesna jesień najlepsze. Lipiec: festiwal Umbria Jazz (tłok, drożej). Zimą mgła i chłód, ale mniej turystów; jesienią festiwal Eurochocolate (październik).",
+  "transfer": {
+    "how": "Autobus lotniskowy do Perugia (Piazza Partigiani lub Fontivegge)",
+    "minutes": 25,
+    "price": 6.0,
+    "per": "osoba, w jedną stronę",
+    "source": null
+  },
+  "costs": {
+    "transit_day": {
+      "label": "brak biletu dobowego; Minimetro Perugii kosztuje ok. 1,5 EUR, centrum zwiedza się pieszo",
+      "price": null,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa w barze",
+      "price": 1.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centro storico",
+      "stops": [
+        {
+          "name": "Piazza IV Novembre i Fontanna Maggiore",
+          "what": "Główny plac z Fontanną Maggiore, katedrą San Lorenzo i Palazzo dei Priori.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Galleria Nazionale dell'Umbria",
+          "what": "Najlepsza kolekcja sztuki umbryjskiej (Perugino, Fra Angelico) w Palazzo dei Priori.",
+          "minutes": 90,
+          "price": 8.0,
+          "booking_tip": "Zamknięte w poniedziałek; sprawdź godziny.",
+          "source": null
+        },
+        {
+          "name": "Rocca Paolina i ruchome schody",
+          "what": "Podziemne ulice pod dawną twierdzą papieską; darmowe schody prowadzą do Piazza Italia.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Corso Vannucci i Piazza Italia",
+          "what": "Spacer po głównej alei z widokiem na dolinę Umbrii.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kolacja w centrum",
+          "what": "Ristorante lub trattoria w uliczkach za katedrą.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Asyż lub Perugia i czekolada",
+      "stops": [
+        {
+          "name": "Pociąg do Asyżu",
+          "what": "Regionale z Perugia Fontivegge do Assisi ok. 20 min; stamtąd autobus do miasta.",
+          "minutes": 60,
+          "price": 3.0,
+          "booking_tip": "Bilet Trenitalia Regionale ok. 2-3 EUR w jedną stronę.",
+          "source": null
+        },
+        {
+          "name": "Bazylika San Francesco",
+          "what": "Freski Giotta i grób świętego Franciszka; wstęp wolny.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": "Zakaz fotografowania i obowiązuje stosowny ubiór.",
+          "source": null
+        },
+        {
+          "name": "Centrum Asyżu - Piazza del Comune",
+          "what": "Spacer wąskimi uliczkami i lunch.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Powrót i lotnisko",
+          "what": "Wróć do Perugii przed lotniskiem; rezerwa na korki.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Strangozzi al tartufo lub tagliatelle z grzybami (ok. 12-16 EUR)",
+    "Torta al testo (placek z szynką i serem) jako tani lunch (ok. 5-7 EUR)",
+    "Czekolada Perugina i Baci (ok. 5-8 EUR)",
+    "Wino Sagrantino di Montefalco (kieliszek ok. 4-6 EUR)"
+  ],
+  "free": [
+    "Fontanna Maggiore",
+    "Rocca Paolina i schody ruchome",
+    "Panorama z Giardini Carducci",
+    "Bazylika San Francesco (Asyż)"
+  ],
+  "tips": [
+    "Lotnisko Perugia jest małe i ma nieliczne połączenia komunikacyjne; sprawdź powrotny autobus przed lotem.",
+    "Perugia leży na wzgórzu; do dworca Fontivegge zjeżdża się Minimetro lub autobusem.",
+    "Z Perugii do Asyżu jedzie się też autobusem; sprawdź, czy pociąg nie ma przerw.",
+    "Wiele sklepów zamkniętych w niedzielę po południu."
+  ],
+  "budget_per_person": {
+    "entries": 19.0,
+    "transit": 18.0,
+    "food": 55.0,
+    "note": "2 dni, bez noclegu i lotów; transfer 2x ok. 6 EUR (cena niepotwierdzona); ceny wejść orientacyjne"
+  }
+}

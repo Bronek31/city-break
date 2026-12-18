@@ -1,0 +1,131 @@
+{
+  "iata": "EMA",
+  "airport_name": "East Midlands",
+  "target_city": "Nottingham",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Lotnisko leży między Nottingham, Derby i Leicester; najlepszy cel na weekend to Nottingham – miasto Robin Hooda z jaskiniami, zamkiem i pubami w skale.",
+  "season_note": "Zimą ok. 2-7 °C, wilgotno; jaskinie i muzea są czynne, część zamku zmienia godziny.",
+  "transfer": {
+    "how": "Autobus Skylink Nottingham z lotniska do centrum",
+    "minutes": 40,
+    "price": 5.3,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.eastmidlandsrailway.co.uk/routes-destinations/airports/east-midlands-airport"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dzienny na autobusy/tramwaj w Nottingham",
+      "price": 5.0,
+      "source": "https://www.nctx.co.uk/cash-fares"
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.3,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l (pint) w pubie",
+      "price": 5.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 42.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Stare Nottingham",
+      "stops": [
+        {
+          "name": "Old Market Square",
+          "what": "Główny plac z ratuszem i lwami.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "City of Caves",
+          "what": "Podziemne jaskinie wykute w piaskowcu; wejście z przewodnikiem.",
+          "minutes": 60,
+          "price": 9.0,
+          "booking_tip": "Wejścia o stałych godzinach; rezerwuj online.",
+          "source": null
+        },
+        {
+          "name": "Ye Olde Trip to Jerusalem",
+          "what": "Podobno najstarszy pub w Anglii, częściowo w skale.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Nottingham Castle",
+          "what": "Zamek z muzeum i jaskiniami, wejście na teren ok. 15 £.",
+          "minutes": 120,
+          "price": 15.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Lace Market i Hockley",
+          "what": "Dzielnica z kawiarniami i barami.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Muzeum lub park",
+      "stops": [
+        {
+          "name": "Wollaton Hall",
+          "what": "Elżbietański pałac w parku z jeleniami, wnętrza płatne.",
+          "minutes": 90,
+          "price": 8.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Park Wollaton i spacer do centrum",
+          "what": "Jeśli będzie pogoda, spacer po parku.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Fish and chips ok. 10-12 £",
+    "Sunday roast w pubie ok. 15-18 £",
+    "Pasztet Melton Mowbray ok. 4 £",
+    "Piwo Castle Rock ok. 5 £"
+  ],
+  "free": [
+    "Old Market Square",
+    "Park Arboretum",
+    "Wnętrza kościołów",
+    "Spacer po Lace Market"
+  ],
+  "tips": [
+    "Ostatnie autobusy z centrum na lotnisko kończą się wcześnie wieczorem; sprawdź rozkład.",
+    "Alternatywa: autobus do East Midlands Parkway i pociąg – wolniej i niekoniecznie taniej.",
+    "Skylink Nottingham kursuje w dzień co ok. 30 min; sprawdź rozkład na wieczór.",
+    "Ceny zmieniają się co jakiś czas; sprawdź w aplikacji trentbarton."
+  ],
+  "budget_per_person": {
+    "entries": 32.0,
+    "transit": 10.0,
+    "food": 65.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

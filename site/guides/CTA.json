@@ -1,0 +1,140 @@
+{
+  "iata": "CTA",
+  "airport_name": "Katania-Fontanarossa",
+  "target_city": "Katania",
+  "country": "Włochy",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Sycylijskie miasto z czarnego kamienia lawy pod Etną: targ rybny, barok i świetne jedzenie uliczne. Surowsze i bardziej autentyczne niż Taormina.",
+  "season_note": "Zimą ok. 14-16 st., czasem deszcz; Etna bywa zaśnieżona.",
+  "transfer": {
+    "how": "Autobus Alibus z lotniska do centrum (Piazza Duomo / dworzec)",
+    "minutes": 30,
+    "price": 4.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://bluekeys.it/blog/alibus-catania-airport-bus"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet 24 h AMT (centrum jest piesze; cena orientacyjna)",
+      "price": 2.5,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa przy barze",
+      "price": 1.2,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w trattorii, bez alkoholu",
+      "price": 40.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Barok i targ",
+      "stops": [
+        {
+          "name": "Piazza Duomo i Fontanna Słonia",
+          "what": "Główny plac z symbolem miasta i katedrą św. Agaty z barokową fasadą.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "La Pescheria",
+          "what": "Hałaśliwy targ rybny, najlepiej rano; obok jedzą się owoce morza i arancine.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Via dei Crociferi",
+          "what": "Barokowa ulica kościołów i pałaców, dobre światło po południu.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Teatro Romano i Odeon",
+          "what": "Rzymski teatr ukryty między kamienicami.",
+          "minutes": 45,
+          "price": 6.0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Castello Ursino",
+          "what": "Normański zamek z muzeum miejskim.",
+          "minutes": 60,
+          "price": 6.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Klasztor i Via Etnea",
+      "stops": [
+        {
+          "name": "Monastero dei Benedettini",
+          "what": "Ogromny klasztor benedyktynów z listy UNESCO; zwiedzanie z przewodnikiem.",
+          "minutes": 90,
+          "price": 10.0,
+          "booking_tip": "Wejścia o stałych godzinach, w niedzielę sprawdź",
+          "source": null
+        },
+        {
+          "name": "Villa Bellini",
+          "what": "Park z widokiem na Etnę, spacer przed powrotem.",
+          "minutes": 40,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Via Etnea",
+          "what": "Główna ulica handlowa z widokiem na wulkan; kawa i granita.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Arancina ok. 2-3 EUR",
+    "Granita z brioche ok. 3-4 EUR",
+    "Pasta alla Norma ok. 9-11 EUR",
+    "Owoce morza przy La Pescheria"
+  ],
+  "free": [
+    "Piazza Duomo i Fontanna Słonia",
+    "La Pescheria",
+    "Via Crociferi",
+    "Villa Bellini",
+    "Port i promenada"
+  ],
+  "tips": [
+    "Wyprawa na Etnę (ok. 60-80 EUR na osobę z transportem) zajmuje cały dzień; w 2 dni zwykle się nie zmieści.",
+    "Alibus: sprawdź ostatnie kursy, nocą bywa przerwa.",
+    "Pilnuj bagażu na targu rybnym.",
+    "Zabytki bywają w niedzielę otwarte krócej."
+  ],
+  "budget_per_person": {
+    "entries": 22.0,
+    "transit": 5.0,
+    "food": 74.0,
+    "note": "2 dni, bez noclegu, lotów i dojazdu z/na lotnisko; wejścia = suma planu z obu dni, jedzenie = ok. 3,5 posiłku + 3 kawy"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "iata": "DBV",
+  "airport_name": "Dubrownik",
+  "target_city": "Dubrownik",
+  "country": "Chorwacja",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Mury, marmurowy Stradun i widok z góry Srđ: Dubrownik to jedna z najładniejszych perełek Adriatyku. Najdroższy na liście, ale dla widoków warto.",
+  "season_note": "Najlepiej maj–czerwiec i wrzesień (mniej tłumów niż w lipcu–sierpniu). Zimą taniej i pusto, ale część rejsów i knajp nie działa, a mury są otwarte krócej.",
+  "transfer": {"how": "Autobus Platanus (airport shuttle) z lotniska (ok. 20 km) do Pile / Starego Miasta", "minutes": 35, "price": 10.0, "per": "osoba, w jedną stronę", "source": "https://www.absolute-croatia.com/dubrovnik/flights/dubrovnik-airport-shuttle-bus"},
+  "costs": {
+    "transit_day": {"label": "2 przejazdy autobusem Libertas (Stare Miasto na piechotę; szacunek)", "price": 5.0, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 2.8, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 5.5, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 70.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Mury i Stradun", "stops": [
+      {"name": "Brama Pile i Stradun", "what": "Główna aleja Starego Miasta z fontanną Onofria.", "minutes": 45, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Mury miejskie", "what": "Ok. 2 km po murach z widokiem na dachy i morze; najlepiej rano lub przed zachodem.", "minutes": 120, "price": 40.0, "booking_tip": "Bilet obejmuje też fort Lovrijenac; kup online lub w kasie, rano jest tłok.", "source": "https://dubrovnik-tickets.co/tickets/city-walls-tickets/"},
+      {"name": "Pałac Rektorów", "what": "Dawna siedziba władz Republiki Raguzy, dziś muzeum.", "minutes": 60, "price": 15.0, "booking_tip": "Cena orientacyjna; wchodzi w skład Dubrovnik Pass.", "source": null},
+      {"name": "Klasztor Franciszkanów i apteka", "what": "Jedna z najstarszych aptek w Europie i spokojny wirydarz.", "minutes": 40, "price": 5.0, "booking_tip": "Cena orientacyjna.", "source": null},
+      {"name": "Bar Buža", "what": "Bar na skale poza murami; widok na zachód słońca.", "minutes": 60, "price": 0, "booking_tip": "Płacisz tylko za napoje (piwo ok. 6 EUR).", "source": null}
+    ]},
+    {"title": "Dzień 2: Srđ i plaża", "stops": [
+      {"name": "Kolejka linowa na Srđ", "what": "Panorama Starego Miasta i wysp z góry; alternatywnie wejście szlakiem za darmo (ok. 1 h).", "minutes": 75, "price": 27.0, "booking_tip": "Cena orientacyjna dla biletu w obie strony.", "source": null},
+      {"name": "Plaża Banje", "what": "Miejska plaża z widokiem na mury i wyspę Lokrum.", "minutes": 90, "price": 0, "booking_tip": "Wejście bezpłatne, leżaki płatne.", "source": null},
+      {"name": "Targ w Gruż", "what": "Poranny targ z owocami, serami i lokalnymi specjałami.", "minutes": 45, "price": 0, "booking_tip": "Najlepiej do 12:00.", "source": null}
+    ]}
+  ],
+  "food": ["Czarne risotto (crni rižot): ok. 15–20 EUR", "Ostrygi z Stonu: ok. 2–3 EUR sztuka", "Burek lub kanapka na szybko: 3–5 EUR", "Rozata (budyń): ok. 5 EUR"],
+  "free": ["Stradun i Stare Miasto", "Plaża Banje", "Bar Buža (płacisz tylko za napój)", "Schody na Srđ (pieszo)"],
+  "tips": ["Dubrovnik Pass (1 dzień ok. 40 EUR) obejmuje mury, muzea i autobus, więc przy 3+ atrakcjach może wyjść taniej niż osobne bilety.", "Szuttle z lotniska kursuje dopasowany do lotów; ostatnie kursy rozkładowe sprawdź przed powrotem.", "Aplikacja Libertas / bilet w kiosku: tańsze niż u kierowcy.", "Zimą mury otwarte krócej (np. 9–15)."],
+  "budget_per_person": {"entries": 87.0, "transit": 5.0, "food": 85.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 10 EUR w jedną stronę); część cen orientacyjna"}
+}

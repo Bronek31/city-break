@@ -1,0 +1,139 @@
+{
+  "iata": "BHX",
+  "airport_name": "Birmingham",
+  "target_city": "Birmingham",
+  "country": "Wielka Brytania",
+  "currency": "GBP",
+  "checked": "2026-12",
+  "intro": "Duże, przemysłowe miasto z odnowionym centrum, kanałami, świetnym jedzeniem (Balti Triangle) i muzeami za darmo. Mniej pocztówkowe niż Edynburg, ale tanie i tętniące życiem.",
+  "season_note": "Zimą ok. 3-8 °C, pada i szybko robi się ciemno; muzea są dobrym planem B. Jarmark świąteczny działa do końca grudnia.",
+  "transfer": {
+    "how": "Darmowy shuttle AirRail do stacji Birmingham International, potem pociąg do New Street",
+    "minutes": 20,
+    "price": 4.5,
+    "per": "osoba, w jedną stronę",
+    "source": "https://www.thetrainline.com/airports/united-kingdom/trains-from-birmingham-airport"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "dzienny bilet autobusowy nBus (strefa West Midlands)",
+      "price": 5.5,
+      "source": "https://nxbus.co.uk/west-midlands/news/fare-changes-from-28th-june-2026"
+    },
+    "coffee": {
+      "label": "kawa w kawiarni",
+      "price": 3.4,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l (pint) w pubie",
+      "price": 5.5,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 45.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Centrum, kanały i muzea",
+      "stops": [
+        {
+          "name": "Bullring i Selfridges",
+          "what": "Słynny budynek-krążek i centrum handlowe, szybki przystanek.",
+          "minutes": 30,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Birmingham Museum & Art Gallery",
+          "what": "Darmowa kolekcja prerafaelitów i Staffordshire Hoard.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Centenary Square i Library of Birmingham",
+          "what": "Taras widokowy w bibliotece jest bezpłatny.",
+          "minutes": 45,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Brindleyplace i kanały",
+          "what": "Spacer wzdłuż kanałów.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Jewellery Quarter",
+          "what": "Muzeum biżuterii, warsztaty i pubowa kolacja.",
+          "minutes": 90,
+          "price": 8.0,
+          "booking_tip": "Muzeum biżuterii ok. 8 £ z oprowadzaniem; ceny sprawdź w dniu wizyty.",
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Kolej lub Cadbury",
+      "stops": [
+        {
+          "name": "Balti Triangle (brunch)",
+          "what": "Dzielnica z tanimi indyjskimi i pakistańskimi knajpami.",
+          "minutes": 75,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Thinktank Science Museum lub Back to Backs",
+          "what": "Back to Backs to dobre muzeum domów robotniczych; wymaga rezerwacji.",
+          "minutes": 90,
+          "price": 12.0,
+          "booking_tip": "Back to Backs tylko z przewodnikiem i rezerwacją, ceny zmienne.",
+          "source": null
+        },
+        {
+          "name": "Cadbury World (opcjonalnie)",
+          "what": "Fabryka czekolady w Bournville; bilet na wejście i rezerwacja z dużym wyprzedzeniem.",
+          "minutes": 120,
+          "price": 24.0,
+          "booking_tip": "Bilety tylko online i o wyznaczonej godzinie.",
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Balti – curry w misce, ok. 12-15 £ za osobę",
+    "Fish and chips ok. 10 £",
+    "Chińska dzielnica na Hurst St: danie ok. 11-14 £",
+    "Cadbury w sklepie – czekolada ok. 3 £"
+  ],
+  "free": [
+    "Muzeum i Galeria Sztuki",
+    "Biblioteka z tarasem",
+    "Spacery po kanałach",
+    "Centrum handlowe Bullring (zewnątrz)"
+  ],
+  "tips": [
+    "Pociągi z lotniska co kilka minut (ok. 12 min).",
+    "Zimą dużo atrakcji kończy się o 17:00.",
+    "Autobus nBus nie obejmuje tramwaju – bilet bus+tram kosztuje ok. 9,30 £.",
+    "Płatność zbliżeniowa działa wszędzie."
+  ],
+  "budget_per_person": {
+    "entries": 44.0,
+    "transit": 11.0,
+    "food": 60.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "iata": "PFO",
+  "airport_name": "Pafos",
+  "target_city": "Pafos",
+  "country": "Cypr",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Cyprys: ruiny rzymskich mozaik, zatoka, tawerny i ciepłe zimy; spokojniejszy i tańszy niż Larnaka.",
+  "season_note": "Zimą 15-18 °C, kąpiel w morzu zimna, ale spacery i ruiny w sam raz. Część plaż pusta.",
+  "transfer": {
+    "how": "Autobus 612 z lotniska do Kato Pafos",
+    "minutes": 35,
+    "price": 2.0,
+    "per": "osoba, w jedną stronę",
+    "source": "https://cyprus-mail.com/2026/09/03/paphos-airport-pfo-the-complete-guide-for-arrivals-transfers-and-parking"
+  },
+  "costs": {
+    "transit_day": {
+      "label": "bilet dzienny na autobusy w Pafos",
+      "price": 5.0,
+      "source": null
+    },
+    "coffee": {
+      "label": "kawa (frappé)",
+      "price": 3.0,
+      "source": null
+    },
+    "beer": {
+      "label": "piwo 0,5 l w barze",
+      "price": 4.0,
+      "source": null
+    },
+    "dinner_for_two": {
+      "label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu",
+      "price": 38.0,
+      "source": null
+    }
+  },
+  "days": [
+    {
+      "title": "Dzień 1: Kato Pafos",
+      "stops": [
+        {
+          "name": "Port w Pafos i zamek",
+          "what": "Port, zamek i promenada.",
+          "minutes": 45,
+          "price": 2.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Park Archeologiczny w Pafos",
+          "what": "Rzymskie mozaiki, najważniejsza atrakcja miasta.",
+          "minutes": 120,
+          "price": 4.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Grobowce Królewskie",
+          "what": "Wykute w skale groby przy morzu.",
+          "minutes": 60,
+          "price": 2.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Katakumby Agia Solomoni",
+          "what": "Chrześcijańskie podziemne kościółki.",
+          "minutes": 20,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Kolacja w tawernie przy porcie",
+          "what": "Meze za dwoje.",
+          "minutes": 60,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "title": "Dzień 2: Stare Pafos lub Coral Bay",
+      "stops": [
+        {
+          "name": "Muzeum Bizantyjskie w Ktima",
+          "what": "Kolekcja ikon.",
+          "minutes": 45,
+          "price": 2.5,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Skały Afrodyty (Petra tou Romiou)",
+          "what": "Plaża Afrodyty, ok. 25 km; wymaga autobusu lub taksówki.",
+          "minutes": 90,
+          "price": 0,
+          "booking_tip": null,
+          "source": null
+        },
+        {
+          "name": "Winnice – degustacja",
+          "what": "Opcjonalna wycieczka do winnicy.",
+          "minutes": 90,
+          "price": 10.0,
+          "booking_tip": null,
+          "source": null
+        }
+      ]
+    }
+  ],
+  "food": [
+    "Meze – zestaw dań ok. 18-22 € za osobę",
+    "Halloumi grillowane ok. 7 €",
+    "Souvlaki ok. 8 €",
+    "Kolacja w tawernie ok. 15 €"
+  ],
+  "free": [
+    "Spacer Promenadą",
+    "Plaża Coral Bay (zimą pusta)",
+    "Wnętrza kościołów",
+    "Stare Pafos i uliczki"
+  ],
+  "tips": [
+    "Ostatni autobus z lotniska kończy się wcześnie; sprawdź w aplikacji OSYPA.",
+    "Po 21:00 bilet na 612 jest droższy (3 €).",
+    "Rozważ wynajem auta na dzień – komunikacja jest rzadka.",
+    "W niedzielę część sklepów zamknięta."
+  ],
+  "budget_per_person": {
+    "entries": 22.0,
+    "transit": 10.0,
+    "food": 50.0,
+    "note": "2 dni, bez noclegu i lotów; transfer z lotniska liczony osobno"
+  }
+}

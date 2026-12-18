@@ -1,0 +1,35 @@
+{
+  "iata": "BOJ",
+  "airport_name": "Burgas",
+  "target_city": "Burgas",
+  "country": "Bułgaria",
+  "currency": "EUR",
+  "checked": "2026-12",
+  "intro": "Spokojne miasto nad Morzem Czarnym z Ogrodem Morskim, deptakiem Aleksandrowską i zabytkowym Nesebyrem pod ręką. Bardzo tanio, dużo ryb i słońca.",
+  "season_note": "Plaże i Nesebyr najlepiej maj–wrzesień. Zimą miasto jest ciche i bardzo tanie, część atrakcji w Nesebyrze czynna krócej lub wcale.",
+  "transfer": {"how": "Autobus miejski linii 15 (lub 15A) z lotniska do centrum Burgas", "minutes": 30, "price": 0.8, "per": "osoba, w jedną stronę", "source": null},
+  "costs": {
+    "transit_day": {"label": "2 przejazdy autobusem miejskim (brak biletu dobowego, centrum na piechotę)", "price": 1.6, "source": null},
+    "coffee": {"label": "kawa w kawiarni", "price": 1.8, "source": null},
+    "beer": {"label": "piwo 0,5 l w barze", "price": 2.0, "source": null},
+    "dinner_for_two": {"label": "kolacja dla dwojga w zwykłej knajpie, bez alkoholu", "price": 28.0, "source": null}
+  },
+  "days": [
+    {"title": "Dzień 1: Burgas i Ogród Morski", "stops": [
+      {"name": "Ulica Aleksandrowska i Plac Trapezitsa", "what": "Deptak z kawiarniami i neoklasycystycznymi kamienicami.", "minutes": 60, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Cerkiew Cyryla i Metodego", "what": "Sobór w centrum miasta, darmowe wejście.", "minutes": 30, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Muzeum Historyczne w Burgas", "what": "Regionalne muzeum z zabytkami ze Strandży i wybrzeża.", "minutes": 60, "price": 3.0, "booking_tip": "Cena orientacyjna.", "source": null},
+      {"name": "Morska Gradina (Ogród Morski)", "what": "Wielki park nad morzem, plaża miejska, Casino i molo.", "minutes": 120, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Kolacja z rybą na nabrzeżu", "what": "Grillowana ryba lub szopska sałatka w knajpach przy porcie.", "minutes": 90, "price": 0, "booking_tip": null, "source": null}
+    ]},
+    {"title": "Dzień 2: Nesebyr", "stops": [
+      {"name": "Autobus z Burgas do Nesebyru", "what": "Autobus z dworca Zapad do Nesebyru, ok. 40 min.", "minutes": 40, "price": 2.5, "booking_tip": "Cena orientacyjna; sprawdź kursy niedzielne.", "source": null},
+      {"name": "Stare miasto Nesebyru (UNESCO)", "what": "Drewniane domy, bizantyjskie cerkwie, wiatrak i widok na zatokę.", "minutes": 90, "price": 0, "booking_tip": null, "source": null},
+      {"name": "Muzeum Archeologiczne w Nesebyrze", "what": "Rzeźby i ikony z miasta, w którym zachowały się cerkwie z IV–XIV w.", "minutes": 45, "price": 4.6, "booking_tip": "Bilet łączny na wszystkie zabytki ok. 17,90 EUR; opłaca się tylko przy 4+ obiektach.", "source": "https://loudavymkrokem.cz/en/nessebar-bulgaria-things-to-see/"}
+    ]}
+  ],
+  "food": ["Szopska sałatka: ok. 3–4 EUR", "Banica (ciasto z serem) na śniadanie: ok. 1,5 EUR", "Grillowana ryba (cаца/łosoś): 8–12 EUR", "Kebapche lub kyufte: 4–6 EUR"],
+  "free": ["Ogród Morski i plaża miejska", "Ulica Aleksandrowska", "Port i molo", "Stare miasto Nesebyru (spacer)"],
+  "tips": ["Bułgaria jest w strefie euro od 1 stycznia 2026: ceny w lewach są nieaktualne, płać w EUR.", "Burgas Airport to też brama do Słonecznego Brzegu i Sozopolu, ale w 2 dni trzymaj się Burgas + Nesebyr.", "Bilety na bus kupuj u kierowcy lub w kasie; gotówka bywa potrzebna.", "Niedziela: kursy autobusów rzadsze, ustal powrót wcześniej."],
+  "budget_per_person": {"entries": 10.1, "transit": 4.0, "food": 40.0, "note": "2 dni, bez noclegu i lotów, bez transferu z lotniska (ok. 0,8 EUR w jedną stronę); entries zawierają autobus do Nesebyru"}
+}

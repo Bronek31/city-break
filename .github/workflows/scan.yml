@@ -1,0 +1,64 @@
+name: Scan fares and publish
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # every day ~05:17 Polish time
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scan-and-pages
+  cancel-in-progress: false
+
+env:
+  TZ: Europe/Warsaw          # windows and "leave home" times are Polish local time
+
+jobs:
+  scan:
+    # a push only republishes the site; fares are scanned on schedule or by hand
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - run: uv run pytest -q
+      - name: Scan fares (keep yesterday's data if the scan is blocked or empty)
+        run: |
+          uv run python -m citybreak.run || echo "::warning::scan failed"
+          n=$(python3 -c "import json;print(len(json.load(open('site/trips.json'))['trips']))")
+          echo "trips: $n"
+          if [ "$n" -lt 50 ]; then
+            echo "::warning::scan returned only $n trips, keeping the previous trips.json"
+            git checkout -- site/trips.json
+          fi
+      - name: Commit new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/trips.json
+          git diff --cached --quiet || { git commit -m "Daily fare scan $(date +%F)"; git push; }
+
+  deploy:
+    needs: scan
+    if: always() && (needs.scan.result == 'success' || needs.scan.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
