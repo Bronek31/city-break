@@ -60,6 +60,7 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - Secrets live only in GitHub Actions (TRAVELPAYOUTS_TOKEN, SERPAPI_KEY, VAPID_PRIVATE_KEY, PUSH_PHONE_1/2). Local runs without them skip other airlines, live checks and push. Claude Code settings deny reading `.env`.
 - SerpApi free plan = 250 searches/month; never raise `live.daily_checks` above 8. Actions logs are public: never print a push endpoint or a key.
 - Test push: Actions -> "Scan fares and publish" -> Run workflow with "test_push".
+- GitHub may delay or drop scheduled runs (the first one, 19.12.2026, never fired). `scan.yml` has backup crons; the `gate` job lets a scheduled run scan only if `trips.json` is not from today, so SerpApi and push run once a day.
 - Not integrated: RegioJet trains / FlixBus to destinations (only long weekends); Travelplanet ToS forbids bots; TUI/Merlinx need contracts; Kiwi Tequila invite-only.
 - The Actions scan may be blocked by Ryanair from GitHub IPs; the workflow keeps the previous `trips.json` if a scan returns fewer than 50 trips.
 

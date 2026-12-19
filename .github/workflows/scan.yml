@@ -2,7 +2,11 @@ name: Scan fares and publish
 
 on:
   schedule:
-    - cron: "17 4 * * *"   # every day ~05:17 Polish time
+    # GitHub may delay or drop scheduled runs, so there are backups; the gate job lets
+    # only the first one of the day scan (SerpApi free quota, no double notifications)
+    - cron: "17 4 * * *"   # ~05:17 Polish time
+    - cron: "43 6 * * *"   # ~07:43 backup
+    - cron: "29 10 * * *"  # ~11:29 backup
   workflow_dispatch:
     inputs:
       test_push:
@@ -25,9 +29,27 @@ env:
   TZ: Europe/Warsaw          # windows and "leave home" times are Polish local time
 
 jobs:
+  gate:
+    # a scheduled run scans only if today's scan has not happened yet
+    runs-on: ubuntu-latest
+    outputs:
+      due: ${{ steps.check.outputs.due }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          last=$(python3 -c "import json;print(json.load(open('site/trips.json'))['generated_at'][:10])")
+          today=$(date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$today" ]; then
+            echo "already scanned today ($last), skipping"; echo "due=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+
   scan:
     # a push only republishes the site; fares are scanned on schedule or by hand
-    if: github.event_name != 'push' && !inputs.test_push
+    needs: gate
+    if: github.event_name != 'push' && !inputs.test_push && needs.gate.outputs.due == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
