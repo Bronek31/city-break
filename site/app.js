@@ -174,7 +174,8 @@ function renderLastMinute() {
     .filter(p => !p.out_dep || new Date(p.out_dep) > now);
   const pSeen = new Set(), pPick = [];
   for (const p of pkgs) { const k = p.dest + p.out_date; if (!pSeen.has(k)) { pSeen.add(k); pPick.push(p); } if (pPick.length === 6) break; }
-  const deals = (DATA.deals || []).slice().sort((a, b) => (b.weekend - a.weekend) || (a.long - b.long));
+  // week-long trips need days off, which you cannot take: leave them out
+  const deals = (DATA.deals || []).filter(d => !d.long).sort((a, b) => b.weekend - a.weekend);
   const box = $("lastMinute");
   box.hidden = false;
   box.innerHTML = `<h2>Last minute</h2>
@@ -189,9 +190,9 @@ function renderLastMinute() {
         : `<p class="empty">Żaden krótki pakiet last minute nie mieści się teraz w wolnych dniach. Biura latają czarterami głównie w środku tygodnia, więc pasują zwykle tylko długie weekendy.</p>`}
     </div>
     ${deals.length ? `<div class="lm-block">
-      <h3>Okazje z blogów z wylotem z Katowic lub Krakowa <span class="tag">lastminuter.pl i fly4free.pl, sprawdź daty: część to tygodniowe wyjazdy</span></h3>
+      <h3>Okazje z blogów z wylotem z Katowic lub Krakowa <span class="tag">lastminuter.pl i fly4free.pl, bez tygodniowych wyjazdów na urlop; sprawdź daty</span></h3>
       <ul class="deals">${deals.slice(0, 8).map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>
-        <span class="deal-meta">${esc(d.source)}${d.weekend ? ", weekendowo" : d.long ? ", tydzień, wymaga urlopu" : ", termin do sprawdzenia"}</span></li>`).join("")}</ul>
+        <span class="deal-meta">${esc(d.source)}${d.weekend ? ", weekendowo" : ", termin do sprawdzenia"}</span></li>`).join("")}</ul>
     </div>` : ""}`;
 }
 

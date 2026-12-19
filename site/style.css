@@ -309,5 +309,6 @@ dialog::backdrop { background: rgba(4, 5, 9, .72); }
     margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px;
   }
   .lm-block > .grid > *, .lm-block > .pkgs > * { scroll-snap-align: start; }
-  .weeks { margin-inline: -16px; padding-inline: 16px; }
+  .weeks { margin-inline: -16px; padding-inline: 16px; grid-auto-columns: 104px; scroll-snap-type: x proximity; }
+  .week { scroll-snap-align: start; grid-template-rows: 48px auto auto; }
 }
