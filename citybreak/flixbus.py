@@ -24,6 +24,8 @@ class Timetable:
     def rides(self, direction: str, day: date) -> list[tuple[datetime, datetime, float]]:
         """[(departure, arrival, price per adult)] for rides leaving on `day` (local time), sorted."""
         k = (direction, day)
+        if day < date.today():
+            return []  # an early flight looks at the evening before, which may already be gone
         if k not in self.cache:
             self.cache[k] = self._fetch(*self.ids[direction], day)
         return self.cache[k]
