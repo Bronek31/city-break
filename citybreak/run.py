@@ -1,6 +1,10 @@
 """Find weekend city breaks from home and write site/trips.json.
 
-Usage: uv run python -m citybreak.run [--weeks N]
+Usage: uv run python -m citybreak.run [--weeks N] [--quick]
+
+--quick rescans only Ryanair (live, free) and keeps everything else from the previous
+trips.json: other airlines, live checks, packages and deal posts. Used for the extra
+checks during the day, so a one-day Ryanair sale is not missed; it never calls SerpApi.
 """
 from __future__ import annotations
 
@@ -14,12 +18,15 @@ from pathlib import Path
 
 import requests
 
-from . import aviasales, extras, flixbus, live, packages, rail, ryanair
+from . import aviasales, extras, flixbus, history, live, packages, rail, ryanair
 from .costs import access_options, hours_on_site, nights
 from .windows import Window, free_windows
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "trips.json"
+HISTORY = ROOT / "site" / "history.json"
+MIN_RYANAIR = 50  # fewer Ryanair trips than this = blocked or broken scan: keep the old data
+NOTIFIED_DAYS = 14  # a trip alerted once is not pushed again for this long, even if it flaps
 GUIDES = ROOT / "site" / "guides"
 
 
@@ -183,21 +190,57 @@ def dedupe(trips: list[dict]) -> list[dict]:
     return list(seen.values())
 
 
+def carried_over(prev: dict, windows: list[Window], now: datetime) -> list[dict]:
+    """Trips of the previous scan that a quick (Ryanair-only) scan does not refresh:
+    other airlines, live-checked and one-change fares, still in a current window and not gone."""
+    froms = {w.first_free.isoformat() for w in windows}
+    return [t for t in prev.get("trips", [])
+            if t.get("price_source", "ryanair") != "ryanair"
+            and t["window"]["from"] in froms and t["leave_home"] >= now.isoformat(timespec="minutes")]
+
+
+def merge_airports(old: dict, new: dict) -> dict:
+    out = {k: {**v, "from": list(v.get("from", []))} for k, v in old.items()}
+    for k, v in new.items():
+        froms = list(dict.fromkeys(out.get(k, {}).get("from", []) + v.get("from", [])))
+        out[k] = {**out.get(k, {}), **v, "from": froms}
+    return out
+
+
+def notifications(trips: list[dict], prev: dict, cfg: dict, today: date) -> tuple[list[str], dict]:
+    """New alert ids to push, and the updated {id: first alerted day} memory. A trip that drops
+    out of one scan and comes back (Ryanair answers flap) is not pushed twice."""
+    cutoff = (today - timedelta(days=NOTIFIED_DAYS)).isoformat()
+    seen = {k: v for k, v in prev.get("notified", {}).items() if v >= cutoff}
+    before = set(seen) | {p["id"] for p in prev.get("trips", []) if alert(p, cfg)}
+    now_alert = [t["id"] for t in trips if alert(t, cfg)]
+    new = [i for i in now_alert if i not in before]
+    for i in now_alert:  # "last seen as an alert": forgotten only 14 days after it stops alerting
+        seen[i] = today.isoformat()
+    return new, seen
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--weeks", type=int)
+    ap.add_argument("--quick", action="store_true", help="Ryanair only, keep the rest of the last scan")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     cfg = load_config()
     weeks = args.weeks or cfg["search"]["weeks_ahead"]
     windows = free_windows(date.today(), weeks, cfg["work"]["start"], cfg["work"]["end"],
                            now=datetime.now(), back_home_by=cfg["work"].get("back_home_by"))
+    now = datetime.now()
+    prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    quick = args.quick and bool(prev.get("trips"))
+    if args.quick and not quick:
+        print("no previous scan to keep, running a full scan")
     s = requests.Session()
     trips, errors = [], []
     try:
         fx = extras.rates(s)
     except (requests.RequestException, ValueError, KeyError) as e:
-        fx = {"date": None, "pln": {"PLN": 1.0}}
+        fx = prev.get("rates") or {"date": None, "pln": {"PLN": 1.0}}
         errors.append(f"NBP rates: {e}")
     try:
         airports = extras.airports(cfg["airports"], s)
@@ -230,8 +273,17 @@ def main() -> None:
                 if t:
                     trips.append(t)
         print(f"{w.first_free}..{w.last_free}: {len(trips)} trips so far")
-    other, ref = aviasales.fares(cfg["airports"], windows, cfg, s, errors)
     n_ryanair = len(trips)
+    if n_ryanair < MIN_RYANAIR:
+        print(f"only {n_ryanair} Ryanair trips (blocked?), keeping the previous data; errors: {errors[:5]}")
+        sys.exit(2)
+    if quick:
+        trips += carried_over(prev, windows, now)
+        airports = merge_airports(prev.get("airports", {}), airports)
+        print(f"quick scan: {n_ryanair} Ryanair trips, {len(trips) - n_ryanair} kept from the last full scan")
+        other, ref = [], {}
+    else:
+        other, ref = aviasales.fares(cfg["airports"], windows, cfg, s, errors)
     for f in other:
         if f.origin not in cfg["airports"]:
             continue
@@ -247,24 +299,31 @@ def main() -> None:
                 if f.origin not in airports.get(f.dest, {}).get("from", [f.origin]):
                     airports[f.dest]["from"].append(f.origin)
                 break
-    print(f"{len(other)} cached fares of other airlines, {len(trips) - n_ryanair} fit a free window")
+    if not quick:
+        print(f"{len(other)} cached fares of other airlines, {len(trips) - n_ryanair} fit a free window")
     trips = dedupe(trips)
-    prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-    previous = prev.get("trips", [])
-    trips, not_listed = live.confirm(trips, prev, cfg, s, errors)
+    old_pkgs = [p for p in prev.get("packages", []) if p["out_date"] > date.today().isoformat()]
+    if quick:
+        not_listed, live_spent = prev.get("not_listed", []), prev.get("live_spent", {})
+        pkgs, deals = old_pkgs, prev.get("deals", [])
+    else:
+        trips, not_listed, live_spent = live.confirm(trips, prev, cfg, s, errors)
+        pkgs = packages.itaka(windows, cfg, s, errors)
+        if not pkgs and any(e.startswith("Itaka") for e in errors):
+            pkgs = old_pkgs  # blocked or changed page: keep the packages that have not left yet
+            print(f"Itaka failed, kept {len(pkgs)} packages from the previous scan")
+        deals = packages.deal_feeds(s, errors)
+        print(f"{len(pkgs)} Itaka packages fit a free window, {len(deals)} deal posts from KTW/KRK")
     mark_pearls(trips, cfg)
-    pkgs = packages.itaka(windows, cfg, s, errors)
-    if not pkgs and any(e.startswith("Itaka") for e in errors) and OUT.exists():
-        # blocked or changed page: keep yesterday's packages that have not left yet
-        old = json.loads(OUT.read_text(encoding="utf-8")).get("packages", [])
-        pkgs = [p for p in old if p["out_date"] > date.today().isoformat()]
-        print(f"Itaka failed, kept {len(pkgs)} packages from the previous scan")
-    deals = packages.deal_feeds(s, errors)
-    print(f"{len(pkgs)} Itaka packages fit a free window, {len(deals)} deal posts from KTW/KRK")
+    new_pearls, notified = notifications(trips, prev, cfg, date.today())
     trips.sort(key=lambda t: t["total"])
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({
-        "generated_at": datetime.now().isoformat(timespec="minutes"),
+        "generated_at": now.isoformat(timespec="minutes"),
+        # the gate in scan.yml runs one full scan a day (SerpApi quota); quick scans keep its time
+        "full_scan_at": (prev.get("full_scan_at") or prev.get("generated_at")) if quick
+                        else now.isoformat(timespec="minutes"),
+        "quick": quick,
         "windows": [{"from": w.first_free.isoformat(), "to": w.last_free.isoformat(),
                      "long": w.is_long, "holidays": list(w.holiday_names)} for w in windows],
         "errors": errors,
@@ -274,13 +333,14 @@ def main() -> None:
         "origins": extras.origin_coords(),
         "airports": airports,
         "trips": trips,
-        # big-drop pearls that were not pearls in the previous scan -> phone notifications
-        "new_pearls": [t["id"] for t in trips if alert(t, cfg)
-                       and t["id"] not in {p["id"] for p in previous if alert(p, cfg)}],
-        "not_listed": not_listed,   # cache fares Google Flights did not list, not rechecked for a few days
+        "new_pearls": new_pearls,   # alerts not pushed before -> phone notifications
+        "notified": notified,
+        "not_listed": not_listed,
+        "live_spent": live_spent,   # SerpApi searches spent today, so a second full scan cannot double it   # cache fares Google Flights did not list, not rechecked for a few days
         "packages": pkgs,
         "deals": deals,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
+    history.save(HISTORY, history.update(history.load(HISTORY), trips, date.today()))
     pearls = [t for t in trips if t["pearl"]]
     print(f"\n{len(trips)} trips, {len(pearls)} pearls, {len(errors)} errors -> {OUT}")
     for t in pearls[:10]:

@@ -289,3 +289,81 @@ def test_direct_train_has_no_airport_leg_fare():
     tr = [o for o in access_options(krk, cfg, datetime(2027, 1, 22, 20, 30), datetime(2027, 1, 24, 9, 40), 2, None, FakeRail())
           if o.mode == "train"][0]
     assert tr.cost_per_person == 44 and "przesiadka" not in tr.detail
+
+
+def test_history_keeps_cheapest_of_the_day_and_skips_cache_and_changes():
+    from citybreak.history import KEEP_DAYS, update
+    t = lambda price, src="ryanair", stops=0, d="2027-01-15T18:00": {
+        "dest": "BGY", "price_flights": price, "price_source": src, "stops": stops, "out_dep": d}
+    h = update({}, [t(200), t(150, d="2027-02-05T19:00"), t(90, "cache"), t(80, stops=1)], date(2026, 12, 19))
+    assert h["dest"]["BGY"] == [["2026-12-19", 150, 175, 2, "2027-02-05"]]
+    h = update(h, [t(170)], date(2026, 12, 19))           # a quick scan the same day cannot raise the minimum
+    assert h["dest"]["BGY"][-1][1] == 150 and h["dest"]["BGY"][-1][4] == "2027-02-05"
+    h = update(h, [t(120, "live")], date(2026, 12, 20))
+    assert [r[1] for r in h["dest"]["BGY"]] == [150, 120]
+    h = update(h, [t(130)], date(2027, 7, 1))             # December rows are older than KEEP_DAYS
+    assert [r[0] for r in h["dest"]["BGY"]] == ["2027-07-01"] and h["since"] == "2027-07-01"
+    assert KEEP_DAYS == 180
+
+
+def test_quick_scan_keeps_other_airlines_still_ahead():
+    from citybreak.run import carried_over
+    w = free_windows(date(2027, 1, 14), 1, "08:00", "16:00", back_home_by="23:59")
+    base = {"window": {"from": "2027-01-16"}, "leave_home": "2027-01-15T17:00"}
+    prev = {"trips": [{**base, "id": "r", "price_source": "ryanair"},
+                      {**base, "id": "w", "price_source": "live"},
+                      {**base, "id": "c", "price_source": "cache", "stops": 1},
+                      {**base, "id": "gone", "price_source": "cache", "window": {"from": "2027-01-09"}}]}
+    kept = carried_over(prev, w, datetime(2027, 1, 14, 12, 0))
+    assert [t["id"] for t in kept] == ["w", "c"]
+    assert carried_over(prev, w, datetime(2027, 1, 15, 18, 0)) == []   # already had to leave home
+
+
+def test_flapping_trip_is_not_pushed_twice():
+    from citybreak.run import notifications
+    cfg = load_config()
+    sale = {"id": "KRK-BGY-x", "pearl": False, "vs_median": 0.9, "price_flights": 99, "not_pearl_because": []}
+    new, seen = notifications([sale], {}, cfg, date(2026, 12, 19))
+    assert new == ["KRK-BGY-x"]
+    # missing at noon, back in the evening: no second push
+    new, seen = notifications([], {"trips": [sale], "notified": seen}, cfg, date(2026, 12, 19))
+    new, seen = notifications([sale], {"trips": [], "notified": seen}, cfg, date(2026, 12, 19))
+    assert new == []
+    new, _ = notifications([sale], {"trips": [], "notified": seen}, cfg, date(2027, 1, 10))
+    assert new == ["KRK-BGY-x"]                                         # forgotten after NOTIFIED_DAYS
+
+
+def test_merge_airports_keeps_other_airline_destinations():
+    from citybreak.run import merge_airports
+    old = {"WAW": {"name": "x", "from": ["KRK"]}, "BGY": {"name": "Bergamo", "from": ["KTW"]}}
+    new = {"BGY": {"name": "Bergamo", "from": ["KRK"]}}
+    m = merge_airports(old, new)
+    assert m["WAW"]["from"] == ["KRK"] and m["BGY"]["from"] == ["KTW", "KRK"]
+
+
+def test_second_full_scan_the_same_day_spends_no_more_serpapi(monkeypatch):
+    from citybreak import live
+    cfg = load_config()
+    calls = []
+    monkeypatch.setattr(live, "key", lambda: "k")
+    monkeypatch.setattr(live, "searches_left", lambda s: 200)
+    monkeypatch.setattr(live, "check", lambda t, a, s: calls.append(t["id"]) or None)
+    trips = [{"id": str(i), "price_source": "cache", "hours_on_site": 40, "total": 300 + i, "stops": 0}
+             for i in range(10)]
+    today = date.today().isoformat()
+    _, _, spent = live.confirm([dict(t) for t in trips], {}, cfg, None, [])
+    assert spent == {"date": today, "searches": cfg["live"]["daily_checks"]}
+    calls.clear()
+    _, _, spent = live.confirm([dict(t) for t in trips], {"live_spent": spent}, cfg, None, [])
+    assert calls == [] and spent["searches"] == cfg["live"]["daily_checks"]
+
+
+def test_alert_still_on_keeps_its_memory_fresh():
+    from citybreak.run import notifications
+    cfg = load_config()
+    sale = {"id": "x", "pearl": False, "vs_median": 0.9, "price_flights": 99, "not_pearl_because": []}
+    _, seen = notifications([sale], {}, cfg, date(2027, 1, 1))
+    _, seen = notifications([sale], {"trips": [sale], "notified": seen}, cfg, date(2027, 1, 20))
+    assert seen["x"] == "2027-01-20"
+    new, _ = notifications([sale], {"trips": [], "notified": seen}, cfg, date(2027, 1, 21))  # flapped out and back
+    assert new == []

@@ -2,11 +2,13 @@ name: Scan fares and publish
 
 on:
   schedule:
-    # GitHub may delay or drop scheduled runs, so there are backups; the gate job lets
-    # only the first one of the day scan (SerpApi free quota, no double notifications)
-    - cron: "17 4 * * *"   # ~05:17 Polish time
-    - cron: "43 6 * * *"   # ~07:43 backup
-    - cron: "29 10 * * *"  # ~11:29 backup
+    # The first run of the day that GitHub actually starts does the full scan (SerpApi free
+    # quota: once a day); the later ones only recheck Ryanair, to catch one-day sales.
+    # GitHub may delay or drop scheduled runs, so every slot is also a backup of the full scan.
+    - cron: "17 4 * * *"   # ~05:17 Polish time (UTC+1 in winter)
+    - cron: "43 7 * * *"   # ~08:43
+    - cron: "7 12 * * *"   # ~13:07
+    - cron: "7 17 * * *"   # ~18:07
   workflow_dispatch:
     inputs:
       test_push:
@@ -30,50 +32,70 @@ env:
 
 jobs:
   gate:
-    # a scheduled run scans only if today's scan has not happened yet
+    # full = first scan of the day (or by hand), quick = Ryanair only, skip = push / test push
     runs-on: ubuntu-latest
     outputs:
-      due: ${{ steps.check.outputs.due }}
+      mode: ${{ steps.check.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main        # a queued run must see the data of the run before it, not its trigger commit
       - id: check
         run: |
-          last=$(python3 -c "import json;print(json.load(open('site/trips.json'))['generated_at'][:10])")
+          full=$(python3 -c "import json;d=json.load(open('site/trips.json'));print((d.get('full_scan_at') or d['generated_at'])[:10])")
           today=$(date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$today" ]; then
-            echo "already scanned today ($last), skipping"; echo "due=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "due=true" >> "$GITHUB_OUTPUT"
+          ev="${{ github.event_name }}"
+          if [ "$ev" = "push" ] || [ "${{ inputs.test_push }}" = "true" ]; then mode=skip
+          elif [ "$ev" = "workflow_dispatch" ] || [ "$full" != "$today" ]; then mode=full
+          else mode=quick
           fi
+          echo "last full scan $full, event $ev -> $mode"; echo "mode=$mode" >> "$GITHUB_OUTPUT"
 
   scan:
     # a push only republishes the site; fares are scanned on schedule or by hand
     needs: gate
-    if: github.event_name != 'push' && !inputs.test_push && needs.gate.outputs.due == 'true'
+    if: needs.gate.outputs.mode == 'full' || needs.gate.outputs.mode == 'quick'
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: astral-sh/setup-uv@v6
       - run: uv sync
       - run: uv run pytest -q
-      - name: Scan fares (keep yesterday's data if the scan is blocked or empty)
+      - uses: actions/cache@v4       # the 30 MB train timetable, once a day instead of every run
+        with:
+          path: .cache
+          key: gtfs-${{ github.run_id }}
+          restore-keys: gtfs-
+      - name: Full scan (keep the previous data if the scan is blocked or empty)
+        if: needs.gate.outputs.mode == 'full'
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: uv run python -m citybreak.run || echo "::warning::scan failed"
+      - name: Quick Ryanair scan (no other airlines, no SerpApi)
+        if: needs.gate.outputs.mode == 'quick'
+        run: uv run python -m citybreak.run --quick || echo "::warning::quick scan failed"
+      - name: Check the result
         run: |
-          uv run python -m citybreak.run || echo "::warning::scan failed"
           n=$(python3 -c "import json;print(len(json.load(open('site/trips.json'))['trips']))")
           echo "trips: $n"
           if [ "$n" -lt 50 ]; then
-            echo "::warning::scan returned only $n trips, keeping the previous trips.json"
-            git checkout -- site/trips.json
+            echo "::warning::scan returned only $n trips, keeping the previous data"
+            git checkout -- site/trips.json site/history.json
           fi
       - name: Commit new data
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/trips.json
-          git diff --cached --quiet || { git commit -m "Daily fare scan $(date +%F)"; git push; }
+          git add site/trips.json site/history.json
+          msg="Daily fare scan $(date +%F)"; [ "${{ needs.gate.outputs.mode }}" = "quick" ] && msg="Ryanair recheck $(date '+%F %H:%M')"
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"
+          else git commit -m "$msg" && git pull --rebase && git push && echo "changed=true" >> "$GITHUB_OUTPUT"; fi
 
   deploy:
     needs: scan
@@ -107,7 +129,8 @@ jobs:
           python-version: "3.12"
       - run: pip install pywebpush==2.0.3
       - name: Push new pearls to the phones
-        if: needs.scan.result == 'success'
+        # only after a scan that wrote new data: a blocked scan keeps the old file and its pushes
+        if: needs.scan.result == 'success' && needs.scan.outputs.changed == 'true'
         env:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_PHONE_1: ${{ secrets.PUSH_PHONE_1 }}

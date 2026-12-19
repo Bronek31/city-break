@@ -312,3 +312,22 @@ dialog::backdrop { background: rgba(4, 5, 9, .72); }
   .weeks { margin-inline: -16px; padding-inline: 16px; grid-auto-columns: 104px; scroll-snap-type: x proximity; }
   .week { scroll-snap-align: start; grid-template-rows: 48px auto auto; }
 }
+
+/* ---------- price history in the detail ---------- */
+#hist:empty { display: none; }
+.hist-sum { margin: 0 0 12px; font-size: 13px; line-height: 20px; color: var(--text-2); }
+.hist-sum b { color: var(--text); font-weight: 500; }
+.hist { display: block; width: 100%; height: auto; overflow: visible; }
+.hist .grid { stroke: var(--hair); }
+.hist .ax, .hist .lab { fill: var(--muted); font-size: 11px; }
+.hist .lab-low { fill: var(--text-2); }
+.hist .low { fill: none; stroke: var(--text-2); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.hist .med { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.hist .ref { stroke: var(--hair-2); stroke-dasharray: 2 4; }
+.hist .dot { fill: var(--text-2); stroke: var(--card); stroke-width: 2; }
+.hist .dot.gold { fill: var(--gold); }
+.hist .hit { fill: transparent; }
+.hist .pt:hover .dot { fill: var(--text); }
+.hist-table { margin-top: 8px; font-size: 13px; color: var(--text-2); }
+.hist-table summary { cursor: pointer; width: max-content; }
+.hist-table .costs td:nth-child(3) { text-align: right; }

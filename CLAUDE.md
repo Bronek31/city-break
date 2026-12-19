@@ -6,7 +6,7 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 
 ## Commands
 - Install: `uv sync`
-- Scan fares, write `site/trips.json`: `uv run python -m citybreak.run` (about 1 min for 12 weeks; `--weeks 3` for a quick run)
+- Scan fares, write `site/trips.json`: `uv run python -m citybreak.run` (full: ~10 min on Actions; `--weeks 3` for a short run; `--quick` = Ryanair only, keeps the rest of the last trips.json, never calls SerpApi)
 - Tests (all / one file): `uv run pytest -q` / `uv run pytest tests/test_logic.py -q`
 - View the site: `uv run python -m http.server 8765 -d site`, then http://localhost:8765/ (fetch() does not work from file://). `#t=<trip id>` opens a trip's detail.
 - Live: GitHub Pages (public repo `Bronek31/city-break`), redeployed on every push; `.github/workflows/scan.yml` rescans daily and commits `site/trips.json`.
@@ -25,6 +25,7 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - `site/manifest.json`, `site/sw.js`, icons - installable PWA, offline fallback, push handler.
 - `citybreak/packages.py` - travel-agency last minute: short Itaka packages (lot + hotel) that fit a free window, plus lastminuter.pl / fly4free.pl RSS posts mentioning KTW/KRK
 - `citybreak/run.py` - pipeline: windows -> fares -> trips -> transfers -> pearls -> `site/trips.json`
+- `citybreak/history.py` - `site/history.json`: per destination and day the cheapest and median checked direct fare (no cache prices, no changes), kept 180 days; drawn in the trip detail ("Historia ceny"). Backfilled from git on 19.12.2026, so it starts 18.12.2026.
 - `site/index.html`, `site/style.css`, `site/app.js` - static UI (d3 globe from jsdelivr), reads `trips.json` and `guides/<IATA>.json`
 - `site/guides/<IATA>.json` - per-airport city guide written once by agents: target city, airport-to-centre transfer, 2-day plan with prices, budget. Many prices are estimates (`source: null`); the transfer price feeds the door-to-door total.
 
@@ -60,11 +61,12 @@ For the owner only; UI and conversation in Polish, code and comments in English.
 - Secrets live only in GitHub Actions (TRAVELPAYOUTS_TOKEN, SERPAPI_KEY, VAPID_PRIVATE_KEY, PUSH_PHONE_1/2). Local runs without them skip other airlines, live checks and push. Claude Code settings deny reading `.env`.
 - SerpApi free plan = 250 searches/month; never raise `live.daily_checks` above 8. Actions logs are public: never print a push endpoint or a key.
 - Test push: Actions -> "Scan fares and publish" -> Run workflow with "test_push".
-- GitHub may delay or drop scheduled runs (the first one, 19.12.2026, never fired). `scan.yml` has backup crons; the `gate` job lets a scheduled run scan only if `trips.json` is not from today, so SerpApi and push run once a day.
+- GitHub may delay or drop scheduled runs (the first one, 19.12.2026, never fired). `scan.yml` has 4 crons; the `gate` job makes the first run of the day a full scan (by `full_scan_at` in trips.json, not `generated_at`, which quick scans rewrite) and the rest quick Ryanair rechecks (~50 Ryanair calls each), to catch one-day sales. SerpApi runs only in the full scan, and `live_spent` in trips.json takes searches already spent today off the budget, so a second full scan (manual run) spends nothing. Gate and scan check out `main`, not the trigger commit, so a queued run sees the previous run's data.
+- Pushes: `notified` in trips.json remembers alerted ids for 14 days, so a trip that drops out of one scan and comes back is not pushed twice. The notify step runs only when the scan committed new data (a blocked scan exits 2 and keeps the old file).
 - Not integrated: RegioJet trains / FlixBus to destinations (only long weekends); Travelplanet ToS forbids bots; TUI/Merlinx need contracts; Kiwi Tequila invite-only.
-- The Actions scan may be blocked by Ryanair from GitHub IPs; the workflow keeps the previous `trips.json` if a scan returns fewer than 50 trips.
+- The Actions scan may be blocked by Ryanair from GitHub IPs; `run.py` exits without writing if it finds fewer than 50 Ryanair trips, and the workflow restores `trips.json` and `history.json` if fewer than 50 trips are left.
 
 ## Roadmap
 1. Done: Ryanair, KTW+KRK, windows, door-to-door cost, pearls, globe UI, city guides, last minute, daily Actions run + Pages.
-2. Done: Wizz Air and other airlines (Aviasales cache + SerpApi live check), FlixBus to KRK, PWA + push. Next: price history.
+2. Done: Wizz Air and other airlines (Aviasales cache + SerpApi live check), FlixBus to KRK, PWA + push, price history, Ryanair rechecks during the day. Next: use history for "usual price" once there are a few weeks of it (owner's call).
 3. Trains (RegioJet API has Katowice -> Praha/Wien/Budapest), hotel prices (Xotelo, free, TripAdvisor-based).

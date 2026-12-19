@@ -94,7 +94,9 @@ def confirm(trips: list[dict], prev: dict, cfg: dict, s: requests.Session,
     """Confirm cache-priced trips: reuse checks from the last days, then spend today's budget on
     the trips closest to being pearls. Trips Google Flights does not list are dropped and
     remembered (`not_listed`) so they do not eat the budget again for `reuse_days`.
-    Returns (trips, not_listed)."""
+    Searches already spent today (an earlier full scan, e.g. a manual run) are taken off the
+    daily budget, so SerpApi stays at `daily_checks` a day however often the scan runs.
+    Returns (trips, not_listed, {"date", "searches"} spent today)."""
     lc = cfg["live"]
     today = date.today()
     since = (today - timedelta(days=lc["reuse_days"])).isoformat()
@@ -102,13 +104,16 @@ def confirm(trips: list[dict], prev: dict, cfg: dict, s: requests.Session,
               and t.get("price_checked", "") >= since}
     not_listed = [x for x in prev.get("not_listed", []) if x.get("checked", "") >= since]
     gone = {x["id"] for x in not_listed}
+    used = prev.get("live_spent", {})
+    already = used.get("searches", 0) if used.get("date") == today.isoformat() else 0
+    spent = 0
     for t in trips:
         old = recent.get(t["id"])
         if t.get("price_source") == "cache" and old:
             apply_price(t, old["price_flights"], old["price_checked"], old["flights"][1])
     if key():
         try:
-            budget = min(lc["daily_checks"], searches_left(s) - lc["keep_left"])
+            budget = min(lc["daily_checks"] - already, searches_left(s) - lc["keep_left"])
         except (requests.RequestException, ValueError) as e:
             errors.append(f"SerpApi account: {e}")
             budget = 0
@@ -116,7 +121,7 @@ def confirm(trips: list[dict], prev: dict, cfg: dict, s: requests.Session,
         todo = sorted((t for t in trips if t.get("price_source") == "cache" and t["id"] not in gone
                        and not t.get("stops")),  # the check matches nonstop flights only
                       key=lambda t: (t["hours_on_site"] < cfg["pearl"]["min_hours_on_site"], t["total"]))
-        adults, spent, checked = cfg["search"]["adults"], 0, 0
+        adults, checked = cfg["search"]["adults"], 0
         for t in todo:
             if spent + 2 > budget:
                 break
@@ -134,4 +139,5 @@ def confirm(trips: list[dict], prev: dict, cfg: dict, s: requests.Session,
                 apply_price(t, res[0] / adults, today.isoformat(), res[1])
         print(f"live check: {checked} trips checked (<= {spent} searches), {len(gone)} not listed, "
               f"{sum(t.get('price_source') == 'live' for t in trips)} trips with a live price")
-    return [t for t in trips if t["id"] not in gone], not_listed
+    return ([t for t in trips if t["id"] not in gone], not_listed,
+            {"date": today.isoformat(), "searches": already + spent})

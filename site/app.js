@@ -290,6 +290,55 @@ async function openDetail(id) {
   const g = await loadGuide(t.dest);
   dlg.innerHTML = detailHtml(t, g, false);
   loadWeather(t);
+  loadHistory().then(h => { const box = $("hist"); if (box) box.innerHTML = historyHtml(t, h); });
+}
+
+/* ---------- price history (site/history.json, one row per destination and day) ---------- */
+let HISTORY = null;
+function loadHistory() {
+  HISTORY ??= fetch("history.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+  return HISTORY;
+}
+const shortDay = s => { const d = new Date(s); return `${d.getDate()} ${MON_SHORT[d.getMonth()]}`; };
+
+function historyHtml(t, h) {
+  const rows = h?.dest?.[t.dest];
+  if (!rows?.length) return "";
+  const city = esc(destName(t));
+  const low = rows.reduce((a, r) => r[1] < a[1] ? r : a);
+  const last = rows[rows.length - 1];
+  const head = `<h3>Historia ceny <span class="tag">najtańszy lot do ${city} w obie strony za osobę, w dowolny wolny termin z KTW lub KRK, dzień po dniu</span></h3>`;
+  const summary = `<p class="hist-sum">Najtaniej od ${shortDay(h.since)}: <b>${zl(low[1])} zł</b> (${shortDay(low[0])}, wylot ${shortDay(low[4])}). ${last[0] === new Date().toLocaleDateString("sv-SE") ? "Dziś" : `Ostatnio (${shortDay(last[0])})`} najtaniej ${zl(last[1])} zł, typowo ${zl(last[2])} zł. Ten wyjazd: ${zl(t.price_flights)} zł.</p>`;
+  if (rows.length < 3) return `${head}${summary}<p class="small">Ceny zapisuję codziennie od ${shortDay(h.since)}. Wykres pojawi się po kilku dniach.</p>`;
+  // drawn at about the real width, so the 11px labels stay 11px on a phone
+  const W = Math.max(320, Math.min(640, ($("hist")?.nextElementSibling?.clientWidth || 640))), H = 168, L = 40, R = 72, T = 12, B = 24;
+  const t0 = Date.parse(rows[0][0]), t1 = Math.max(Date.parse(last[0]), t0 + 864e5);
+  const vals = rows.flatMap(r => [r[1], r[2]]).concat(t.price_flights);
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  const pad = Math.max(10, (hi - lo) * .1); lo = Math.max(0, lo - pad); hi += pad;
+  const x = d => L + (Date.parse(d) - t0) / (t1 - t0) * (W - L - R);
+  const y = v => T + (hi - v) / (hi - lo) * (H - T - B);
+  const line = i => rows.map((r, k) => `${k ? "L" : "M"}${x(r[0]).toFixed(1)},${y(r[i]).toFixed(1)}`).join("");
+  const ticks = [lo, (lo + hi) / 2, hi].map(v => Math.round(v / 10) * 10);
+  const xt = [rows[0], rows[Math.floor(rows.length / 2)], last].filter((r, i, a) => a.indexOf(r) === i);
+  const gold = isPearl(t);
+  // end labels, pushed apart so close values stay readable
+  const labs = [[y(t.price_flights), "ten wyjazd", "lab"], [y(last[2]), "typowo", "lab"], [y(last[1]), "najtaniej", "lab lab-low"]]
+    .sort((a, b) => a[0] - b[0]);
+  labs.forEach((l, i) => { if (i && l[0] - labs[i - 1][0] < 14) l[0] = labs[i - 1][0] + 14; });
+  return `${head}${summary}
+  <svg class="hist" viewBox="0 0 ${W} ${H}" role="img" aria-label="Najtańsza cena lotu do ${city} dzień po dniu od ${shortDay(rows[0][0])}">
+    ${ticks.map(v => `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text class="ax" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${zl(v)}</text>`).join("")}
+    ${xt.map(r => `<text class="ax" x="${x(r[0])}" y="${H - 6}" text-anchor="middle">${shortDay(r[0])}</text>`).join("")}
+    <line class="ref" x1="${L}" x2="${W - R}" y1="${y(t.price_flights)}" y2="${y(t.price_flights)}"/>
+    <path class="med" d="${line(2)}"/><path class="low" d="${line(1)}"/>
+    ${labs.map(([ly, txt, cls]) => `<text class="${cls}" x="${W - R + 6}" y="${ly + 4}">${txt}</text>`).join("")}
+    ${rows.map(r => `<g class="pt"><circle class="hit" cx="${x(r[0])}" cy="${y(r[1])}" r="12"/><circle class="dot${gold && r === last ? " gold" : ""}" cx="${x(r[0])}" cy="${y(r[1])}" r="4"/><title>${shortDay(r[0])}: najtaniej ${zl(r[1])} zł (wylot ${shortDay(r[4])}), typowo ${zl(r[2])} zł, ${r[3]} terminów</title></g>`).join("")}
+  </svg>
+  <details class="hist-table"><summary>Tabela</summary><table class="costs">
+    <tr><td>Dzień</td><td>Najtaniej</td><td>Typowo</td></tr>
+    ${rows.slice().reverse().map(r => `<tr><td>${shortDay(r[0])}<span class="sub">wylot ${shortDay(r[4])}, ${r[3]} terminów</span></td><td>${zl(r[1])} zł</td><td>${zl(r[2])} zł</td></tr>`).join("")}
+  </table></details>`;
 }
 
 function detailHtml(t, g, loading) {
@@ -328,6 +377,7 @@ function detailHtml(t, g, loading) {
         ${t.nights ? `<tr class="extra"><td>Hotel, ${plural(t.nights, "noc", "noce", "nocy")}<span class="sub">sprawdź na Bookingu; zalogowany z Genius płacisz 10–20% mniej w części hoteli</span></td><td>+ hotel</td></tr>` : ""}
       </table>
     </section>
+    <section id="hist"></section>
     <section>
       <h3>Plan podróży</h3>
       <ol class="timeline">${timeline.map(([d, s]) => `<li><time>${when(d)}</time><span>${s}</span></li>`).join("")}</ol>
