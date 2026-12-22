@@ -103,7 +103,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -112,13 +112,22 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # GitHub sometimes does not see the artifact uploaded seconds ago ("No artifacts named
+      # github-pages", twice on 21.12.2026), so wait and try once more
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
   notify:
     # after the new data is live, so the link in the notification opens the new trip
     needs: [scan, deploy]
-    if: always() && (needs.deploy.result == 'success' || inputs.test_push)
+    # ...but a failed deploy must not swallow the alert: `notified` already counts it as sent
+    if: always() && (needs.scan.result == 'success' || inputs.test_push)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
