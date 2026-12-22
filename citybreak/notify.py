@@ -90,7 +90,7 @@ def main() -> int:
                 print(f"{name}: push failed ({type(e).__name__})")
                 break
     print(f"{len(msgs)} message(s) to {len(subs)} phone(s), {failed} failed")
-    return 1 if (args.test and failed) else 0
+    return 1 if failed else 0  # a red run (GitHub e-mails the owner) instead of alerts lost in silence
 
 
 if __name__ == "__main__":
